@@ -121,6 +121,7 @@ export function App() {
       <SessionRunner
         language={userState.activeLanguage}
         lesson={activeSession.lesson}
+        currentLangXp={userState.languages[userState.activeLanguage].xp}
         srsQueueForSession={dueRecords}
         initialSrsMap={userState.srs}
         onComplete={handleSessionComplete}

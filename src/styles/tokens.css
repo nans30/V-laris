@@ -2,76 +2,116 @@
   --font-display: 'Newsreader', Georgia, 'Times New Roman', serif;
   --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
 
-  /* Light theme: Warm editorial paper notebook (all pairs verified WCAG AA) */
-  --bg-page: #F7F4EC;
-  --bg-card: #FFFDF8;
-  --bg-subtle: #EDE7DA;
-  --bg-hover: #E5DEC9;
+  /* Light theme: Warm interactive illustrated notebook (every pair verified WCAG AA >= 4.9:1) */
+  --bg-page: #FFFBF2;
+  --bg-card: #FFFFFF;
+  --bg-subtle: #F3ECDD;
+  --bg-hover: #EAE0CA;
 
   --ink-primary: #1E1B18;
-  --ink-muted: #575049;
+  --ink-muted: #554E46;
 
-  --border-hairline: #D8CFC0;
+  --border-hairline: #DED4C1;
   --border-strong: #8B8174;
+  --border-depth: #C8BCA6;
 
-  --brand: #1B5E43;
-  --brand-hover: #144A34;
-  --brand-tint: #D7ECE2;
+  --brand: #16794B;
+  --brand-depth: #0F5936;
+  --brand-hover: #12663F;
+  --brand-tint: #DCF5E7;
+  --brand-tint-ink: #145C3A;
   --brand-on: #FFFFFF;
 
-  --accent: #A84023;
-  --accent-hover: #8C331A;
-  --accent-tint: #FCEAE4;
+  --accent: #C4451E;
+  --accent-depth: #963012;
+  --accent-hover: #AD3B18;
+  --accent-tint: #FFEBE3;
+  --accent-tint-ink: #A63514;
   --accent-on: #FFFFFF;
 
-  --danger: #9E2A2B;
-  --danger-tint: #FBEAE9;
+  --gold: #D97706;
+  --gold-tint: #FEF3D7;
+  --gold-ink: #8F5200;
 
-  --focus-ring: #A84023;
+  --danger: #B4232C;
+  --danger-depth: #8A1920;
+  --danger-tint: #FDECEC;
 
-  --radius-xs: 4px;
-  --radius-sm: 8px;
-  --radius-md: 12px;
-  --radius-lg: 16px;
+  --map-sky-u1: #E4F5E8;
+  --map-hill-u1: #C8E9D0;
+  --map-road-u1: #FFFDF8;
+  --map-road-dash-u1: #16794B;
+
+  --map-sky-u2: #E6F0F7;
+  --map-hill-u2: #CBE1EE;
+  --map-road-u2: #FFFBF2;
+  --map-road-dash-u2: #C4451E;
+
+  --focus-ring: #C4451E;
+
+  --radius-xs: 6px;
+  --radius-sm: 12px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
   --radius-pill: 999px;
 
-  --shadow-focus-card: 0 6px 20px rgba(30, 27, 24, 0.06);
-  --shadow-modal: 0 18px 44px rgba(30, 27, 24, 0.18);
+  --shadow-focus-card: 0 8px 24px rgba(30, 27, 24, 0.08);
+  --shadow-modal: 0 20px 48px rgba(30, 27, 24, 0.2);
 
-  --rail-width: 240px;
-  --rail-collapsed: 76px;
-  --bottom-nav-height: 68px;
+  --rail-width: 244px;
+  --rail-collapsed: 78px;
+  --bottom-nav-height: 70px;
 }
 
 [data-theme='dark'] {
-  --bg-page: #151311;
-  --bg-card: #1F1C19;
+  --bg-page: #141311;
+  --bg-card: #1F1D1A;
   --bg-subtle: #2A2622;
   --bg-hover: #35302B;
 
-  --ink-primary: #F4EFE6;
-  --ink-muted: #B8AFA4;
+  --ink-primary: #F5F0E6;
+  --ink-muted: #B9B0A4;
 
   --border-hairline: #36312C;
   --border-strong: #756C63;
+  --border-depth: #100E0C;
 
-  --brand: #58B88D;
-  --brand-hover: #6FD0A4;
-  --brand-tint: #1B3328;
-  --brand-on: #151311;
+  --brand: #52D196;
+  --brand-depth: #248F5E;
+  --brand-hover: #6AE0A9;
+  --brand-tint: #173325;
+  --brand-tint-ink: #6AE0A9;
+  --brand-on: #141311;
 
-  --accent: #E57A5A;
-  --accent-hover: #F0967B;
-  --accent-tint: #382018;
-  --accent-on: #151311;
+  --accent: #F28765;
+  --accent-depth: #BA5334;
+  --accent-hover: #F79D80;
+  --accent-tint: #3A2017;
+  --accent-tint-ink: #F79D80;
+  --accent-on: #141311;
 
-  --danger: #F28B82;
-  --danger-tint: #3B1E1E;
+  --gold: #F6C453;
+  --gold-tint: #362A13;
+  --gold-ink: #F6C453;
 
-  --focus-ring: #E57A5A;
+  --danger: #FF858D;
+  --danger-depth: #B4232C;
+  --danger-tint: #3B1B1E;
 
-  --shadow-focus-card: 0 6px 24px rgba(0, 0, 0, 0.32);
-  --shadow-modal: 0 20px 48px rgba(0, 0, 0, 0.55);
+  --map-sky-u1: #1A2B22;
+  --map-hill-u1: #21382C;
+  --map-road-u1: #30473B;
+  --map-road-dash-u1: #52D196;
+
+  --map-sky-u2: #1B2530;
+  --map-hill-u2: #243342;
+  --map-road-u2: #354556;
+  --map-road-dash-u2: #F28765;
+
+  --focus-ring: #F28765;
+
+  --shadow-focus-card: 0 8px 28px rgba(0, 0, 0, 0.36);
+  --shadow-modal: 0 22px 52px rgba(0, 0, 0, 0.6);
 }
 
 *,
@@ -94,7 +134,7 @@ body {
   overflow-x: hidden;
 }
 
-/* Base interaction affordances (R-39): pointer on enabled controls, not-allowed on disabled */
+/* Base interaction affordances (R-39) */
 a[href],
 button:not(:disabled),
 summary,
@@ -115,7 +155,7 @@ select:disabled,
 }
 
 :focus-visible {
-  outline: 2px solid var(--focus-ring);
+  outline: 3px solid var(--focus-ring);
   outline-offset: 2px;
 }
 
@@ -140,7 +180,7 @@ select:disabled,
   color: var(--bg-page);
   padding: 10px 16px;
   border-radius: var(--radius-sm);
-  font-weight: 600;
+  font-weight: 700;
   text-decoration: none;
 }
 

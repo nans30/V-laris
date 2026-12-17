@@ -1,7 +1,11 @@
+import { useMemo, useState } from 'react';
 import { LANGUAGE_LIST, LANGUAGE_PACKS } from '../data';
+import { playTapPop } from '../lib/soundFx';
 import { computeLevel } from '../lib/storage';
 import type { CefrLevel, LanguageCode, Lesson, UserState } from '../types/curriculum';
 import { CheckMarkIcon } from './Icons';
+import { getLessonArtwork } from '../lib/artwork';
+import { TopicArtwork, VolarisCompanion } from './Illustrations';
 
 interface LearningPathProps {
   userState: UserState;
@@ -24,29 +28,38 @@ export function LearningPath({
 }: LearningPathProps) {
   const pack = LANGUAGE_PACKS[userState.activeLanguage];
   const langProgress = userState.languages[userState.activeLanguage];
-  const completedSet = new Set(langProgress.completedLessonIds);
+  const completedSet = useMemo(
+    () => new Set(langProgress.completedLessonIds),
+    [langProgress.completedLessonIds]
+  );
   const { level, currentXp, nextLevelXp } = computeLevel(langProgress.xp);
   const dailyPct = Math.min(100, Math.round((userState.todayXp / userState.dailyGoalXp) * 100));
 
-  const orderedUnits = [...pack.units].sort((a, b) => {
-    if (langProgress.preferredLevel === 'A2') {
-      if (a.level === 'A2' && b.level !== 'A2') return -1;
-      if (b.level === 'A2' && a.level !== 'A2') return 1;
-    }
-    return a.order - b.order;
-  });
+  const activeUnit =
+    pack.units.find((u) => u.level === langProgress.preferredLevel) ?? pack.units[0];
 
-  // Pick the first incomplete lesson in the prioritized unit order as the screen focal point.
-  const allOrderedLessons = orderedUnits.flatMap((u) => u.lessons);
-  const nextLessonId =
-    allOrderedLessons.find((l) => !completedSet.has(l.id))?.id ?? allOrderedLessons[0]?.id;
+  const defaultSelectedLessonId =
+    activeUnit.lessons.find((l) => !completedSet.has(l.id))?.id ?? activeUnit.lessons[0]?.id;
+
+  const [selectedLessonId, setSelectedLessonId] = useState<string>(defaultSelectedLessonId);
+
+  const selectedLesson =
+    activeUnit.lessons.find((l) => l.id === selectedLessonId) ??
+    activeUnit.lessons.find((l) => l.id === defaultSelectedLessonId) ??
+    activeUnit.lessons[0];
+
+  const isUnitTwo = activeUnit.level === 'A2';
+  const doneInUnit = activeUnit.lessons.filter((l) => completedSet.has(l.id)).length;
+  const nextIncompleteInUnit = activeUnit.lessons.find((l) => !completedSet.has(l.id))?.id;
 
   return (
-    <div>
+    <div className="learn-page">
       <header className="page-header">
-        <div>
-          <h1 className="page-title">{pack.nameId}</h1>
-          <p className="page-subtitle">{pack.tagline}</p>
+        <div className="page-header-top">
+          <div>
+            <h1 className="page-title">{pack.nameId}</h1>
+            <p className="page-subtitle">{pack.tagline}</p>
+          </div>
         </div>
 
         <div className="lang-switcher-row" role="tablist" aria-label="Pilih bahasa target">
@@ -59,7 +72,10 @@ export function LearningPath({
                 role="tab"
                 aria-selected={active}
                 className={`lang-tab${active ? ' is-active' : ''}`}
-                onClick={() => onSelectLanguage(item.code)}
+                onClick={() => {
+                  playTapPop();
+                  onSelectLanguage(item.code);
+                }}
               >
                 <span className="lang-code-tag">{item.code.toUpperCase()}</span>
                 <span>{item.nameId.replace('Bahasa ', '')}</span>
@@ -69,21 +85,22 @@ export function LearningPath({
         </div>
       </header>
 
-      <section className="progress-strip" aria-label="Progres belajar saat ini">
-        <div className="progress-metrics">
-          <div className="metric-item">
-            <span className="metric-label">Rangkaian Harian</span>
-            <span className="metric-value is-accent">{userState.streakDays} hari</span>
+      {/* Tactile HUD Progress Strip */}
+      <section className="hud-strip" aria-label="Progres belajar saat ini">
+        <div className="hud-pills">
+          <div className="hud-pill is-streak">
+            <span className="hud-pill-label">Rangkaian</span>
+            <strong className="hud-pill-value">{userState.streakDays} hari</strong>
           </div>
-          <div className="metric-item">
-            <span className="metric-label">Level {pack.nativeName}</span>
-            <span className="metric-value">
+          <div className="hud-pill is-gold">
+            <span className="hud-pill-label">Level {pack.nativeName}</span>
+            <strong className="hud-pill-value">
               Lv. {level} ({currentXp}/{nextLevelXp} XP)
-            </span>
+            </strong>
           </div>
-          <div className="metric-item">
-            <span className="metric-label">Total XP Bahasa Ini</span>
-            <span className="metric-value">{langProgress.xp} XP</span>
+          <div className="hud-pill">
+            <span className="hud-pill-label">Total XP</span>
+            <strong className="hud-pill-value">{langProgress.xp} XP</strong>
           </div>
         </div>
 
@@ -95,7 +112,7 @@ export function LearningPath({
             <button
               type="button"
               className="btn-ghost"
-              style={{ minHeight: '32px', padding: '4px 8px', fontSize: '0.8rem' }}
+              style={{ minHeight: '34px', padding: '4px 10px', fontSize: '0.82rem' }}
               onClick={onOpenSettings}
             >
               Ubah
@@ -129,123 +146,202 @@ export function LearningPath({
         </div>
       )}
 
-      <div className="calibration-bar">
-        <span className="calibration-note">
-          Kalibrasi Comprehensible Input (i + 1): pilih titik mulai sesuai kemampuanmu saat ini.
-        </span>
-        <div className="segmented-control" role="group" aria-label="Pilih tingkat kesulitan">
-          <button
-            type="button"
-            className={`segment-btn${langProgress.preferredLevel === 'A1' ? ' is-selected' : ''}`}
-            aria-pressed={langProgress.preferredLevel === 'A1'}
-            onClick={() => onChangePreferredLevel('A1')}
-          >
-            Pemula (A1)
-          </button>
-          <button
-            type="button"
-            className={`segment-btn${langProgress.preferredLevel === 'A2' ? ' is-selected' : ''}`}
-            aria-pressed={langProgress.preferredLevel === 'A2'}
-            onClick={() => onChangePreferredLevel('A2')}
-          >
-            Menengah (A2)
-          </button>
-        </div>
+      {/* World / Unit Floor Tabs (inspired by seasonal course floor tabs) */}
+      <div className="world-tabs-bar" role="tablist" aria-label="Pilih unit dan tingkat i+1">
+        {pack.units.map((unit) => {
+          const isCurrent = unit.id === activeUnit.id;
+          const unitDone = unit.lessons.filter((l) => completedSet.has(l.id)).length;
+          return (
+            <button
+              key={unit.id}
+              type="button"
+              role="tab"
+              aria-selected={isCurrent}
+              className={`world-tab-btn${isCurrent ? ' is-active' : ''}`}
+              onClick={() => {
+                playTapPop();
+                onChangePreferredLevel(unit.level);
+                const firstForUnit =
+                  unit.lessons.find((l) => !completedSet.has(l.id))?.id ?? unit.lessons[0]?.id;
+                if (firstForUnit) setSelectedLessonId(firstForUnit);
+              }}
+            >
+              <span className="world-tab-level">{unit.level}</span>
+              <span className="world-tab-text">
+                <strong>{unit.level === 'A1' ? 'Pemula (A1)' : 'Menengah (A2)'}</strong>
+                <span>
+                  {unitDone}/{unit.lessons.length} sesi
+                </span>
+              </span>
+            </button>
+          );
+        })}
       </div>
 
-      {orderedUnits.map((unit) => {
-        const doneInUnit = unit.lessons.filter((l) => completedSet.has(l.id)).length;
-        return (
-          <section key={unit.id} className="unit-section" aria-labelledby={`unit-${unit.id}`}>
-            <div className="unit-header">
-              <div className="unit-title-group">
-                <span className="unit-level-tag">{unit.level}</span>
-                <h2 id={`unit-${unit.id}`} className="unit-title">
-                  {unit.title}
-                </h2>
-              </div>
-              <span className="metric-label">
-                {doneInUnit} dari {unit.lessons.length} sesi selesai
-              </span>
-              <p className="unit-description">{unit.description}</p>
-            </div>
+      {/* Interactive Winding Illustrated Adventure Map */}
+      <section
+        className={`adventure-map-card${isUnitTwo ? ' is-world-two' : ' is-world-one'}`}
+        aria-labelledby="active-unit-title"
+      >
+        <div className="adventure-map-header">
+          <div>
+            <span className="unit-level-tag">{activeUnit.level}</span>
+            <h2 id="active-unit-title" className="unit-title">
+              {activeUnit.title}
+            </h2>
+            <p className="unit-description">{activeUnit.description}</p>
+          </div>
+          <span className="map-progress-pill">
+            {doneInUnit} / {activeUnit.lessons.length} tuntas
+          </span>
+        </div>
 
-            <div className="lesson-path-list">
-              {unit.lessons.map((lesson) => {
-                const isCompleted = completedSet.has(lesson.id);
-                const isFocal = lesson.id === nextLessonId;
+        <div className="winding-map-stage">
+          {/* Decorative scenic hills and winding SVG S-curve road connecting the 3 checkpoints */}
+          <svg
+            className="winding-road-svg"
+            viewBox="0 0 600 430"
+            preserveAspectRatio="none"
+            aria-hidden="true"
+          >
+            {/* Soft rolling hills */}
+            <path
+              d="M0 150 Q150 95 310 140 T600 130 L600 430 L0 430 Z"
+              fill="var(--map-hill)"
+              opacity="0.55"
+            />
+            <path
+              d="M0 295 Q190 250 380 300 T600 275 L600 430 L0 430 Z"
+              fill="var(--map-hill)"
+              opacity="0.85"
+            />
+            {/* Winding road base */}
+            <path
+              d="M175 74 C330 74, 435 120, 425 208 C415 296, 175 280, 185 362"
+              fill="none"
+              stroke="var(--map-road)"
+              strokeWidth="44"
+              strokeLinecap="round"
+            />
+            {/* Dashed road center line */}
+            <path
+              d="M175 74 C330 74, 435 120, 425 208 C415 296, 175 280, 185 362"
+              fill="none"
+              stroke="var(--map-road-dash)"
+              strokeWidth="4"
+              strokeDasharray="10 12"
+              strokeLinecap="round"
+              opacity="0.6"
+            />
+            {/* Scenic trees / landmarks */}
+            <g opacity="0.82">
+              <circle cx="515" cy="96" r="18" fill="var(--brand)" />
+              <rect x="511" y="108" width="8" height="16" rx="3" fill="var(--accent)" />
+              <circle cx="76" cy="222" r="16" fill="var(--brand)" />
+              <rect x="72" y="234" width="8" height="14" rx="3" fill="var(--accent)" />
+              <circle cx="505" cy="348" r="20" fill="var(--brand)" />
+              <rect x="501" y="362" width="8" height="16" rx="3" fill="var(--accent)" />
+            </g>
+          </svg>
 
-                if (isFocal) {
-                  return (
-                    <article key={lesson.id} className="lesson-card-focal">
-                      <div className="lesson-focal-top">
-                        <span className="lesson-step-label">
-                          {isCompleted ? 'Latihan Ulang Disarankan' : 'Sesi Berikutnya'}
-                        </span>
-                        <div className="lesson-meta-row">
-                          <span>Sekitar {lesson.estimatedMinutes} menit</span>
-                          <span>+{lesson.xpReward} XP</span>
-                          <span>{lesson.passageType === 'dialog' ? 'Dialog i+1' : 'Paragraf i+1'}</span>
-                        </div>
-                      </div>
+          <div className="winding-nodes-layer">
+            {activeUnit.lessons.map((lesson, idx) => {
+              const isCompleted = completedSet.has(lesson.id);
+              const isSelected = selectedLesson?.id === lesson.id;
+              const isNextUp = lesson.id === nextIncompleteInUnit;
+              const alignClass = idx === 1 ? 'is-right' : 'is-left';
 
-                      <div>
-                        <h3 className="lesson-focal-title">{lesson.title}</h3>
-                        <p className="lesson-focal-note">{lesson.topicNote}</p>
-                      </div>
-
-                      <div className="lesson-vocab-preview" aria-label="Pola baru yang akan ditemui">
-                        {lesson.newVocab.map((v) => (
-                          <span key={v.id} className="vocab-chip">
-                            {v.term}
-                          </span>
-                        ))}
-                      </div>
-
-                      <div style={{ display: 'flex', flexWrap: 'wrap', gap: '10px', marginTop: '4px' }}>
-                        <button
-                          type="button"
-                          className="btn-primary"
-                          onClick={() => onStartLesson(lesson)}
-                        >
-                          {isCompleted ? `Latih Lagi: ${lesson.title}` : `Mulai Sesi ${lesson.order}`}
-                        </button>
-                      </div>
-                    </article>
-                  );
-                }
-
-                return (
-                  <article
-                    key={lesson.id}
-                    className={`lesson-row${isCompleted ? ' is-completed' : ''}`}
-                  >
-                    <div className="lesson-row-info">
-                      <span className="lesson-index-box" aria-hidden="true">
-                        {isCompleted ? <CheckMarkIcon size={16} /> : `0${lesson.order}`}
-                      </span>
-                      <div>
-                        <h3 className="lesson-row-title">{lesson.title}</h3>
-                        <p className="lesson-row-sub">
-                          {lesson.topicNote} ({lesson.estimatedMinutes} menit, +{lesson.xpReward} XP)
-                        </p>
-                      </div>
+              return (
+                <div key={lesson.id} className={`winding-node-row ${alignClass}`}>
+                  {isNextUp && (
+                    <div className="companion-anchor" aria-hidden="true">
+                      <VolarisCompanion mood="happy" size={64} />
                     </div>
+                  )}
+
+                  <div className="node-wrapper">
+                    {isNextUp && <span className="node-go-callout">MULAI</span>}
 
                     <button
                       type="button"
-                      className="btn-secondary"
-                      onClick={() => onStartLesson(lesson)}
+                      className={`map-node-btn${isCompleted ? ' is-completed' : ''}${
+                        isSelected ? ' is-selected' : ''
+                      }${isNextUp ? ' is-next' : ''}`}
+                      aria-pressed={isSelected}
+                      aria-label={`Sesi ${lesson.order}: ${lesson.title}${
+                        isCompleted ? ' (Sudah selesai)' : ''
+                      }`}
+                      onClick={() => {
+                        playTapPop();
+                        setSelectedLessonId(lesson.id);
+                      }}
                     >
-                      {isCompleted ? 'Ulangi Sesi' : 'Buka Sesi'}
+                      <TopicArtwork id={getLessonArtwork(lesson.id)} size={48} />
+                      {isCompleted && (
+                        <span className="node-check-badge" aria-hidden="true">
+                          <CheckMarkIcon size={14} />
+                        </span>
+                      )}
                     </button>
-                  </article>
-                );
-              })}
+
+                    <div className="node-caption">
+                      <span className="node-caption-step">0{lesson.order}</span>
+                      <span className="node-caption-title">{lesson.title}</span>
+                    </div>
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+        </div>
+
+        {/* Interactive Selected Lesson Preview Dock (like the bottom card in the adventure reference) */}
+        {selectedLesson && (
+          <article className="lesson-dock-card" aria-live="polite">
+            <div className="lesson-dock-left">
+              <div className="lesson-dock-art">
+                <TopicArtwork id={getLessonArtwork(selectedLesson.id)} size={54} />
+              </div>
+              <div className="lesson-dock-body">
+                <div className="lesson-dock-meta">
+                  <span className="lesson-step-label">
+                    {completedSet.has(selectedLesson.id)
+                      ? `Sesi ${selectedLesson.order} selesai`
+                      : `Sesi ${selectedLesson.order} siap dipelajari`}
+                  </span>
+                  <span>
+                    {selectedLesson.estimatedMinutes} menit, +{selectedLesson.xpReward} XP
+                  </span>
+                </div>
+                <h3 className="lesson-dock-title">{selectedLesson.title}</h3>
+                <p className="lesson-dock-note">{selectedLesson.topicNote}</p>
+                <div className="lesson-vocab-preview" aria-label="Pola baru i+1">
+                  {selectedLesson.newVocab.map((v) => (
+                    <span key={v.id} className="vocab-chip">
+                      {v.term}
+                    </span>
+                  ))}
+                </div>
+              </div>
             </div>
-          </section>
-        );
-      })}
+
+            <div className="lesson-dock-action">
+              <button
+                type="button"
+                className="btn-primary btn-3d"
+                onClick={() => {
+                  playTapPop();
+                  onStartLesson(selectedLesson);
+                }}
+              >
+                {completedSet.has(selectedLesson.id)
+                  ? `Ulangi Sesi ${selectedLesson.order}`
+                  : `Mulai Sesi ${selectedLesson.order}`}
+              </button>
+            </div>
+          </article>
+        )}
+      </section>
     </div>
   );
 }

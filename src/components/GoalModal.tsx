@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import { isSfxEnabled, playTapPop, setSfxEnabled } from '../lib/soundFx';
 import { CloseMarkIcon } from './Icons';
 
 interface GoalModalProps {
@@ -21,6 +22,7 @@ export function GoalModal({
   onClose
 }: GoalModalProps) {
   const [selectedGoal, setSelectedGoal] = useState(dailyGoalXp);
+  const [sfxOn, setSfxOn] = useState(() => isSfxEnabled());
   const [confirmingReset, setConfirmingReset] = useState(false);
 
   useEffect(() => {
@@ -99,7 +101,35 @@ export function GoalModal({
         </div>
 
         <div className="modal-danger-zone">
-          <p style={{ margin: 0, fontSize: '0.85rem', color: 'var(--ink-muted)' }}>
+          <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '12px' }}>
+            <div>
+              <strong style={{ display: 'block', fontSize: '0.92rem' }}>Efek Suara Interaktif</strong>
+              <span style={{ fontSize: '0.82rem', color: 'var(--ink-muted)' }}>
+                Nada singkat saat mengetuk kartu, benar, atau selesai sesi.
+              </span>
+            </div>
+            <button
+              type="button"
+              role="switch"
+              aria-checked={sfxOn}
+              className={`btn-secondary${sfxOn ? '' : ''}`}
+              style={{
+                minWidth: '88px',
+                backgroundColor: sfxOn ? 'var(--brand-tint)' : 'var(--bg-page)',
+                borderColor: sfxOn ? 'var(--brand)' : 'var(--border-strong)',
+                color: sfxOn ? 'var(--brand-tint-ink)' : 'var(--ink-muted)'
+              }}
+              onClick={() => {
+                const next = !sfxOn;
+                setSfxEnabled(next);
+                setSfxOn(next);
+                if (next) playTapPop();
+              }}
+            >
+              {sfxOn ? 'Aktif' : 'Mati'}
+            </button>
+          </div>
+          <p style={{ margin: '6px 0 0', fontSize: '0.85rem', color: 'var(--ink-muted)' }}>
             Progres XP, streak, dan antrean ulangan disimpan secara lokal di browser ini.
           </p>
           {!confirmingReset ? (
