@@ -39,7 +39,7 @@ export function App() {
     document.documentElement.setAttribute('data-theme', userState.theme);
     const metaTheme = document.querySelector('meta[name="theme-color"]');
     if (metaTheme) {
-      metaTheme.setAttribute('content', userState.theme === 'dark' ? '#0B1220' : '#F4F8FF');
+      metaTheme.setAttribute('content', userState.theme === 'dark' ? '#0E1117' : '#FFFFFF');
     }
   }, [userState.theme]);
 
@@ -195,7 +195,9 @@ export function App() {
           language={userState.activeLanguage}
           completedLessonIds={userState.languages[userState.activeLanguage].completedLessonIds}
           dueVocabIds={dueVocabIds}
+          srsMap={userState.srs}
           onGoToLearn={() => setActiveTab('learn')}
+          onStartReview={() => setActiveSession({ mode: 'srs', lesson: null })}
           onSpeechError={setSpeechToast}
         />
       )}

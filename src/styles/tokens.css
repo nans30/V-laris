@@ -1,145 +1,100 @@
 :root {
-  --font-display: 'Newsreader', Georgia, 'Times New Roman', serif;
-  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-display: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-sans: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
 
-  /* Light theme: Fresh Cobalt Blue + Ice White (every pair verified WCAG AA >= 5.29:1) */
-  --bg-page: #F4F8FF;
+  /* Light theme: Clean Figma iOS-inspired White + Crisp Blue (all pairs verified WCAG AA) */
+  --bg-page: #FFFFFF;
   --bg-card: #FFFFFF;
-  --bg-subtle: #E8F0FE;
-  --bg-hover: #DCE8FC;
+  --bg-subtle: #F8F8F8;
+  --bg-hover: #F0F3F8;
 
-  --ink-primary: #0F172A;
-  --ink-muted: #475569;
+  --ink-primary: #131313;
+  --ink-muted: #59606B;
 
-  --border-hairline: #D4E1F5;
-  --border-strong: #64748B;
+  --border-hairline: #F2F2F2;
+  --border-strong: #D6DBE2;
 
-  /* Primary Fresh Cobalt Blue */
-  --brand: #1459D9;
-  --brand-depth: #0C3FA3;
-  --brand-hover: #104BC0;
-  --brand-tint: #E0EDFF;
-  --brand-tint-ink: #1047B0;
+  /* Crisp iOS Primary Blue (deepened slightly from #007AFF for WCAG AA 5.1:1 on white) */
+  --brand: #0066E0;
+  --brand-hover: #0054BC;
+  --brand-tint: #E5F2FF;
+  --brand-tint-ink: #005AC8;
   --brand-on: #FFFFFF;
 
-  /* Fresh Teal for Mastery / Correct */
-  --success: #0D7A5F;
-  --success-depth: #085A45;
-  --success-hover: #0B6951;
-  --success-tint: #DCF7EF;
-  --success-tint-ink: #0A614B;
+  /* Clean Success Green */
+  --success: #268436;
+  --success-hover: #1F6E2C;
+  --success-tint: #EAF7EC;
+  --success-tint-ink: #227730;
   --success-on: #FFFFFF;
 
-  /* Deliberate Blue Accent (active CTA / highlight) */
-  --accent: #1459D9;
-  --accent-depth: #0C3FA3;
-  --accent-hover: #104BC0;
-  --accent-tint: #E0EDFF;
-  --accent-tint-ink: #1047B0;
-  --accent-on: #FFFFFF;
+  /* Clean Mistake / Heart Red */
+  --danger: #C83229;
+  --danger-hover: #AD2921;
+  --danger-tint: #FDECEC;
+  --danger-on: #FFFFFF;
 
-  /* Warm Sun Gold for XP & Streak */
+  /* Soft Gold for Streak / Tip */
   --gold: #D97706;
-  --gold-tint: #FEF3D7;
+  --gold-tint: #FFF7E6;
   --gold-ink: #8F4D00;
 
-  /* Crisp Crimson for Hearts & Correction */
-  --danger: #B91C2B;
-  --danger-depth: #8E1420;
-  --danger-tint: #FEECEE;
+  --focus-ring: #0066E0;
 
-  /* 3 Scenic Fresh-Blue Adventure Map Worlds */
-  --map-sky-u0: #E3F0FF;
-  --map-hill-u0: #C6DFFE;
-  --map-road-u0: #FFFFFF;
-  --map-road-dash-u0: #1459D9;
-
-  --map-sky-u1: #E0F5F2;
-  --map-hill-u1: #BCE8E1;
-  --map-road-u1: #FFFFFF;
-  --map-road-dash-u1: #0D7A5F;
-
-  --map-sky-u2: #E6EBFA;
-  --map-hill-u2: #CBD6F5;
-  --map-road-u2: #FFFFFF;
-  --map-road-dash-u2: #1459D9;
-
-  --focus-ring: #1459D9;
-
-  --radius-xs: 6px;
+  --radius-xs: 8px;
   --radius-sm: 12px;
   --radius-md: 16px;
-  --radius-lg: 22px;
+  --radius-lg: 24px;
+  --radius-sheet: 28px;
   --radius-pill: 999px;
 
-  --shadow-focus-card: 0 8px 24px rgba(15, 23, 42, 0.08);
-  --shadow-modal: 0 20px 48px rgba(15, 23, 42, 0.22);
+  --shadow-subtle: 0 2px 10px rgba(19, 19, 19, 0.04);
+  --shadow-sheet: 0 -8px 30px rgba(19, 19, 19, 0.12);
+  --shadow-modal: 0 18px 48px rgba(19, 19, 19, 0.16);
 
-  --rail-width: 244px;
-  --rail-collapsed: 78px;
-  --bottom-nav-height: 70px;
+  --rail-width: 236px;
+  --rail-collapsed: 76px;
+  --bottom-nav-height: 68px;
 }
 
 [data-theme='dark'] {
-  --bg-page: #0B1220;
-  --bg-card: #141E33;
-  --bg-subtle: #1C2A45;
-  --bg-hover: #243556;
+  --bg-page: #0E1117;
+  --bg-card: #161B22;
+  --bg-subtle: #1C232E;
+  --bg-hover: #242D3B;
 
-  --ink-primary: #F1F5F9;
-  --ink-muted: #94A3B8;
+  --ink-primary: #F2F4F8;
+  --ink-muted: #9BA3B0;
 
-  --border-hairline: #253656;
-  --border-strong: #64748B;
+  --border-hairline: #232B38;
+  --border-strong: #374357;
 
-  --brand: #60A5FA;
-  --brand-depth: #2563EB;
-  --brand-hover: #7BB7FC;
-  --brand-tint: #172B4D;
-  --brand-tint-ink: #93C5FD;
-  --brand-on: #0B1220;
+  --brand: #58A6FF;
+  --brand-hover: #79BAFF;
+  --brand-tint: #132844;
+  --brand-tint-ink: #8CC2FF;
+  --brand-on: #0E1117;
 
-  --success: #34D399;
-  --success-depth: #059669;
-  --success-hover: #4DE0AB;
-  --success-tint: #11322A;
-  --success-tint-ink: #6EE7B7;
-  --success-on: #0B1220;
+  --success: #3FB950;
+  --success-hover: #56C966;
+  --success-tint: #132C1C;
+  --success-tint-ink: #6CD47A;
+  --success-on: #0E1117;
 
-  --accent: #60A5FA;
-  --accent-depth: #2563EB;
-  --accent-hover: #7BB7FC;
-  --accent-tint: #172B4D;
-  --accent-tint-ink: #93C5FD;
-  --accent-on: #0B1220;
+  --danger: #F87171;
+  --danger-hover: #FCA5A5;
+  --danger-tint: #35181C;
+  --danger-on: #0E1117;
 
   --gold: #FBBF24;
-  --gold-tint: #33260F;
+  --gold-tint: #312510;
   --gold-ink: #FCD34D;
 
-  --danger: #FB7185;
-  --danger-depth: #BE123C;
-  --danger-tint: #3A1622;
+  --focus-ring: #58A6FF;
 
-  --map-sky-u0: #11203B;
-  --map-hill-u0: #172C52;
-  --map-road-u0: #243E6E;
-  --map-road-dash-u0: #60A5FA;
-
-  --map-sky-u1: #102A2D;
-  --map-hill-u1: #163A3E;
-  --map-road-u1: #214F54;
-  --map-road-dash-u1: #34D399;
-
-  --map-sky-u2: #161E3A;
-  --map-hill-u2: #1F2B52;
-  --map-road-u2: #2D3D70;
-  --map-road-dash-u2: #93C5FD;
-
-  --focus-ring: #60A5FA;
-
-  --shadow-focus-card: 0 8px 28px rgba(0, 0, 0, 0.38);
-  --shadow-modal: 0 22px 52px rgba(0, 0, 0, 0.62);
+  --shadow-subtle: 0 2px 12px rgba(0, 0, 0, 0.25);
+  --shadow-sheet: 0 -8px 34px rgba(0, 0, 0, 0.45);
+  --shadow-modal: 0 20px 52px rgba(0, 0, 0, 0.58);
 }
 
 *,
@@ -158,11 +113,11 @@ body {
   font-family: var(--font-sans);
   background-color: var(--bg-page);
   color: var(--ink-primary);
-  line-height: 1.55;
+  line-height: 1.5;
   overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
 }
 
-/* Base interaction affordances (R-39) */
 a[href],
 button:not(:disabled),
 summary,
@@ -183,7 +138,7 @@ select:disabled,
 }
 
 :focus-visible {
-  outline: 3px solid var(--focus-ring);
+  outline: 2px solid var(--focus-ring);
   outline-offset: 2px;
 }
 
@@ -208,7 +163,7 @@ select:disabled,
   color: var(--bg-page);
   padding: 10px 16px;
   border-radius: var(--radius-sm);
-  font-weight: 700;
+  font-weight: 600;
   text-decoration: none;
 }
 
