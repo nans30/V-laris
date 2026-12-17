@@ -140,23 +140,23 @@ export function VolarisCompanion({
       <ellipse cx="48" cy="87" rx="26" ry="5" fill="#1E1B18" fillOpacity="0.14" />
 
       {/* Tail & wing accents */}
-      <path d="M18 54C11 49 11 39 20 38L28 50L18 54Z" fill="#0F5936" />
+      <path d="M18 54C11 49 11 39 20 38L28 50L18 54Z" fill="#0C3FA3" />
       <path
         d={mood === 'cheering' ? 'M76 42C86 30 90 36 82 48L70 54L76 42Z' : 'M74 54C83 49 83 40 74 39L68 50L74 54Z'}
-        fill="#0F5936"
+        fill="#0C3FA3"
       />
 
       {/* Round geometric body */}
-      <rect x="22" y="20" width="52" height="58" rx="26" fill="#16794B" />
-      {/* Warm cream belly */}
-      <path d="M30 56C30 47 38 43 48 43C58 43 66 47 66 56V62C66 71 58 78 48 78C38 78 30 71 30 62V56Z" fill="#FFF4DE" />
+      <rect x="22" y="20" width="52" height="58" rx="26" fill="#1459D9" />
+      {/* Bright ice-white belly */}
+      <path d="M30 56C30 47 38 43 48 43C58 43 66 47 66 56V62C66 71 58 78 48 78C38 78 30 71 30 62V56Z" fill="#F4F8FF" />
 
-      {/* Crest feather (nod to the acute accent in Vólaris) */}
-      <path d="M44 21L53 9L57 18L44 21Z" fill="#C4451E" />
+      {/* Sun-gold crest feather (nod to the acute accent in Vólaris) */}
+      <path d="M44 21L53 9L57 18L44 21Z" fill="#FBBF24" />
 
-      {/* Traveler scarf */}
-      <rect x="24" y="49" width="48" height="9" rx="4.5" fill="#C4451E" />
-      <path d="M56 56L65 71L57 73L50 58H56Z" fill="#A63514" />
+      {/* Fresh teal traveler scarf */}
+      <rect x="24" y="49" width="48" height="9" rx="4.5" fill="#0D7A5F" />
+      <path d="M56 56L65 71L57 73L50 58H56Z" fill="#085A45" />
 
       {/* Eyes */}
       <circle cx="38" cy="36" r="6.5" fill="#FFFFFF" />
@@ -336,11 +336,11 @@ export function HexMasteryBadge({ level }: { level: number }) {
       />
       <polygon
         points="56,16 90,36 90,76 56,96 22,76 22,36"
-        fill="#16794B"
+        fill="#1459D9"
       />
-      <path d="M40 45L56 72L72 45" stroke="#FFFBF2" strokeWidth="6.5" strokeLinecap="square" />
-      <path d="M51 35L63 29" stroke="#F6B73C" strokeWidth="5.5" strokeLinecap="square" />
-      <rect x="34" y="76" width="44" height="18" rx="9" fill="#C4451E" />
+      <path d="M40 45L56 72L72 45" stroke="#FFFFFF" strokeWidth="6.5" strokeLinecap="square" />
+      <path d="M51 35L63 29" stroke="#FBBF24" strokeWidth="5.5" strokeLinecap="square" />
+      <rect x="34" y="76" width="44" height="18" rx="9" fill="#0D7A5F" />
       <text
         x="56"
         y="89"

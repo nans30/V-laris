@@ -2,52 +2,69 @@
   --font-display: 'Newsreader', Georgia, 'Times New Roman', serif;
   --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
 
-  /* Light theme: Warm interactive illustrated notebook (every pair verified WCAG AA >= 4.9:1) */
-  --bg-page: #FFFBF2;
+  /* Light theme: Fresh Cobalt Blue + Ice White (every pair verified WCAG AA >= 5.29:1) */
+  --bg-page: #F4F8FF;
   --bg-card: #FFFFFF;
-  --bg-subtle: #F3ECDD;
-  --bg-hover: #EAE0CA;
+  --bg-subtle: #E8F0FE;
+  --bg-hover: #DCE8FC;
 
-  --ink-primary: #1E1B18;
-  --ink-muted: #554E46;
+  --ink-primary: #0F172A;
+  --ink-muted: #475569;
 
-  --border-hairline: #DED4C1;
-  --border-strong: #8B8174;
-  --border-depth: #C8BCA6;
+  --border-hairline: #D4E1F5;
+  --border-strong: #64748B;
 
-  --brand: #16794B;
-  --brand-depth: #0F5936;
-  --brand-hover: #12663F;
-  --brand-tint: #DCF5E7;
-  --brand-tint-ink: #145C3A;
+  /* Primary Fresh Cobalt Blue */
+  --brand: #1459D9;
+  --brand-depth: #0C3FA3;
+  --brand-hover: #104BC0;
+  --brand-tint: #E0EDFF;
+  --brand-tint-ink: #1047B0;
   --brand-on: #FFFFFF;
 
-  --accent: #C4451E;
-  --accent-depth: #963012;
-  --accent-hover: #AD3B18;
-  --accent-tint: #FFEBE3;
-  --accent-tint-ink: #A63514;
+  /* Fresh Teal for Mastery / Correct */
+  --success: #0D7A5F;
+  --success-depth: #085A45;
+  --success-hover: #0B6951;
+  --success-tint: #DCF7EF;
+  --success-tint-ink: #0A614B;
+  --success-on: #FFFFFF;
+
+  /* Deliberate Blue Accent (active CTA / highlight) */
+  --accent: #1459D9;
+  --accent-depth: #0C3FA3;
+  --accent-hover: #104BC0;
+  --accent-tint: #E0EDFF;
+  --accent-tint-ink: #1047B0;
   --accent-on: #FFFFFF;
 
+  /* Warm Sun Gold for XP & Streak */
   --gold: #D97706;
   --gold-tint: #FEF3D7;
-  --gold-ink: #8F5200;
+  --gold-ink: #8F4D00;
 
-  --danger: #B4232C;
-  --danger-depth: #8A1920;
-  --danger-tint: #FDECEC;
+  /* Crisp Crimson for Hearts & Correction */
+  --danger: #B91C2B;
+  --danger-depth: #8E1420;
+  --danger-tint: #FEECEE;
 
-  --map-sky-u1: #E4F5E8;
-  --map-hill-u1: #C8E9D0;
-  --map-road-u1: #FFFDF8;
-  --map-road-dash-u1: #16794B;
+  /* 3 Scenic Fresh-Blue Adventure Map Worlds */
+  --map-sky-u0: #E3F0FF;
+  --map-hill-u0: #C6DFFE;
+  --map-road-u0: #FFFFFF;
+  --map-road-dash-u0: #1459D9;
 
-  --map-sky-u2: #E6F0F7;
-  --map-hill-u2: #CBE1EE;
-  --map-road-u2: #FFFBF2;
-  --map-road-dash-u2: #C4451E;
+  --map-sky-u1: #E0F5F2;
+  --map-hill-u1: #BCE8E1;
+  --map-road-u1: #FFFFFF;
+  --map-road-dash-u1: #0D7A5F;
 
-  --focus-ring: #C4451E;
+  --map-sky-u2: #E6EBFA;
+  --map-hill-u2: #CBD6F5;
+  --map-road-u2: #FFFFFF;
+  --map-road-dash-u2: #1459D9;
+
+  --focus-ring: #1459D9;
 
   --radius-xs: 6px;
   --radius-sm: 12px;
@@ -55,8 +72,8 @@
   --radius-lg: 22px;
   --radius-pill: 999px;
 
-  --shadow-focus-card: 0 8px 24px rgba(30, 27, 24, 0.08);
-  --shadow-modal: 0 20px 48px rgba(30, 27, 24, 0.2);
+  --shadow-focus-card: 0 8px 24px rgba(15, 23, 42, 0.08);
+  --shadow-modal: 0 20px 48px rgba(15, 23, 42, 0.22);
 
   --rail-width: 244px;
   --rail-collapsed: 78px;
@@ -64,54 +81,65 @@
 }
 
 [data-theme='dark'] {
-  --bg-page: #141311;
-  --bg-card: #1F1D1A;
-  --bg-subtle: #2A2622;
-  --bg-hover: #35302B;
+  --bg-page: #0B1220;
+  --bg-card: #141E33;
+  --bg-subtle: #1C2A45;
+  --bg-hover: #243556;
 
-  --ink-primary: #F5F0E6;
-  --ink-muted: #B9B0A4;
+  --ink-primary: #F1F5F9;
+  --ink-muted: #94A3B8;
 
-  --border-hairline: #36312C;
-  --border-strong: #756C63;
-  --border-depth: #100E0C;
+  --border-hairline: #253656;
+  --border-strong: #64748B;
 
-  --brand: #52D196;
-  --brand-depth: #248F5E;
-  --brand-hover: #6AE0A9;
-  --brand-tint: #173325;
-  --brand-tint-ink: #6AE0A9;
-  --brand-on: #141311;
+  --brand: #60A5FA;
+  --brand-depth: #2563EB;
+  --brand-hover: #7BB7FC;
+  --brand-tint: #172B4D;
+  --brand-tint-ink: #93C5FD;
+  --brand-on: #0B1220;
 
-  --accent: #F28765;
-  --accent-depth: #BA5334;
-  --accent-hover: #F79D80;
-  --accent-tint: #3A2017;
-  --accent-tint-ink: #F79D80;
-  --accent-on: #141311;
+  --success: #34D399;
+  --success-depth: #059669;
+  --success-hover: #4DE0AB;
+  --success-tint: #11322A;
+  --success-tint-ink: #6EE7B7;
+  --success-on: #0B1220;
 
-  --gold: #F6C453;
-  --gold-tint: #362A13;
-  --gold-ink: #F6C453;
+  --accent: #60A5FA;
+  --accent-depth: #2563EB;
+  --accent-hover: #7BB7FC;
+  --accent-tint: #172B4D;
+  --accent-tint-ink: #93C5FD;
+  --accent-on: #0B1220;
 
-  --danger: #FF858D;
-  --danger-depth: #B4232C;
-  --danger-tint: #3B1B1E;
+  --gold: #FBBF24;
+  --gold-tint: #33260F;
+  --gold-ink: #FCD34D;
 
-  --map-sky-u1: #1A2B22;
-  --map-hill-u1: #21382C;
-  --map-road-u1: #30473B;
-  --map-road-dash-u1: #52D196;
+  --danger: #FB7185;
+  --danger-depth: #BE123C;
+  --danger-tint: #3A1622;
 
-  --map-sky-u2: #1B2530;
-  --map-hill-u2: #243342;
-  --map-road-u2: #354556;
-  --map-road-dash-u2: #F28765;
+  --map-sky-u0: #11203B;
+  --map-hill-u0: #172C52;
+  --map-road-u0: #243E6E;
+  --map-road-dash-u0: #60A5FA;
 
-  --focus-ring: #F28765;
+  --map-sky-u1: #102A2D;
+  --map-hill-u1: #163A3E;
+  --map-road-u1: #214F54;
+  --map-road-dash-u1: #34D399;
 
-  --shadow-focus-card: 0 8px 28px rgba(0, 0, 0, 0.36);
-  --shadow-modal: 0 22px 52px rgba(0, 0, 0, 0.6);
+  --map-sky-u2: #161E3A;
+  --map-hill-u2: #1F2B52;
+  --map-road-u2: #2D3D70;
+  --map-road-dash-u2: #93C5FD;
+
+  --focus-ring: #60A5FA;
+
+  --shadow-focus-card: 0 8px 28px rgba(0, 0, 0, 0.38);
+  --shadow-modal: 0 22px 52px rgba(0, 0, 0, 0.62);
 }
 
 *,

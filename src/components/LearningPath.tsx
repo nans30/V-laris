@@ -1,10 +1,11 @@
 import { useMemo, useState } from 'react';
 import { LANGUAGE_LIST, LANGUAGE_PACKS } from '../data';
+import { getLessonArtwork } from '../lib/artwork';
 import { playTapPop } from '../lib/soundFx';
 import { computeLevel } from '../lib/storage';
 import type { CefrLevel, LanguageCode, Lesson, UserState } from '../types/curriculum';
-import { CheckMarkIcon } from './Icons';
-import { getLessonArtwork } from '../lib/artwork';
+import { GuidebookModal } from './GuidebookModal';
+import { BookPathIcon, CheckMarkIcon } from './Icons';
 import { TopicArtwork, VolarisCompanion } from './Illustrations';
 
 interface LearningPathProps {
@@ -15,7 +16,14 @@ interface LearningPathProps {
   onStartLesson: (lesson: Lesson) => void;
   onOpenReview: () => void;
   onOpenSettings: () => void;
+  onSpeechError: (msg: string) => void;
 }
+
+const LEVEL_SHORT_LABEL: Record<CefrLevel, string> = {
+  'A1.1': 'Fondasi',
+  'A1.2': 'Kafe & Kota',
+  A2: 'Rencana'
+};
 
 export function LearningPath({
   userState,
@@ -24,7 +32,8 @@ export function LearningPath({
   onChangePreferredLevel,
   onStartLesson,
   onOpenReview,
-  onOpenSettings
+  onOpenSettings,
+  onSpeechError
 }: LearningPathProps) {
   const pack = LANGUAGE_PACKS[userState.activeLanguage];
   const langProgress = userState.languages[userState.activeLanguage];
@@ -42,24 +51,29 @@ export function LearningPath({
     activeUnit.lessons.find((l) => !completedSet.has(l.id))?.id ?? activeUnit.lessons[0]?.id;
 
   const [selectedLessonId, setSelectedLessonId] = useState<string>(defaultSelectedLessonId);
+  const [guidebookOpen, setGuidebookOpen] = useState(false);
 
   const selectedLesson =
     activeUnit.lessons.find((l) => l.id === selectedLessonId) ??
     activeUnit.lessons.find((l) => l.id === defaultSelectedLessonId) ??
     activeUnit.lessons[0];
 
-  const isUnitTwo = activeUnit.level === 'A2';
+  const worldClass =
+    activeUnit.level === 'A1.1'
+      ? 'is-world-zero'
+      : activeUnit.level === 'A1.2'
+      ? 'is-world-one'
+      : 'is-world-two';
+
   const doneInUnit = activeUnit.lessons.filter((l) => completedSet.has(l.id)).length;
   const nextIncompleteInUnit = activeUnit.lessons.find((l) => !completedSet.has(l.id))?.id;
 
   return (
     <div className="learn-page">
       <header className="page-header">
-        <div className="page-header-top">
-          <div>
-            <h1 className="page-title">{pack.nameId}</h1>
-            <p className="page-subtitle">{pack.tagline}</p>
-          </div>
+        <div>
+          <h1 className="page-title">{pack.nameId}</h1>
+          <p className="page-subtitle">{pack.tagline}</p>
         </div>
 
         <div className="lang-switcher-row" role="tablist" aria-label="Pilih bahasa target">
@@ -127,7 +141,7 @@ export function LearningPath({
             aria-label="Kemajuan target XP harian"
           >
             <div
-              className={`progress-fill${dailyPct >= 100 ? '' : ' is-accent'}`}
+              className={`progress-fill${dailyPct >= 100 ? ' is-success' : ''}`}
               style={{ width: `${dailyPct}%` }}
             />
           </div>
@@ -140,14 +154,14 @@ export function LearningPath({
             Ada <strong>{dueReviewCount} ungkapan</strong> di antrean Spaced Repetition yang siap
             diulang agar makin menempel di ingatan.
           </span>
-          <button type="button" className="btn-brand" onClick={onOpenReview}>
+          <button type="button" className="btn-success" onClick={onOpenReview}>
             Buka Ulangan SRS
           </button>
         </div>
       )}
 
-      {/* World / Unit Floor Tabs (inspired by seasonal course floor tabs) */}
-      <div className="world-tabs-bar" role="tablist" aria-label="Pilih unit dan tingkat i+1">
+      {/* 3 CEFR Unit Floor Tabs (A1.1 -> A1.2 -> A2) */}
+      <div className="world-tabs-bar is-three" role="tablist" aria-label="Pilih unit dan tingkat CEFR">
         {pack.units.map((unit) => {
           const isCurrent = unit.id === activeUnit.id;
           const unitDone = unit.lessons.filter((l) => completedSet.has(l.id)).length;
@@ -168,7 +182,7 @@ export function LearningPath({
             >
               <span className="world-tab-level">{unit.level}</span>
               <span className="world-tab-text">
-                <strong>{unit.level === 'A1' ? 'Pemula (A1)' : 'Menengah (A2)'}</strong>
+                <strong>{LEVEL_SHORT_LABEL[unit.level]}</strong>
                 <span>
                   {unitDone}/{unit.lessons.length} sesi
                 </span>
@@ -180,31 +194,42 @@ export function LearningPath({
 
       {/* Interactive Winding Illustrated Adventure Map */}
       <section
-        className={`adventure-map-card${isUnitTwo ? ' is-world-two' : ' is-world-one'}`}
+        className={`adventure-map-card ${worldClass}`}
         aria-labelledby="active-unit-title"
       >
         <div className="adventure-map-header">
-          <div>
+          <div style={{ flex: 1, minWidth: '220px' }}>
             <span className="unit-level-tag">{activeUnit.level}</span>
             <h2 id="active-unit-title" className="unit-title">
               {activeUnit.title}
             </h2>
             <p className="unit-description">{activeUnit.description}</p>
           </div>
-          <span className="map-progress-pill">
-            {doneInUnit} / {activeUnit.lessons.length} tuntas
-          </span>
+          <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: '8px' }}>
+            <button
+              type="button"
+              className="btn-secondary"
+              onClick={() => {
+                playTapPop();
+                setGuidebookOpen(true);
+              }}
+            >
+              <BookPathIcon size={17} />
+              <span>Panduan Unit</span>
+            </button>
+            <span className="map-progress-pill">
+              {doneInUnit} / {activeUnit.lessons.length} tuntas
+            </span>
+          </div>
         </div>
 
         <div className="winding-map-stage">
-          {/* Decorative scenic hills and winding SVG S-curve road connecting the 3 checkpoints */}
           <svg
             className="winding-road-svg"
             viewBox="0 0 600 430"
             preserveAspectRatio="none"
             aria-hidden="true"
           >
-            {/* Soft rolling hills */}
             <path
               d="M0 150 Q150 95 310 140 T600 130 L600 430 L0 430 Z"
               fill="var(--map-hill)"
@@ -215,7 +240,6 @@ export function LearningPath({
               fill="var(--map-hill)"
               opacity="0.85"
             />
-            {/* Winding road base */}
             <path
               d="M175 74 C330 74, 435 120, 425 208 C415 296, 175 280, 185 362"
               fill="none"
@@ -223,7 +247,6 @@ export function LearningPath({
               strokeWidth="44"
               strokeLinecap="round"
             />
-            {/* Dashed road center line */}
             <path
               d="M175 74 C330 74, 435 120, 425 208 C415 296, 175 280, 185 362"
               fill="none"
@@ -231,16 +254,15 @@ export function LearningPath({
               strokeWidth="4"
               strokeDasharray="10 12"
               strokeLinecap="round"
-              opacity="0.6"
+              opacity="0.65"
             />
-            {/* Scenic trees / landmarks */}
             <g opacity="0.82">
               <circle cx="515" cy="96" r="18" fill="var(--brand)" />
-              <rect x="511" y="108" width="8" height="16" rx="3" fill="var(--accent)" />
-              <circle cx="76" cy="222" r="16" fill="var(--brand)" />
-              <rect x="72" y="234" width="8" height="14" rx="3" fill="var(--accent)" />
+              <rect x="511" y="108" width="8" height="16" rx="3" fill="var(--success)" />
+              <circle cx="76" cy="222" r="16" fill="var(--success)" />
+              <rect x="72" y="234" width="8" height="14" rx="3" fill="var(--brand)" />
               <circle cx="505" cy="348" r="20" fill="var(--brand)" />
-              <rect x="501" y="362" width="8" height="16" rx="3" fill="var(--accent)" />
+              <rect x="501" y="362" width="8" height="16" rx="3" fill="var(--success)" />
             </g>
           </svg>
 
@@ -295,7 +317,7 @@ export function LearningPath({
           </div>
         </div>
 
-        {/* Interactive Selected Lesson Preview Dock (like the bottom card in the adventure reference) */}
+        {/* Selected Lesson Preview Dock */}
         {selectedLesson && (
           <article className="lesson-dock-card" aria-live="polite">
             <div className="lesson-dock-left">
@@ -328,7 +350,7 @@ export function LearningPath({
             <div className="lesson-dock-action">
               <button
                 type="button"
-                className="btn-primary btn-3d"
+                className="btn-primary"
                 onClick={() => {
                   playTapPop();
                   onStartLesson(selectedLesson);
@@ -342,6 +364,15 @@ export function LearningPath({
           </article>
         )}
       </section>
+
+      {guidebookOpen && (
+        <GuidebookModal
+          unit={activeUnit}
+          speechLocale={pack.speechLocale}
+          onClose={() => setGuidebookOpen(false)}
+          onSpeechError={onSpeechError}
+        />
+      )}
     </div>
   );
 }

@@ -1,23 +1,27 @@
 # Vólaris
 
-Aplikasi web belajar bahasa multi-bahasa (PWA) untuk Bahasa Inggris, Jerman, Prancis, dan Spanyol. Vólaris menggabungkan progres bertahap (XP, daily streak, level, target harian) dengan 5 prinsip belajar berbasis riset.
+Aplikasi web belajar bahasa multi-bahasa (PWA) untuk Bahasa Inggris, Jerman, Prancis, dan Spanyol. Vólaris memadukan pengalaman interaktif terinspirasi Busuu & Duolingo (peta petualangan berliku, kartu pengenalan kata + tips budaya, Panduan Unit, Match Pairs, Listening Drill, latihan bicara waveform) dengan 5 metode belajar berbasis riset.
 
-## Metode Belajar Utama
+## Alur & Metode Belajar
 
-1. **Comprehensible Input (i + 1):** Kosakata dan pola baru selalu muncul di dalam dialog atau paragraf alami yang mudah diikuti. Klik kata bergaris titik untuk melihat petunjuk konteks terlebih dahulu sebelum membuka artinya.
-2. **Active Recall & Retrieval Practice:** Terjemahan disembunyikan secara default. Tantangan berupa tebak makna dari konteks, susun kalimat (word-bank), dan ketik aktif lengkap dengan tombol bantu diakritik (`ä ö ü ß`, `é è ê ç`, `á ñ ¿ ¡`), ditambah sisipan kartu ulangan dari sesi sebelumnya.
-3. **Spaced Repetition (SRS):** Ungkapan yang keliru otomatis masuk ke antrean tab **Ulangi**, diuji kembali di akhir sesi, lalu dijadwalkan ulang dengan interval bertahap (1, 3, 7, 14, 30 hari) setelah dikuasai.
-4. **Umpan Balik Konstruktif & Ringkas:** Saat keliru, aplikasi menunjukkan bagian yang salah, menampilkan versi alami penutur asli (dengan audio Web Speech API), dan memberi penjelasan singkat 1-2 kalimat.
-5. **Kamus Kontekstual:** Setiap ungkapan dari pelajaran yang selesai tersimpan bersama kalimat alami, lafal, audio, pencarian, dan filter status penguasaan.
+1. **Tahap 1: Kartu Kenalan Kata & Tips Budaya (Pemula Ramah):** Sebelum masuk dialog, setiap sesi memperkenalkan 3 ungkapan inti dengan panduan lafal, tombol audio penutur asli, petunjuk konteks, dan catatan budaya ala Busuu.
+2. **Tahap 2: Comprehensible Input (i + 1) Dialog Karakter:** Percakapan alami dalam balon dialog dengan avatar karakter flat-vector. Terjemahan tersembunyi secara default agar pembelajar menebak dari konteks lebih dulu.
+3. **Tahap 3: Latihan Bertahap (Rendah -> Tinggi Friksi):**
+   - **Cocokkan Pasangan (Match Pairs):** Permainan mencocokkan kata dan arti dengan audio instan.
+   - **Latihan Dengar (Listening Drill):** Audio-first (kecepatan 1.0x dan lambat 0.68x) sebelum memilih jawaban.
+   - **Kartu Pilihan Visual 2x2 Taktil 3D:** Pilihan konteks bergambar SVG.
+   - **Susun Kalimat (Word Bank) & Ketik Aktif:** Dilengkapi tombol bantu diakritik (`ä ö ü ß`, `é è ê ç`, `á ñ ¿ ¡`).
+   - **Sisipan Ulangan Memori (SRS):** Kata yang pernah keliru otomatis muncul kembali di sesi berikutnya dan di tab **Ulangi** dengan interval bertahap (1, 3, 7, 14, 30 hari).
+4. **Tahap 4: Latihan Bicara (Speak This Sentence):** Waveform suara animasi + Web Speech Recognition untuk menyorot kata yang cocok saat diucapkan, dilengkapi opsi lewati tanpa mikrofon.
+5. **Umpan Balik Ringkas & Panduan Unit:** Penjelasan kesalahan 1-2 kalimat beserta versi alami penutur asli, serta modal **Panduan Unit** (pola inti, catatan budaya, dan frasa kunci ber-audio) di setiap unit.
 
-## Cakupan Kurikulum
+## Cakupan Kurikulum CEFR (36 Pelajaran, 108 Ungkapan Kontekstual)
 
-- **Bahasa Inggris (`en-US`):** Unit A1 Sapaan & Kafe Sehari-hari, Unit A2 Rencana & Komunikasi Kerja.
-- **Bahasa Jerman (`de-DE`):** Unit A1 Sapaan & Kafe di Berlin, Unit A2 Kereta & Arah di Kota.
-- **Bahasa Prancis (`fr-FR`):** Unit A1 Sapaan Sopan & Toko Roti Paris, Unit A2 Arah Jalan & Rutinitas.
-- **Bahasa Spanyol (`es-ES`):** Unit A1 Obrolan Ringan & Pesan Makanan, Unit A2 Transportasi & Rencana Akhir Pekan.
+Setiap bahasa (**Inggris**, **Jerman**, **Prancis**, **Spanyol**) tersusun dalam 3 unit bertahap dari nol sejati:
 
-Total: **24 sesi pelajaran** dan **72 ungkapan kontekstual**.
+- **Unit 1 (`A1.1` Fondasi):** Sapaan pertama, perkenalan nama, kata sopan (permisi, tolong, terima kasih, sama-sama), kabar harian, dan asal kota.
+- **Unit 2 (`A1.2` Kafe & Kota):** Memesan kopi/roti, meminta tagihan, belanja, menanyakan harga, dan arah transportasi.
+- **Unit 3 (`A2` Rencana & Kebiasaan):** Jadwal kerja, janji temu akhir pekan, rutinitas harian, dan menyampaikan pendapat.
 
 ## Menjalankan Secara Lokal
 
@@ -36,7 +40,7 @@ npm run lint
 ## Teknologi
 
 - Vite 8 + React 19 + TypeScript
-- CSS Design Tokens (tema terang & gelap terverifikasi kontras WCAG AA)
-- Web Speech API (audio pengucapan 1.0x dan 0.72x)
+- Palet Fresh Cobalt Blue (tema terang & gelap terverifikasi kontras WCAG AA)
+- Web Speech API (Text-to-Speech + SpeechRecognition) & Web Audio API (efek suara prosedural)
 - PWA (`manifest.webmanifest` + Service Worker cache `sw.js`)
 - Penyimpanan progres lokal via `localStorage`

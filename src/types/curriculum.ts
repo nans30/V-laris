@@ -1,6 +1,6 @@
 export type LanguageCode = 'en' | 'de' | 'fr' | 'es';
 
-export type CefrLevel = 'A1' | 'A2';
+export type CefrLevel = 'A1.1' | 'A1.2' | 'A2';
 
 export interface VocabItem {
   id: string;
@@ -22,16 +22,18 @@ export interface DialogueLine {
   highlightTerms: string[];
 }
 
-export type ChallengeKind = 'mcq' | 'build' | 'type';
+export type ChallengeKind = 'mcq' | 'build' | 'type' | 'listen' | 'match';
 
 export interface LessonChallenge {
   id: string;
   kind: ChallengeKind;
   promptId: string;
   contextSnippet?: string;
+  audioText?: string;
   targetVocabId: string;
   options?: string[];
   wordBank?: string[];
+  matchPairs?: Array<{ id: string; left: string; right: string }>;
   acceptedAnswers: string[];
   naturalAnswer: string;
   conciseExplanationId: string;
@@ -46,6 +48,7 @@ export interface Lesson {
   order: number;
   title: string;
   topicNote: string;
+  culturalTip?: string;
   estimatedMinutes: number;
   xpReward: number;
   passageTitle: string;
@@ -55,6 +58,12 @@ export interface Lesson {
   challenges: LessonChallenge[];
 }
 
+export interface UnitGuidebook {
+  grammarFocus: string;
+  culturalNote: string;
+  keyPhrases: Array<{ phrase: string; meaningId: string }>;
+}
+
 export interface Unit {
   id: string;
   language: LanguageCode;
@@ -62,6 +71,7 @@ export interface Unit {
   order: number;
   title: string;
   description: string;
+  guidebook: UnitGuidebook;
   lessons: Lesson[];
 }
 

@@ -4,8 +4,8 @@
   "description": "Latihan bahasa Inggris, Jerman, Prancis, dan Spanyol dengan Comprehensible Input (i+1), Active Recall, dan Spaced Repetition.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#F7F4EC",
-  "theme_color": "#1B5E43",
+  "background_color": "#F4F8FF",
+  "theme_color": "#1459D9",
   "lang": "id",
   "icons": [
     {

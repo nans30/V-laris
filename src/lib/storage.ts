@@ -42,10 +42,10 @@ export function createInitialUserState(): UserState {
     lastActiveDate: null,
     theme: prefersDark ? 'dark' : 'light',
     languages: {
-      en: { completedLessonIds: [], xp: 0, preferredLevel: 'A1' },
-      de: { completedLessonIds: [], xp: 0, preferredLevel: 'A1' },
-      fr: { completedLessonIds: [], xp: 0, preferredLevel: 'A1' },
-      es: { completedLessonIds: [], xp: 0, preferredLevel: 'A1' }
+      en: { completedLessonIds: [], xp: 0, preferredLevel: 'A1.1' },
+      de: { completedLessonIds: [], xp: 0, preferredLevel: 'A1.1' },
+      fr: { completedLessonIds: [], xp: 0, preferredLevel: 'A1.1' },
+      es: { completedLessonIds: [], xp: 0, preferredLevel: 'A1.1' }
     },
     srs: {}
   };
@@ -54,6 +54,11 @@ export function createInitialUserState(): UserState {
 export interface LoadStateResult {
   state: UserState;
   error: string | null;
+}
+
+function normalizeLevel(raw: unknown): CefrLevel {
+  if (raw === 'A1.1' || raw === 'A1.2' || raw === 'A2') return raw;
+  return 'A1.1';
 }
 
 export function loadUserState(): LoadStateResult {
@@ -91,10 +96,26 @@ export function loadUserState(): LoadStateResult {
       lastActiveDate: parsed.lastActiveDate ?? null,
       theme: parsed.theme === 'dark' || parsed.theme === 'light' ? parsed.theme : base.theme,
       languages: {
-        en: { ...base.languages.en, ...(parsed.languages.en ?? {}) },
-        de: { ...base.languages.de, ...(parsed.languages.de ?? {}) },
-        fr: { ...base.languages.fr, ...(parsed.languages.fr ?? {}) },
-        es: { ...base.languages.es, ...(parsed.languages.es ?? {}) }
+        en: {
+          ...base.languages.en,
+          ...(parsed.languages.en ?? {}),
+          preferredLevel: normalizeLevel(parsed.languages.en?.preferredLevel)
+        },
+        de: {
+          ...base.languages.de,
+          ...(parsed.languages.de ?? {}),
+          preferredLevel: normalizeLevel(parsed.languages.de?.preferredLevel)
+        },
+        fr: {
+          ...base.languages.fr,
+          ...(parsed.languages.fr ?? {}),
+          preferredLevel: normalizeLevel(parsed.languages.fr?.preferredLevel)
+        },
+        es: {
+          ...base.languages.es,
+          ...(parsed.languages.es ?? {}),
+          preferredLevel: normalizeLevel(parsed.languages.es?.preferredLevel)
+        }
       },
       srs: parsed.srs && typeof parsed.srs === 'object' ? parsed.srs : {}
     };

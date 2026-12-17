@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { getAllVocabForLanguage, getVocabMap, LANGUAGE_PACKS } from '../data';
+import { getOptionArtwork } from '../lib/artwork';
 import { evaluateAnswer } from '../lib/evaluate';
 import {
   playCorrectChime,
@@ -29,7 +30,6 @@ import {
   RepeatCycleIcon,
   SpeakerIcon
 } from './Icons';
-import { getOptionArtwork } from '../lib/artwork';
 import {
   CharacterAvatar,
   HexMasteryBadge,
@@ -117,6 +117,17 @@ function renderLineWithHighlights(
   });
 }
 
+function deterministicShuffle<T>(items: T[], salt: number): T[] {
+  const copy = [...items];
+  for (let i = copy.length - 1; i > 0; i -= 1) {
+    const j = (i * 7 + salt) % (i + 1);
+    const tmp = copy[i];
+    copy[i] = copy[j];
+    copy[j] = tmp;
+  }
+  return copy;
+}
+
 export function SessionRunner({
   language,
   lesson,
@@ -128,12 +139,12 @@ export function SessionRunner({
 }: SessionRunnerProps) {
   const pack = LANGUAGE_PACKS[language];
   const vocabMap = useMemo(() => getVocabMap(language), [language]);
-  const allMeanings = useMemo(
-    () => getAllVocabForLanguage(language).map((v) => v.meaningId),
-    [language]
-  );
+  const allVocab = useMemo(() => getAllVocabForLanguage(language), [language]);
+  const allMeanings = useMemo(() => allVocab.map((v) => v.meaningId), [allVocab]);
 
-  // Build session challenge queue once on mount (lesson challenges + injected SRS recall card).
+  // Scaffolded Busuu + Duolingo exercise sequence:
+  // 1) Match Pairs (low friction) -> 2) Listening Drill (audio first) ->
+  // 3) Context 2x2 MCQ -> 4) Sentence Builder -> 5) Typed Production -> 6) Injected SRS card
   const initialQueue = useMemo<LessonChallenge[]>(() => {
     if (!lesson) {
       return srsQueueForSession
@@ -141,23 +152,64 @@ export function SessionRunner({
         .map((rec) => buildSrsChallenge(rec, allMeanings));
     }
 
+    const matchPairs = lesson.newVocab.map((v) => ({
+      id: v.id,
+      left: v.term,
+      right: v.meaningId
+    }));
+
+    const matchChallenge: LessonChallenge = {
+      id: `${lesson.id}-match`,
+      kind: 'match',
+      promptId: 'Cocokkan setiap ungkapan baru dengan artinya yang tepat.',
+      targetVocabId: lesson.newVocab[0].id,
+      matchPairs,
+      acceptedAnswers: ['matched'],
+      naturalAnswer: lesson.newVocab.map((v) => `${v.term} = ${v.meaningId}`).join(', '),
+      conciseExplanationId: 'Semua pasangan cocok! Memasangkan kata dan arti mempercepat pengenalan visual sebelum menyusun kalimat.'
+    };
+
+    const listenTarget = lesson.newVocab[1] ?? lesson.newVocab[0];
+    const listenDistractors = allMeanings
+      .filter((m) => m.toLowerCase() !== listenTarget.meaningId.toLowerCase())
+      .slice(0, 3);
+    const listenOptions = deterministicShuffle(
+      [listenTarget.meaningId, ...listenDistractors],
+      lesson.order + 3
+    );
+
+    const listenChallenge: LessonChallenge = {
+      id: `${lesson.id}-listen`,
+      kind: 'listen',
+      promptId: 'Dengarkan audio penutur asli, lalu pilih arti yang paling sesuai.',
+      audioText: listenTarget.exampleSentence,
+      targetVocabId: listenTarget.id,
+      options: listenOptions,
+      acceptedAnswers: [listenTarget.meaningId],
+      naturalAnswer: `${listenTarget.term} (${listenTarget.meaningId})`,
+      conciseExplanationId: `Kalimat yang diputar tadi adalah "${listenTarget.exampleSentence}" yang artinya "${listenTarget.exampleTranslationId}".`
+    };
+
     const lessonVocabIds = new Set(lesson.newVocab.map((v) => v.id));
     const injectedReviews = srsQueueForSession
       .filter((rec) => !lessonVocabIds.has(rec.vocabId))
       .slice(0, 1)
       .map((rec) => buildSrsChallenge(rec, allMeanings));
 
-    return [...lesson.challenges, ...injectedReviews];
+    return [matchChallenge, listenChallenge, ...lesson.challenges, ...injectedReviews];
   }, [lesson, srsQueueForSession, allMeanings]);
 
   const speakTarget = lesson?.newVocab[0] ?? null;
 
-  const [phase, setPhase] = useState<'input' | 'challenge' | 'speak' | 'summary'>(
-    lesson ? 'input' : 'challenge'
+  const [phase, setPhase] = useState<'intro' | 'input' | 'challenge' | 'speak' | 'summary'>(
+    lesson ? 'intro' : 'challenge'
   );
   const [queue, setQueue] = useState<LessonChallenge[]>(initialQueue);
   const [currentIdx, setCurrentIdx] = useState(0);
   const [hearts, setHearts] = useState(5);
+
+  // Intro cards reveal state
+  const [introRevealedIds, setIntroRevealedIds] = useState<Record<string, boolean>>({});
 
   // Passage (i + 1) interactive state
   const [inspectedVocab, setInspectedVocab] = useState<VocabItem | null>(null);
@@ -169,13 +221,19 @@ export function SessionRunner({
   const [isSpeaking, setIsSpeaking] = useState(false);
   const [speechError, setSpeechError] = useState<string | null>(null);
 
+  // Match Pairs tactile state
+  const [selectedLeftId, setSelectedLeftId] = useState<string | null>(null);
+  const [selectedRightId, setSelectedRightId] = useState<string | null>(null);
+  const [matchedPairIds, setMatchedPairIds] = useState<string[]>([]);
+  const [wrongPairFlash, setWrongPairFlash] = useState<string | null>(null);
+
   // Speaking practice state
   const [isListeningMic, setIsListeningMic] = useState(false);
   const [spokenTranscript, setSpokenTranscript] = useState('');
   const [speakError, setSpeakError] = useState<string | null>(null);
   const stopListeningRef = useRef<(() => void) | null>(null);
 
-  // Challenge input state
+  // Standard challenge input state
   const [selectedMcq, setSelectedMcq] = useState<string>('');
   const [builtIndices, setBuiltIndices] = useState<number[]>([]);
   const [typedValue, setTypedValue] = useState<string>('');
@@ -200,16 +258,24 @@ export function SessionRunner({
 
   const currentChallenge = queue[currentIdx];
 
+  const shuffledRightPairs = useMemo(() => {
+    if (!currentChallenge?.matchPairs) return [];
+    return deterministicShuffle(currentChallenge.matchPairs, currentIdx + 5);
+  }, [currentChallenge, currentIdx]);
+
   const hasSpeakStage = lesson !== null && speakTarget !== null;
-  const totalSteps = (lesson ? 1 : 0) + queue.length + (hasSpeakStage ? 1 : 0);
+  const preChallengeSteps = lesson ? 2 : 0;
+  const totalSteps = preChallengeSteps + queue.length + (hasSpeakStage ? 1 : 0);
   const completedSteps =
     phase === 'summary'
       ? totalSteps
-      : phase === 'input'
+      : phase === 'intro'
       ? 0
+      : phase === 'input'
+      ? 1
       : phase === 'speak'
-      ? (lesson ? 1 : 0) + queue.length
-      : (lesson ? 1 : 0) + currentIdx + (feedback ? 1 : 0);
+      ? preChallengeSteps + queue.length
+      : preChallengeSteps + currentIdx + (feedback ? 1 : 0);
   const progressPct = totalSteps > 0 ? Math.round((completedSteps / totalSteps) * 100) : 100;
 
   const speakScore = useMemo(() => {
@@ -219,9 +285,9 @@ export function SessionRunner({
     return scoreSpokenSentence(spokenTranscript, speakTarget.exampleSentence);
   }, [speakTarget, spokenTranscript]);
 
-  function playAudio(text: string) {
+  function playAudio(text: string, customRate?: number) {
     setSpeechError(null);
-    speakText(text, pack.speechLocale, speechRate, {
+    speakText(text, pack.speechLocale, customRate ?? speechRate, {
       onStart: () => setIsSpeaking(true),
       onEnd: () => setIsSpeaking(false),
       onError: (msg) => {
@@ -241,13 +307,17 @@ export function SessionRunner({
     setSelectedMcq('');
     setBuiltIndices([]);
     setTypedValue('');
+    setSelectedLeftId(null);
+    setSelectedRightId(null);
+    setMatchedPairIds([]);
+    setWrongPairFlash(null);
     setValidationError(null);
     setFeedback(null);
   }
 
   function getSubmittedAnswer(): string {
     if (!currentChallenge) return '';
-    if (currentChallenge.kind === 'mcq') return selectedMcq;
+    if (currentChallenge.kind === 'mcq' || currentChallenge.kind === 'listen') return selectedMcq;
     if (currentChallenge.kind === 'build') {
       const bank = currentChallenge.wordBank ?? [];
       return builtIndices.map((idx) => bank[idx]).join(' ');
@@ -286,13 +356,62 @@ export function SessionRunner({
     setPhase('summary');
   }
 
+  function tryMatchPair(leftId: string, rightId: string) {
+    if (!currentChallenge?.matchPairs) return;
+    setWrongPairFlash(null);
+
+    if (leftId === rightId) {
+      playCorrectChime();
+      const nextMatched = [...matchedPairIds, leftId];
+      setMatchedPairIds(nextMatched);
+      setSelectedLeftId(null);
+      setSelectedRightId(null);
+
+      if (nextMatched.length === currentChallenge.matchPairs.length) {
+        setTotalAttempts((n) => n + 1);
+        setCorrectAttempts((n) => n + 1);
+        setFeedback({
+          isCorrect: true,
+          userAnswer: 'matched'
+        });
+      }
+      return;
+    }
+
+    playWrongThud();
+    setWrongPairFlash(`${leftId}:${rightId}`);
+    setSelectedLeftId(null);
+    setSelectedRightId(null);
+  }
+
+  function handleSelectMatchLeft(id: string, term: string) {
+    if (matchedPairIds.includes(id) || feedback) return;
+    playAudio(term);
+    if (selectedRightId) {
+      tryMatchPair(id, selectedRightId);
+    } else {
+      playTapPop();
+      setSelectedLeftId(id);
+    }
+  }
+
+  function handleSelectMatchRight(id: string) {
+    if (matchedPairIds.includes(id) || feedback) return;
+    if (selectedLeftId) {
+      tryMatchPair(selectedLeftId, id);
+    } else {
+      playTapPop();
+      setSelectedRightId(id);
+    }
+  }
+
   function handleCheckAnswer() {
-    if (!currentChallenge || feedback) return;
+    if (!currentChallenge || feedback || currentChallenge.kind === 'match') return;
 
     const rawAnswer = getSubmittedAnswer().trim();
     if (!rawAnswer) {
       setValidationError(
-        currentChallenge.kind === 'mcq'
+        currentChallenge.kind === 'mcq' || currentChallenge.kind === 'listen'
           ? 'Pilih salah satu kartu jawaban terlebih dahulu.'
           : currentChallenge.kind === 'build'
           ? 'Susun minimal satu kata ke kotak jawaban terlebih dahulu.'
@@ -324,8 +443,6 @@ export function SessionRunner({
 
     const targetVocab = vocabMap[currentChallenge.targetVocabId];
     if (targetVocab) {
-      // During a lesson, keep any phrase missed once flagged for future SRS review
-      // instead of clearing its due status on an immediate in-session retry.
       const alreadyMissedInLesson =
         lesson !== null && missedVocabIds.includes(currentChallenge.targetVocabId);
       if (!result.isCorrect || !alreadyMissedInLesson) {
@@ -492,7 +609,7 @@ export function SessionRunner({
             </span>
             <button
               type="button"
-              className="btn-brand"
+              className="btn-success"
               onClick={() => {
                 playCorrectChime();
                 setHearts(5);
@@ -503,12 +620,101 @@ export function SessionRunner({
           </div>
         )}
 
+        {/* STAGE 0: BUSUU-STYLE INTRO FLASHCARDS + CULTURAL TIP */}
+        {phase === 'intro' && lesson && (
+          <section className="passage-card" aria-labelledby="intro-heading">
+            <div className="passage-header">
+              <div>
+                <p className="passage-kicker">Tahap 1: Kenalan Kata & Suara (Pemula Ramah)</p>
+                <h1 id="intro-heading" className="passage-title">
+                  {lesson.newVocab.length} Ungkapan Inti Sesi Ini
+                </h1>
+              </div>
+              <VolarisCompanion mood="happy" size={58} />
+            </div>
+
+            <p style={{ margin: 0, fontSize: '0.92rem', color: 'var(--ink-muted)' }}>
+              Dengarkan lafal penutur asli dan coba tebak maknanya dari petunjuk konteks sebelum
+              masuk ke dialog utuh.
+            </p>
+
+            <div className="intro-cards-grid">
+              {lesson.newVocab.map((item) => {
+                const isRevealed = Boolean(introRevealedIds[item.id]);
+                return (
+                  <article key={item.id} className="intro-vocab-card">
+                    <div className="intro-card-top">
+                      <div>
+                        <h2 className="intro-card-term">{item.term}</h2>
+                        <span className="vocab-pronunciation">Lafal: {item.pronunciation}</span>
+                      </div>
+                      <button
+                        type="button"
+                        className="icon-btn is-compact"
+                        aria-label={`Dengarkan ${item.term}`}
+                        onClick={() => playAudio(item.term)}
+                      >
+                        <SpeakerIcon size={17} />
+                      </button>
+                    </div>
+
+                    <p className="intro-card-clue">{item.contextClue}</p>
+
+                    {!isRevealed ? (
+                      <button
+                        type="button"
+                        className="btn-secondary"
+                        style={{ width: '100%' }}
+                        onClick={() => {
+                          playTapPop();
+                          setIntroRevealedIds((prev) => ({ ...prev, [item.id]: true }));
+                        }}
+                      >
+                        Lihat Arti & Contoh
+                      </button>
+                    ) : (
+                      <div className="intro-card-meaning">
+                        <strong>{item.meaningId}</strong>
+                        <span>{item.exampleSentence}</span>
+                      </div>
+                    )}
+                  </article>
+                );
+              })}
+            </div>
+
+            {lesson.culturalTip && (
+              <aside className="culture-tip-box">
+                <strong className="culture-tip-label">Tips Penutur Asli & Budaya</strong>
+                <p style={{ margin: 0, fontSize: '0.92rem' }}>{lesson.culturalTip}</p>
+              </aside>
+            )}
+
+            <div className="session-actions">
+              <span style={{ fontSize: '0.84rem', color: 'var(--ink-muted)' }}>
+                Sudah akrab dengan suaranya? Mari lihat dalam dialog nyata.
+              </span>
+              <button
+                type="button"
+                className="btn-primary"
+                onClick={() => {
+                  stopSpeech();
+                  playTapPop();
+                  setPhase('input');
+                }}
+              >
+                Lanjut ke Dialog i+1
+              </button>
+            </div>
+          </section>
+        )}
+
         {/* STAGE 1: COMPREHENSIBLE INPUT (i + 1) WITH CHARACTER DIALOGUE BUBBLES */}
         {phase === 'input' && lesson && (
           <section className="passage-card" aria-labelledby="passage-heading">
             <div className="passage-header">
               <div>
-                <p className="passage-kicker">Tahap 1: Comprehensible Input (i + 1)</p>
+                <p className="passage-kicker">Tahap 2: Comprehensible Input (i + 1)</p>
                 <h1 id="passage-heading" className="passage-title">
                   {lesson.passageTitle}
                 </h1>
@@ -517,7 +723,7 @@ export function SessionRunner({
               <div className="audio-controls-row">
                 <button
                   type="button"
-                  className="btn-secondary btn-3d-subtle"
+                  className="btn-secondary"
                   onClick={playWholePassage}
                 >
                   <SpeakerIcon size={18} />
@@ -610,7 +816,7 @@ export function SessionRunner({
                   <div>
                     <button
                       type="button"
-                      className="btn-secondary btn-3d-subtle"
+                      className="btn-secondary"
                       onClick={() => {
                         playTapPop();
                         setRevealedMeaningIds((prev) => ({
@@ -637,43 +843,56 @@ export function SessionRunner({
             )}
 
             <div className="session-actions">
-              <button
-                type="button"
-                className="btn-secondary btn-3d-subtle"
-                aria-expanded={showFullTranslation}
-                onClick={() => {
-                  playTapPop();
-                  setShowFullTranslation((prev) => !prev);
-                }}
-              >
-                {showFullTranslation
-                  ? 'Sembunyikan Terjemahan'
-                  : 'Buka Terjemahan (jika buntu)'}
-              </button>
+              <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px' }}>
+                <button
+                  type="button"
+                  className="btn-ghost"
+                  onClick={() => setPhase('intro')}
+                >
+                  Kembali ke Kartu Kata
+                </button>
+                <button
+                  type="button"
+                  className="btn-secondary"
+                  aria-expanded={showFullTranslation}
+                  onClick={() => {
+                    playTapPop();
+                    setShowFullTranslation((prev) => !prev);
+                  }}
+                >
+                  {showFullTranslation
+                    ? 'Sembunyikan Terjemahan'
+                    : 'Buka Terjemahan (jika buntu)'}
+                </button>
+              </div>
 
               <button
                 type="button"
-                className="btn-primary btn-3d"
+                className="btn-primary"
                 onClick={() => {
                   stopSpeech();
                   playTapPop();
                   setPhase('challenge');
                 }}
               >
-                Lanjut ke Tantangan Active Recall
+                Lanjut ke Latihan Interaktif
               </button>
             </div>
           </section>
         )}
 
-        {/* STAGE 2: TACTILE 3D ACTIVE RECALL CHALLENGES */}
+        {/* STAGE 2: SCAFFOLDED INTERACTIVE CHALLENGES */}
         {phase === 'challenge' && currentChallenge && (
           <section className="challenge-card" aria-labelledby="challenge-heading">
             <div className="challenge-top-row">
               <span className="passage-kicker" style={{ margin: 0 }}>
                 {currentChallenge.isReviewCard
                   ? currentChallenge.sourceLessonTitle ?? 'Ulangan Memori'
-                  : `Tantangan ${currentIdx + 1} dari ${queue.length}`}
+                  : currentChallenge.kind === 'match'
+                  ? `Latihan ${currentIdx + 1} dari ${queue.length}: Cocokkan Pasangan`
+                  : currentChallenge.kind === 'listen'
+                  ? `Latihan ${currentIdx + 1} dari ${queue.length}: Latihan Dengar`
+                  : `Latihan ${currentIdx + 1} dari ${queue.length}`}
               </span>
               {currentChallenge.isReviewCard && (
                 <span className="review-tag">
@@ -692,7 +911,7 @@ export function SessionRunner({
                       : 'thinking'
                     : 'neutral'
                 }
-                size={64}
+                size={62}
               />
               <h1 id="challenge-heading" className="challenge-prompt">
                 {currentChallenge.promptId}
@@ -715,7 +934,109 @@ export function SessionRunner({
               </div>
             )}
 
-            {/* 2x2 Tactile Illustrated Choice Cards (MCQ) */}
+            {/* TYPE A: MATCH PAIRS (Duolingo tactile pair game) */}
+            {currentChallenge.kind === 'match' && currentChallenge.matchPairs && (
+              <div className="match-pairs-grid" aria-label="Cocokkan pasangan kata dan arti">
+                <div className="match-col">
+                  <span className="match-col-label">{pack.nameId}</span>
+                  {currentChallenge.matchPairs.map((pair) => {
+                    const matched = matchedPairIds.includes(pair.id);
+                    const selected = selectedLeftId === pair.id;
+                    const isWrongFlash = wrongPairFlash?.startsWith(`${pair.id}:`);
+                    return (
+                      <button
+                        key={pair.id}
+                        type="button"
+                        disabled={matched}
+                        aria-pressed={selected}
+                        className={`match-tile${matched ? ' is-matched' : ''}${
+                          selected ? ' is-selected' : ''
+                        }${isWrongFlash ? ' is-wrong' : ''}`}
+                        onClick={() => handleSelectMatchLeft(pair.id, pair.left)}
+                      >
+                        <span>{pair.left}</span>
+                        {matched && <CheckMarkIcon size={16} />}
+                      </button>
+                    );
+                  })}
+                </div>
+
+                <div className="match-col">
+                  <span className="match-col-label">Bahasa Indonesia</span>
+                  {shuffledRightPairs.map((pair) => {
+                    const matched = matchedPairIds.includes(pair.id);
+                    const selected = selectedRightId === pair.id;
+                    const isWrongFlash = wrongPairFlash?.endsWith(`:${pair.id}`);
+                    return (
+                      <button
+                        key={pair.id}
+                        type="button"
+                        disabled={matched}
+                        aria-pressed={selected}
+                        className={`match-tile${matched ? ' is-matched' : ''}${
+                          selected ? ' is-selected' : ''
+                        }${isWrongFlash ? ' is-wrong' : ''}`}
+                        onClick={() => handleSelectMatchRight(pair.id)}
+                      >
+                        <span>{pair.right}</span>
+                        {matched && <CheckMarkIcon size={16} />}
+                      </button>
+                    );
+                  })}
+                </div>
+              </div>
+            )}
+
+            {/* TYPE B: LISTENING DRILL (Audio-first Duolingo/Busuu style) */}
+            {currentChallenge.kind === 'listen' && currentChallenge.audioText && (
+              <>
+                <div className="listen-player-box">
+                  <button
+                    type="button"
+                    className="listen-big-btn"
+                    onClick={() => playAudio(currentChallenge.audioText!, 0.96)}
+                  >
+                    <SpeakerIcon size={26} />
+                    <span>{isSpeaking ? 'Memutar audio...' : 'Putar Suara (Normal)'}</span>
+                  </button>
+                  <button
+                    type="button"
+                    className="btn-secondary"
+                    onClick={() => playAudio(currentChallenge.audioText!, 0.68)}
+                  >
+                    Putar Lambat (0.68x)
+                  </button>
+                </div>
+
+                {currentChallenge.options && (
+                  <div className="listen-options-grid" role="radiogroup" aria-label="Pilihan hasil dengar">
+                    {currentChallenge.options.map((opt, idx) => {
+                      const isSelected = selectedMcq === opt;
+                      return (
+                        <button
+                          key={opt}
+                          type="button"
+                          role="radio"
+                          aria-checked={isSelected}
+                          disabled={feedback !== null}
+                          className={`listen-option-btn${isSelected ? ' is-selected' : ''}`}
+                          onClick={() => {
+                            playTapPop();
+                            setSelectedMcq(opt);
+                            setValidationError(null);
+                          }}
+                        >
+                          <span className="mcq-card-index is-inline">{idx + 1}</span>
+                          <span>{opt}</span>
+                        </button>
+                      );
+                    })}
+                  </div>
+                )}
+              </>
+            )}
+
+            {/* TYPE C: 2x2 ILLUSTRATED VISUAL CHOICE CARDS */}
             {currentChallenge.kind === 'mcq' && currentChallenge.options && (
               <div className="mcq-visual-grid" role="radiogroup" aria-label="Pilihan jawaban">
                 {currentChallenge.options.map((opt, idx) => {
@@ -745,7 +1066,7 @@ export function SessionRunner({
               </div>
             )}
 
-            {/* Tactile 3D Sentence Builder */}
+            {/* TYPE D: SENTENCE BUILDER */}
             {currentChallenge.kind === 'build' && currentChallenge.wordBank && (
               <div style={{ display: 'flex', flexDirection: 'column', gap: '16px' }}>
                 <div className="answer-tray" aria-label="Susunan kalimat pilihanmu">
@@ -794,7 +1115,7 @@ export function SessionRunner({
               </div>
             )}
 
-            {/* Typed Production + Tactile Diacritic Keys */}
+            {/* TYPE E: TYPED PRODUCTION + DIACRITIC BAR */}
             {currentChallenge.kind === 'type' && (
               <div className="field-group">
                 <label htmlFor="typed-answer-input" className="field-label">
@@ -897,7 +1218,9 @@ export function SessionRunner({
                       type="button"
                       className="icon-btn"
                       aria-label="Dengarkan versi penutur asli"
-                      onClick={() => playAudio(currentChallenge.naturalAnswer)}
+                      onClick={() =>
+                        playAudio(currentChallenge.audioText ?? currentChallenge.naturalAnswer)
+                      }
                     >
                       <SpeakerIcon size={18} />
                     </button>
@@ -919,23 +1242,37 @@ export function SessionRunner({
               {lesson && currentIdx === 0 && !feedback ? (
                 <button
                   type="button"
-                  className="btn-secondary btn-3d-subtle"
+                  className="btn-secondary"
                   onClick={() => setPhase('input')}
                 >
                   Baca Ulang Dialog
                 </button>
               ) : (
                 <span style={{ fontSize: '0.84rem', color: 'var(--ink-muted)' }}>
-                  {feedback
+                  {currentChallenge.kind === 'match' && !feedback
+                    ? `Pasangan cocok: ${matchedPairIds.length} dari ${
+                        currentChallenge.matchPairs?.length ?? 0
+                      }`
+                    : feedback
                     ? 'Lanjutkan setelah membaca umpan balik.'
                     : 'Coba jawab dulu sebelum melihat kunci.'}
                 </span>
               )}
 
-              {!feedback ? (
+              {currentChallenge.kind === 'match' ? (
+                feedback && (
+                  <button
+                    type="button"
+                    className="btn-success"
+                    onClick={handleContinueAfterFeedback}
+                  >
+                    Lanjut ke Latihan Dengar
+                  </button>
+                )
+              ) : !feedback ? (
                 <button
                   type="button"
-                  className="btn-primary btn-3d"
+                  className="btn-primary"
                   onClick={handleCheckAnswer}
                 >
                   Periksa Jawaban
@@ -943,7 +1280,7 @@ export function SessionRunner({
               ) : (
                 <button
                   type="button"
-                  className="btn-brand btn-3d-brand"
+                  className="btn-success"
                   onClick={handleContinueAfterFeedback}
                 >
                   {currentIdx + 1 < queue.length
@@ -957,7 +1294,7 @@ export function SessionRunner({
           </section>
         )}
 
-        {/* STAGE 2.5: INTERACTIVE SPEAK THIS SENTENCE (WAVEFORM + MICROPHONE) */}
+        {/* STAGE 2.5: SPEAK THIS SENTENCE (WAVEFORM + MICROPHONE) */}
         {phase === 'speak' && speakTarget && (
           <section className="speak-card" aria-labelledby="speak-heading">
             <span className="passage-kicker">Latihan Pengucapan (Speak This Sentence)</span>
@@ -984,7 +1321,6 @@ export function SessionRunner({
               </p>
             </div>
 
-            {/* Interactive Waveform + Mic Trigger */}
             <div className={`waveform-dock${isListeningMic || isSpeaking ? ' is-active' : ''}`}>
               <div className="waveform-bars" aria-hidden="true">
                 {WAVEFORM_BARS.map((heightPct, idx) => (
@@ -1013,7 +1349,7 @@ export function SessionRunner({
             <div className="speak-helper-row">
               <button
                 type="button"
-                className="btn-secondary btn-3d-subtle"
+                className="btn-secondary"
                 onClick={() => playAudio(speakTarget.exampleSentence)}
               >
                 <SpeakerIcon size={18} />
@@ -1069,7 +1405,7 @@ export function SessionRunner({
                 </button>
                 <button
                   type="button"
-                  className="btn-primary btn-3d"
+                  className="btn-primary"
                   onClick={finalizeSession}
                 >
                   {speakScore.passed ? 'Selesaikan Sesi' : 'Lanjut ke Ringkasan'}
@@ -1107,7 +1443,7 @@ export function SessionRunner({
                 </span>
               </div>
               <div className="progress-track is-chunky">
-                <div className="progress-fill is-accent" style={{ width: `${levelBarPct}%` }} />
+                <div className="progress-fill" style={{ width: `${levelBarPct}%` }} />
               </div>
             </div>
 
@@ -1147,7 +1483,7 @@ export function SessionRunner({
             <div style={{ width: '100%', display: 'flex', justifyContent: 'center' }}>
               <button
                 type="button"
-                className="btn-primary btn-3d"
+                className="btn-primary"
                 style={{ minWidth: '240px' }}
                 onClick={() => {
                   playTapPop();

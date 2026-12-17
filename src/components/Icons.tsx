@@ -113,15 +113,15 @@ export function VolarisMark({ size = 28 }: { size?: number }) {
       aria-hidden="true"
       style={{ flexShrink: 0 }}
     >
-      <rect width="32" height="32" rx="7" fill="var(--brand)" />
+      <rect width="32" height="32" rx="8" fill="var(--brand)" />
       <path
         d="M9.5 10.5L16 23.5L22.5 10.5"
         stroke="var(--brand-on)"
-        strokeWidth="2.6"
+        strokeWidth="2.7"
         strokeLinecap="square"
         strokeLinejoin="miter"
       />
-      <path d="M14.5 7.2L19 5.3" stroke="var(--accent)" strokeWidth="2.2" strokeLinecap="square" />
+      <path d="M14.5 7.2L19 5.3" stroke="var(--gold)" strokeWidth="2.3" strokeLinecap="square" />
     </svg>
   );
 }
