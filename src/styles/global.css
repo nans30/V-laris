@@ -3310,3 +3310,87 @@
     transition: none;
   }
 }
+
+/* === Quick Drill (2-Minute Practice Hub) === */
+.quick-drill-section {
+  margin-top: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.quick-drill-sub {
+  margin: 4px 0 0;
+  font-size: 0.85rem;
+  color: var(--ink-muted);
+}
+
+.quick-drill-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+
+@media (min-width: 600px) {
+  .quick-drill-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.quick-drill-card {
+  width: 100%;
+  padding: 16px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-hairline);
+  background-color: var(--bg-subtle);
+  color: var(--ink-primary);
+  font-family: inherit;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  transition: border-color 140ms ease, background-color 140ms ease, transform 100ms ease;
+}
+
+.quick-drill-card:hover {
+  border-color: var(--brand);
+  background-color: var(--brand-tint);
+}
+
+.quick-drill-card:active {
+  transform: scale(0.99);
+}
+
+.quick-drill-top {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.quick-drill-xp {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--brand-tint-ink);
+}
+
+.quick-drill-title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--ink-primary);
+}
+
+.quick-drill-desc {
+  font-size: 0.84rem;
+  line-height: 1.45;
+  color: var(--ink-muted);
+}
+
+.quick-drill-cta {
+  margin-top: auto;
+  padding-top: 4px;
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--brand);
+}

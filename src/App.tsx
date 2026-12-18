@@ -9,6 +9,11 @@ import { ReviewQueue } from './components/ReviewQueue';
 import { SessionRunner } from './components/SessionRunner';
 import { getLessonIdsBelowLevel } from './lib/placement';
 import {
+  buildQuickDrill,
+  type QuickDrillConfig,
+  type QuickDrillMode
+} from './lib/quickDrill';
+import {
   applyPlacementCompletion,
   applySessionCompletion,
   clearUserState,
@@ -32,8 +37,9 @@ export function App() {
 
   const [activeTab, setActiveTab] = useState<NavTab>('learn');
   const [activeSession, setActiveSession] = useState<{
-    mode: 'lesson' | 'srs';
+    mode: 'lesson' | 'srs' | 'drill';
     lesson: Lesson | null;
+    customDrill?: QuickDrillConfig | null;
   } | null>(null);
   const [placementOpen, setPlacementOpen] = useState(false);
   const [flashcardMode, setFlashcardMode] = useState<FlashcardFilterMode | null>(null);
@@ -141,6 +147,12 @@ export function App() {
     }, 80);
   }
 
+  function handleStartQuickDrill(mode: QuickDrillMode) {
+    const preferredLevel = userState.languages[userState.activeLanguage].preferredLevel;
+    const drill = buildQuickDrill(userState.activeLanguage, preferredLevel, mode);
+    setActiveSession({ mode: 'drill', lesson: null, customDrill: drill });
+  }
+
   async function handleInstallPwa() {
     if (!installEvent) return;
     await installEvent.prompt();
@@ -183,6 +195,7 @@ export function App() {
       <SessionRunner
         language={userState.activeLanguage}
         lesson={activeSession.lesson}
+        customDrill={activeSession.customDrill ?? null}
         currentLangXp={userState.languages[userState.activeLanguage].xp}
         srsQueueForSession={dueRecords}
         initialSrsMap={userState.srs}
@@ -248,6 +261,7 @@ export function App() {
           language={userState.activeLanguage}
           dueRecords={dueRecords}
           onStartSrsSession={() => setActiveSession({ mode: 'srs', lesson: null })}
+          onStartQuickDrill={handleStartQuickDrill}
           onOpenFlashcards={() => setFlashcardMode(dueRecords.length > 0 ? 'due' : 'all')}
           onGoToLearn={() => setActiveTab('learn')}
           onSpeechError={setSpeechToast}

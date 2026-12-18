@@ -45,6 +45,12 @@ import {
 interface SessionRunnerProps {
   language: LanguageCode;
   lesson: Lesson | null;
+  customDrill?: {
+    title: string;
+    subtitle: string;
+    challenges: LessonChallenge[];
+    xpReward: number;
+  } | null;
   currentLangXp: number;
   srsQueueForSession: SrsRecord[];
   initialSrsMap: Record<string, SrsRecord>;
@@ -157,6 +163,7 @@ const CHALLENGE_KIND_LABEL: Record<string, string> = {
 export function SessionRunner({
   language,
   lesson,
+  customDrill = null,
   currentLangXp,
   srsQueueForSession,
   initialSrsMap,
@@ -171,6 +178,10 @@ export function SessionRunner({
   // Use v3 handcrafted scaffolded challenges directly when authored;
   // fallback to synthetic match/listen only for legacy lessons without them.
   const initialQueue = useMemo<LessonChallenge[]>(() => {
+    if (customDrill && customDrill.challenges.length > 0) {
+      return customDrill.challenges;
+    }
+
     if (!lesson) {
       return srsQueueForSession
         .slice(0, 5)
@@ -231,7 +242,7 @@ export function SessionRunner({
     };
 
     return [matchChallenge, listenChallenge, ...lesson.challenges, ...injectedReviews];
-  }, [lesson, srsQueueForSession, allMeanings]);
+  }, [lesson, customDrill, srsQueueForSession, allMeanings]);
 
   const speakTarget = lesson?.newVocab[0] ?? null;
   const hasIntroStage = lesson !== null && lesson.newVocab.length > 0;
@@ -377,7 +388,11 @@ export function SessionRunner({
     }
 
     const accuracyRatio = totalAttempts > 0 ? correctAttempts / totalAttempts : 1;
-    const baseXp = lesson ? lesson.xpReward : Math.max(20, queue.length * 10);
+    const baseXp = lesson
+      ? lesson.xpReward
+      : customDrill
+      ? customDrill.xpReward
+      : Math.max(20, queue.length * 10);
     const earnedXp = Math.max(15, Math.round(baseXp * (0.65 + 0.35 * accuracyRatio)));
 
     if (!completionSaved) {
@@ -560,7 +575,11 @@ export function SessionRunner({
   const accuracyPct =
     totalAttempts > 0 ? Math.round((correctAttempts / totalAttempts) * 100) : 100;
   const computedXp = (() => {
-    const baseXp = lesson ? lesson.xpReward : Math.max(20, queue.length * 10);
+    const baseXp = lesson
+      ? lesson.xpReward
+      : customDrill
+      ? customDrill.xpReward
+      : Math.max(20, queue.length * 10);
     const ratio = totalAttempts > 0 ? correctAttempts / totalAttempts : 1;
     return Math.max(15, Math.round(baseXp * (0.65 + 0.35 * ratio)));
   })();
@@ -588,7 +607,11 @@ export function SessionRunner({
           <div className="session-progress-wrap">
             <div className="session-step-meta">
               <span>
-                {lesson ? lesson.title : `Ulangan Spaced Repetition (${pack.nativeName})`}
+                {lesson
+                  ? lesson.title
+                  : customDrill
+                  ? customDrill.title
+                  : `Ulangan Spaced Repetition (${pack.nativeName})`}
               </span>
               <span>{progressPct}%</span>
             </div>
@@ -1564,13 +1587,19 @@ export function SessionRunner({
             <div style={{ textAlign: 'center' }}>
               <p className="passage-kicker">Sesi Selesai</p>
               <h1 id="summary-heading" className="page-title">
-                {lesson ? `Tuntas: ${lesson.title}` : 'Ulangan Memori Selesai'}
+                {lesson
+                  ? `Tuntas: ${lesson.title}`
+                  : customDrill
+                  ? `Tuntas: ${customDrill.title}`
+                  : 'Ulangan Memori Selesai'}
               </h1>
               <p className="page-subtitle" style={{ marginInline: 'auto' }}>
                 {lesson
                   ? lesson.newVocab.length > 0
                     ? `${lesson.newVocab.length} ungkapan baru sudah masuk ke Kamus Kontekstual ${pack.nameId}.`
                     : `Ujian sintesis ${lesson.title} tuntas! Seluruh pola bab ini makin mantap di memori.`
+                  : customDrill
+                  ? 'Latihan kilat selesai! Setiap ungkapan yang keliru otomatis masuk ke antrean Ulangi (SRS).'
                   : 'Jadwal pengulangan Spaced Repetition untuk ungkapan tadi sudah diperbarui.'}
               </p>
             </div>

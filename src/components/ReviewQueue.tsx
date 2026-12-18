@@ -1,4 +1,6 @@
 import { LANGUAGE_PACKS } from '../data';
+import { QUICK_DRILL_MODES, type QuickDrillMode } from '../lib/quickDrill';
+import { playTapPop } from '../lib/soundFx';
 import { speakText } from '../lib/speech';
 import type { LanguageCode, SrsRecord } from '../types/curriculum';
 import { SpeakerIcon } from './Icons';
@@ -7,6 +9,7 @@ interface ReviewQueueProps {
   language: LanguageCode;
   dueRecords: SrsRecord[];
   onStartSrsSession: () => void;
+  onStartQuickDrill: (mode: QuickDrillMode) => void;
   onOpenFlashcards: () => void;
   onGoToLearn: () => void;
   onSpeechError: (msg: string) => void;
@@ -16,6 +19,7 @@ export function ReviewQueue({
   language,
   dueRecords,
   onStartSrsSession,
+  onStartQuickDrill,
   onOpenFlashcards,
   onGoToLearn,
   onSpeechError
@@ -112,6 +116,44 @@ export function ReviewQueue({
           </div>
         </div>
       )}
+
+      {/* Mode Latihan Kilat (2 Menit) Hub */}
+      <section className="quick-drill-section" aria-labelledby="quick-drill-heading">
+        <div className="figma-section-row">
+          <div>
+            <h2 id="quick-drill-heading" className="figma-section-title">
+              Latihan Kilat (2 Menit)
+            </h2>
+            <p className="quick-drill-sub">
+              Pilih fokus latihan acak ({pack.nameId}) sesuai level aktifmu untuk jaga streak harian.
+            </p>
+          </div>
+        </div>
+
+        <div className="quick-drill-grid">
+          {QUICK_DRILL_MODES.map((drill) => (
+            <button
+              key={drill.mode}
+              type="button"
+              className="quick-drill-card"
+              onClick={() => {
+                playTapPop();
+                onStartQuickDrill(drill.mode);
+              }}
+            >
+              <div className="quick-drill-top">
+                <span className="unit-level-tag" style={{ margin: 0 }}>
+                  {drill.badge}
+                </span>
+                <span className="quick-drill-xp">+25 XP</span>
+              </div>
+              <strong className="quick-drill-title">{drill.title}</strong>
+              <span className="quick-drill-desc">{drill.description}</span>
+              <span className="quick-drill-cta">Mulai ({drill.count} Soal)</span>
+            </button>
+          ))}
+        </div>
+      </section>
     </div>
   );
 }

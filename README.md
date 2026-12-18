@@ -17,6 +17,7 @@ Aplikasi web belajar bahasa multi-bahasa (PWA) untuk Bahasa Inggris, Jerman, Pra
 5. **Umpan Balik Ringkas & Panduan Unit:** Penjelasan kesalahan 1-2 kalimat beserta versi alami penutur asli, serta modal **Panduan Unit** (pola inti, catatan budaya, **Jebakan Umum**, dan frasa kunci ber-audio) di setiap unit.
 6. **Tes Penempatan Adaptif (2 Menit):** Kuis diagnostik 5 soal adaptif (`A1.1` sampai `B2`) yang tersedia di banner awal dan dropdown level CEFR, dilengkapi tombol *Belum tahu (Lewati)*, pelacakan lintasan level, bonus `+30 XP`, dan opsi lompat langsung ke bab rekomendasi.
 7. **Flashcard 3D Interaktif + SRS:** Tersedia di tab **Kamus** dan **Ulangi**. Mendukung animasi balik kartu 3D (dan shortcut keyboard `Spasi`, `1`, `2`), filter per level CEFR (`A1.1`–`B2`) / *Perlu Ulang* / *Dipelajari*, tombol *Acak*, arah dua sisi (`Asing -> ID` dan `ID -> Asing`), audio normal & lambat (`0.68x`), penilaian *Belum Ingat* / *Sudah Ingat* yang langsung memperbarui antrean SRS, serta bonus `+20 XP` tiap ronde.
+8. **Mode Latihan Kilat (2 Menit):** Tersedia di tab **Ulangi** dengan 4 paket fokus acak sesuai level CEFR aktifmu (**Latihan Dengar Kilat**, **Berburu Kesalahan**, **Susun Kalimat Cepat**, dan **Campuran Kilat 2 Menit**), masing-masing 5 soal berhadiah `+25 XP` dan terhubung langsung ke SRS.
 
 ## Cakupan Kurikulum CEFR v3 (5 Section, 20 Unit, 120 Pelajaran, 300 Ungkapan, 555 Latihan)
 
