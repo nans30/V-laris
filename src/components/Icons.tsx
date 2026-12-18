@@ -246,6 +246,175 @@ export function CircleXIcon({ size = 22 }: { size?: number }) {
   );
 }
 
+export function ChevronDownIcon({ size = 18 }: { size?: number }) {
+  return (
+    <svg
+      width={size}
+      height={size}
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth={2}
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      aria-hidden="true"
+    >
+      <path d="m6 9 6 6 6-6" />
+    </svg>
+  );
+}
+
+export function FlameOutlineIcon({ size = 20 }: { size?: number }) {
+  return (
+    <svg
+      width={size}
+      height={size}
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth={1.85}
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      aria-hidden="true"
+    >
+      <path d="M12.5 3.5c.8 2.8-1 4.4-1 6.2 0 1 .7 1.8 1.7 1.8 1.4 0 2.3-1.4 2.3-3.2 2 1.6 3.5 4 3.5 6.7a7 7 0 0 1-14 0c0-3.8 2.7-6.9 7.5-11.5Z" />
+    </svg>
+  );
+}
+
+export function StarOutlineIcon({ size = 20 }: { size?: number }) {
+  return (
+    <svg
+      width={size}
+      height={size}
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth={1.85}
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      aria-hidden="true"
+    >
+      <polygon points="12 3.5 14.7 9 20.8 9.8 16.4 14.1 17.5 20.1 12 17.2 6.5 20.1 7.6 14.1 3.2 9.8 9.3 9 12 3.5" />
+    </svg>
+  );
+}
+
+export function SearchIcon({ size = 20 }: { size?: number }) {
+  return (
+    <svg
+      width={size}
+      height={size}
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth={1.9}
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      aria-hidden="true"
+    >
+      <circle cx="11" cy="11" r="7" />
+      <path d="m20 20-3.5-3.5" />
+    </svg>
+  );
+}
+
+export function MasteryBarsIcon({ level = 1, size = 20 }: { level?: 0 | 1 | 2 | 3; size?: number }) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" aria-hidden="true">
+      <rect
+        x="4"
+        y="13"
+        width="4"
+        height="7"
+        rx="1.5"
+        fill={level >= 1 ? 'currentColor' : 'none'}
+        stroke="currentColor"
+        strokeWidth="1.6"
+      />
+      <rect
+        x="10"
+        y="9"
+        width="4"
+        height="11"
+        rx="1.5"
+        fill={level >= 2 ? 'currentColor' : 'none'}
+        stroke="currentColor"
+        strokeWidth="1.6"
+      />
+      <rect
+        x="16"
+        y="5"
+        width="4"
+        height="15"
+        rx="1.5"
+        fill={level >= 3 ? 'currentColor' : 'none'}
+        stroke="currentColor"
+        strokeWidth="1.6"
+      />
+    </svg>
+  );
+}
+
+/** Circular language flag matching Figma Book Screen top-left circular flag */
+export function LanguageFlagCircle({
+  code,
+  size = 42
+}: {
+  code: 'en' | 'de' | 'fr' | 'es';
+  size?: number;
+}) {
+  return (
+    <svg
+      width={size}
+      height={size}
+      viewBox="0 0 40 40"
+      fill="none"
+      aria-hidden="true"
+      style={{ borderRadius: '999px', flexShrink: 0, display: 'block' }}
+    >
+      <defs>
+        <clipPath id={`flag-clip-${code}`}>
+          <circle cx="20" cy="20" r="20" />
+        </clipPath>
+      </defs>
+      <g clipPath={`url(#flag-clip-${code})`}>
+        {code === 'de' && (
+          <>
+            <rect width="40" height="13.4" y="0" fill="#18181B" />
+            <rect width="40" height="13.4" y="13.3" fill="#DC2626" />
+            <rect width="40" height="13.4" y="26.6" fill="#FACC15" />
+          </>
+        )}
+        {code === 'fr' && (
+          <>
+            <rect width="13.4" height="40" x="0" fill="#1D4ED8" />
+            <rect width="13.4" height="40" x="13.3" fill="#FFFFFF" />
+            <rect width="13.4" height="40" x="26.6" fill="#DC2626" />
+          </>
+        )}
+        {code === 'es' && (
+          <>
+            <rect width="40" height="10" y="0" fill="#C81E1E" />
+            <rect width="40" height="20" y="10" fill="#FACC15" />
+            <rect width="40" height="10" y="30" fill="#C81E1E" />
+          </>
+        )}
+        {code === 'en' && (
+          <>
+            <rect width="40" height="40" fill="#1E3A8A" />
+            <path d="M0 0L40 40M40 0L0 40" stroke="#FFFFFF" strokeWidth="7" />
+            <path d="M0 0L40 40M40 0L0 40" stroke="#DC2626" strokeWidth="3.2" />
+            <path d="M20 0V40M0 20H40" stroke="#FFFFFF" strokeWidth="10" />
+            <path d="M20 0V40M0 20H40" stroke="#DC2626" strokeWidth="5.5" />
+          </>
+        )}
+      </g>
+      <circle cx="20" cy="20" r="19.5" stroke="rgba(19,19,19,0.08)" />
+    </svg>
+  );
+}
+
 export function SlidersIcon(props: IconProps) {
   return (
     <BaseSvg {...props}>

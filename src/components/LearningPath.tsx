@@ -1,11 +1,18 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { LANGUAGE_LIST, LANGUAGE_PACKS } from '../data';
 import { getChapterTestPhotoUrl, getLessonPhotoUrl } from '../lib/figmaAssets';
 import { playTapPop } from '../lib/soundFx';
-import { computeLevel } from '../lib/storage';
-import type { CefrLevel, LanguageCode, Lesson, UserState } from '../types/curriculum';
+import type { CefrLevel, LanguageCode, Lesson, Unit, UserState } from '../types/curriculum';
 import { GuidebookModal } from './GuidebookModal';
-import { BookmarkIcon, CheckMarkIcon, RepeatCycleIcon } from './Icons';
+import {
+  BookmarkIcon,
+  CheckMarkIcon,
+  ChevronDownIcon,
+  FlameOutlineIcon,
+  LanguageFlagCircle,
+  RepeatCycleIcon,
+  StarOutlineIcon
+} from './Icons';
 
 interface LearningPathProps {
   userState: UserState;
@@ -40,120 +47,181 @@ export function LearningPath({
     () => new Set(langProgress.completedLessonIds),
     [langProgress.completedLessonIds]
   );
-  const { level, currentXp, nextLevelXp } = computeLevel(langProgress.xp);
 
   const activeUnit =
     pack.units.find((u) => u.level === langProgress.preferredLevel) ?? pack.units[0];
 
-  const [guidebookOpen, setGuidebookOpen] = useState(false);
+  const [langMenuOpen, setLangMenuOpen] = useState(false);
+  const [levelMenuOpen, setLevelMenuOpen] = useState(false);
+  const [guidebookUnit, setGuidebookUnit] = useState<Unit | null>(null);
 
-  const totalLessonsInLang = pack.units.reduce((acc, u) => acc + u.lessons.length, 0);
-  const completedInLang = pack.units
-    .flatMap((u) => u.lessons)
-    .filter((l) => completedSet.has(l.id)).length;
+  const langMenuRef = useRef<HTMLDivElement | null>(null);
+  const levelMenuRef = useRef<HTMLDivElement | null>(null);
+
+  useEffect(() => {
+    function handleOutside(event: MouseEvent) {
+      if (langMenuRef.current && !langMenuRef.current.contains(event.target as Node)) {
+        setLangMenuOpen(false);
+      }
+      if (levelMenuRef.current && !levelMenuRef.current.contains(event.target as Node)) {
+        setLevelMenuOpen(false);
+      }
+    }
+    function handleEsc(event: KeyboardEvent) {
+      if (event.key === 'Escape') {
+        setLangMenuOpen(false);
+        setLevelMenuOpen(false);
+      }
+    }
+    document.addEventListener('mousedown', handleOutside);
+    document.addEventListener('keydown', handleEsc);
+    return () => {
+      document.removeEventListener('mousedown', handleOutside);
+      document.removeEventListener('keydown', handleEsc);
+    };
+  }, []);
+
+  const allLessonsInLang = pack.units.flatMap((u) => u.lessons);
+  const totalLessonsInLang = allLessonsInLang.length;
+  const completedInLang = allLessonsInLang.filter((l) => completedSet.has(l.id)).length;
   const overallPct =
     totalLessonsInLang > 0 ? Math.round((completedInLang / totalLessonsInLang) * 100) : 0;
 
-  const doneInUnit = activeUnit.lessons.filter((l) => completedSet.has(l.id)).length;
-  const nextIncompleteInUnit =
-    activeUnit.lessons.find((l) => !completedSet.has(l.id))?.id ?? activeUnit.lessons[0]?.id;
+  const globalNextLessonId =
+    allLessonsInLang.find((l) => !completedSet.has(l.id))?.id ?? allLessonsInLang[0]?.id;
 
   return (
     <div className="learn-page">
-      {/* Clean Figma-inspired Top Header */}
-      <header className="figma-learn-header">
-        <div className="figma-header-top">
-          <div>
-            <h1 className="page-title">{pack.nameId}</h1>
-            <p className="page-subtitle">{pack.tagline}</p>
-          </div>
+      <h1 className="sr-only">Belajar {pack.nameId} di Vólaris</h1>
 
-          <div className="figma-stat-cluster" aria-label="Ringkasan progres">
-            <div className="figma-stat-chip">
-              <span className="figma-stat-label">Streak</span>
-              <strong>{userState.streakDays}</strong>
-            </div>
+      {/* Exact Figma Book Screen Header: Circular Flag + Minimal Streak/Star Row */}
+      <header className="figma-book-header">
+        <div className="figma-book-toprow">
+          <div className="figma-popover-wrap" ref={langMenuRef}>
             <button
               type="button"
-              className="figma-stat-chip is-interactive"
-              onClick={onOpenSettings}
-              aria-label="Ubah target XP harian"
+              className="figma-flag-trigger"
+              aria-expanded={langMenuOpen}
+              aria-haspopup="listbox"
+              aria-label={`Bahasa aktif: ${pack.nameId}. Ketuk untuk mengganti bahasa`}
+              onClick={() => {
+                playTapPop();
+                setLangMenuOpen((v) => !v);
+                setLevelMenuOpen(false);
+              }}
             >
-              <span className="figma-stat-label">Hari ini</span>
-              <strong>
-                {userState.todayXp}/{userState.dailyGoalXp} XP
-              </strong>
+              <LanguageFlagCircle code={pack.code} size={42} />
+              <ChevronDownIcon size={18} />
             </button>
-            <div className="figma-stat-chip">
-              <span className="figma-stat-label">Lv. {level}</span>
-              <strong>
-                {currentXp}/{nextLevelXp}
-              </strong>
+
+            {langMenuOpen && (
+              <div className="figma-dropdown-menu" role="listbox" aria-label="Pilih bahasa target">
+                {LANGUAGE_LIST.map((item) => {
+                  const isSelected = item.code === userState.activeLanguage;
+                  return (
+                    <button
+                      key={item.code}
+                      type="button"
+                      role="option"
+                      aria-selected={isSelected}
+                      className={`figma-dropdown-item${isSelected ? ' is-selected' : ''}`}
+                      onClick={() => {
+                        playTapPop();
+                        onSelectLanguage(item.code);
+                        setLangMenuOpen(false);
+                      }}
+                    >
+                      <LanguageFlagCircle code={item.code} size={28} />
+                      <span>{item.nameId}</span>
+                    </button>
+                  );
+                })}
+              </div>
+            )}
+          </div>
+
+          <div className="figma-top-metrics" aria-label="Ringkasan streak dan XP hari ini">
+            <div className="figma-inline-metric" title="Rangkaian belajar harian">
+              <FlameOutlineIcon size={21} />
+              <span>{userState.streakDays}</span>
             </div>
+
+            <button
+              type="button"
+              className="figma-inline-metric is-btn"
+              onClick={onOpenSettings}
+              aria-label={`XP hari ini ${userState.todayXp} dari ${userState.dailyGoalXp}. Ketuk untuk ubah target`}
+            >
+              <StarOutlineIcon size={21} />
+              <span>
+                {userState.todayXp}/{userState.dailyGoalXp}
+              </span>
+            </button>
           </div>
         </div>
 
-        {/* Clean Language Selector Pills */}
-        <div className="lang-switcher-row" role="tablist" aria-label="Pilih bahasa target">
-          {LANGUAGE_LIST.map((item) => {
-            const active = item.code === userState.activeLanguage;
-            return (
-              <button
-                key={item.code}
-                type="button"
-                role="tab"
-                aria-selected={active}
-                className={`lang-tab${active ? ' is-active' : ''}`}
-                onClick={() => {
-                  playTapPop();
-                  onSelectLanguage(item.code);
-                }}
-              >
-                <span className="lang-code-tag">{item.code.toUpperCase()}</span>
-                <span>{item.nameId.replace('Bahasa ', '')}</span>
-              </button>
-            );
-          })}
-        </div>
+        {/* Exact Figma Level Dropdown Row + Right Bookmark Square */}
+        <div className="figma-book-levelrow">
+          <div className="figma-popover-wrap" ref={levelMenuRef}>
+            <button
+              type="button"
+              className="figma-level-dropdown-btn"
+              aria-expanded={levelMenuOpen}
+              aria-haspopup="listbox"
+              onClick={() => {
+                playTapPop();
+                setLevelMenuOpen((v) => !v);
+                setLangMenuOpen(false);
+              }}
+            >
+              <span>
+                {LEVEL_SHORT_LABEL[activeUnit.level]} - {activeUnit.level}
+              </span>
+              <ChevronDownIcon size={19} />
+            </button>
 
-        {/* Level Row + Guidebook Bookmark Button (exact Figma Book Screen rhythm) */}
-        <div className="figma-level-row">
-          <div className="figma-level-pills" role="tablist" aria-label="Pilih tingkat CEFR">
-            {pack.units.map((unit) => {
-              const isCurrent = unit.id === activeUnit.id;
-              return (
-                <button
-                  key={unit.id}
-                  type="button"
-                  role="tab"
-                  aria-selected={isCurrent}
-                  className={`figma-level-pill${isCurrent ? ' is-active' : ''}`}
-                  onClick={() => {
-                    playTapPop();
-                    onChangePreferredLevel(unit.level);
-                  }}
-                >
-                  <span>{LEVEL_SHORT_LABEL[unit.level]}</span>
-                  <span className="figma-level-code">{unit.level}</span>
-                </button>
-              );
-            })}
+            {levelMenuOpen && (
+              <div className="figma-dropdown-menu" role="listbox" aria-label="Lompat ke tingkat CEFR">
+                {pack.units.map((unit) => {
+                  const isSelected = unit.id === activeUnit.id;
+                  return (
+                    <button
+                      key={unit.id}
+                      type="button"
+                      role="option"
+                      aria-selected={isSelected}
+                      className={`figma-dropdown-item${isSelected ? ' is-selected' : ''}`}
+                      onClick={() => {
+                        playTapPop();
+                        onChangePreferredLevel(unit.level);
+                        setLevelMenuOpen(false);
+                        const el = document.getElementById(`chapter-${unit.id}`);
+                        el?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                      }}
+                    >
+                      <span className="figma-dropdown-badge">{unit.level}</span>
+                      <span>{LEVEL_SHORT_LABEL[unit.level]}</span>
+                    </button>
+                  );
+                })}
+              </div>
+            )}
           </div>
 
           <button
             type="button"
-            className="figma-bookmark-btn"
+            className="figma-square-icon-btn"
+            aria-label={`Buka Panduan ${activeUnit.title}`}
             onClick={() => {
               playTapPop();
-              setGuidebookOpen(true);
+              setGuidebookUnit(activeUnit);
             }}
           >
-            <BookmarkIcon size={18} />
-            <span>Panduan Unit</span>
+            <BookmarkIcon size={20} />
           </button>
         </div>
 
-        {/* Sleek Floating-Pill Learning Progress Bar (exact Figma Book Screen) */}
+        {/* Exact Figma Sleek Progress Bar with Floating Blue Percentage Pill */}
         <div
           className="figma-progress-bar-wrap"
           role="progressbar"
@@ -177,7 +245,7 @@ export function LearningPath({
         </div>
       </header>
 
-      {/* SRS Due Reminder Card (clean soft-blue tint) */}
+      {/* Clean SRS Due Card (replaces Figma promo card with real learning utility) */}
       {dueReviewCount > 0 && (
         <div className="figma-srs-banner" role="status">
           <div className="figma-srs-banner-left">
@@ -185,159 +253,169 @@ export function LearningPath({
               <RepeatCycleIcon size={20} />
             </span>
             <div>
-              <strong>{dueReviewCount} ungkapan siap diulang (SRS)</strong>
-              <span>Perkuat memori dari sesi sebelumnya dalam 2 menit.</span>
+              <strong>{dueReviewCount} ungkapan siap diulang</strong>
+              <span>Latihan Spaced Repetition dari sesi sebelumnya</span>
             </div>
           </div>
           <button type="button" className="btn-primary" onClick={onOpenReview}>
-            Ulangi Sekarang
+            Ulangi
           </button>
         </div>
       )}
 
-      {/* Clean Connected Chapter Timeline (exact Figma Book Screen vertical path) */}
-      <section className="figma-chapter-section" aria-labelledby="active-unit-title">
-        <div className="figma-chapter-head">
-          <div className="figma-chapter-title-row">
-            <span className="figma-chapter-num">Bab {activeUnit.order}</span>
-            <span className="figma-chapter-sep" aria-hidden="true">
-              /
-            </span>
-            <h2 id="active-unit-title" className="figma-chapter-name">
-              {activeUnit.title.replace(/^Unit \d+:\s*/i, '')}
-            </h2>
-          </div>
-          <div className="figma-chapter-sub-row">
-            <span>Pelajaran selesai</span>
-            <strong className="figma-chapter-count">
-              {doneInUnit}/{activeUnit.lessons.length}
-            </strong>
-          </div>
-        </div>
+      {/* All Chapters Stacked Vertically in Clean Connected Timeline (exact Figma Book Screen) */}
+      <div className="figma-chapters-stack">
+        {pack.units.map((unit, unitIdx) => {
+          const doneInUnit = unit.lessons.filter((l) => completedSet.has(l.id)).length;
+          const cleanUnitTitle = unit.title.replace(/^Unit \d+:\s*/i, '');
 
-        <div className="figma-lesson-timeline">
-          {activeUnit.lessons.map((lesson, idx) => {
-            const isCompleted = completedSet.has(lesson.id);
-            const isActive = lesson.id === nextIncompleteInUnit;
-            const isLast = idx === activeUnit.lessons.length - 1;
-
-            return (
-              <div key={lesson.id} className="figma-timeline-item">
-                {idx > 0 && <span className="figma-connector-top" aria-hidden="true" />}
-                {!isLast && <span className="figma-connector-bottom" aria-hidden="true" />}
-
-                <button
-                  type="button"
-                  className={`figma-lesson-card${isActive ? ' is-active' : ''}${
-                    isCompleted ? ' is-completed' : ''
-                  }`}
-                  onClick={() => {
-                    playTapPop();
-                    onStartLesson(lesson);
-                  }}
-                >
-                  <div className="figma-lesson-card-left">
-                    <div
-                      className={`figma-lesson-thumb${isActive ? ' is-active' : ''}${
-                        isCompleted ? ' is-completed' : ''
-                      }`}
-                    >
-                      <div className="figma-lesson-thumb-inner">
-                        <img
-                          src={getLessonPhotoUrl(lesson.id)}
-                          alt=""
-                          width={56}
-                          height={56}
-                          fetchPriority={idx === 0 ? 'high' : undefined}
-                          loading={idx === 0 ? undefined : 'lazy'}
-                          className="figma-thumb-photo"
-                        />
-                      </div>
-                      {isCompleted && (
-                        <span className="figma-thumb-check" aria-hidden="true">
-                          <CheckMarkIcon size={12} />
-                        </span>
-                      )}
-                    </div>
-
-                    <div className="figma-lesson-text">
-                      <span className="figma-lesson-title">{lesson.title}</span>
-                      <span className="figma-lesson-sub">
-                        {lesson.topicNote} ({lesson.estimatedMinutes} mnt, +{lesson.xpReward} XP)
-                      </span>
-                      <div className="figma-vocab-inline">
-                        {lesson.newVocab.map((v) => (
-                          <span key={v.id} className="figma-vocab-pill">
-                            {v.term}
-                          </span>
-                        ))}
-                      </div>
-                    </div>
-                  </div>
-
-                  <span
-                    className={`figma-lesson-action-badge${isActive ? ' is-active' : ''}`}
-                    aria-hidden="true"
-                  >
-                    {isCompleted ? 'Ulangi' : isActive ? 'Mulai' : 'Buka'}
-                  </span>
-                </button>
-              </div>
-            );
-          })}
-
-          {/* End-of-Chapter Solid Blue Practice / Mastery Card (inspired by Figma "Test work") */}
-          <div className="figma-timeline-item">
-            <span className="figma-connector-top is-blue" aria-hidden="true" />
-            <button
-              type="button"
-              className="figma-chapter-test-card"
-              onClick={() => {
-                playTapPop();
-                if (dueReviewCount > 0) {
-                  onOpenReview();
-                } else {
-                  setGuidebookOpen(true);
-                }
-              }}
+          return (
+            <section
+              key={unit.id}
+              id={`chapter-${unit.id}`}
+              className="figma-chapter-section"
+              aria-labelledby={`heading-${unit.id}`}
             >
-              <div className="figma-lesson-card-left">
-                <div className="figma-test-thumb">
-                  <div className="figma-lesson-thumb-inner">
-                    <img
-                      src={getChapterTestPhotoUrl(activeUnit.order)}
-                      alt=""
-                      width={56}
-                      height={56}
-                      loading="lazy"
-                      className="figma-thumb-photo"
-                    />
-                  </div>
+              <div className="figma-chapter-head">
+                <div className="figma-chapter-title-grid">
+                  <span className="figma-chapter-num">Bab {unit.order}</span>
+                  <span className="figma-chapter-dash" aria-hidden="true" />
+                  <h2 id={`heading-${unit.id}`} className="figma-chapter-name">
+                    {cleanUnitTitle}
+                  </h2>
                 </div>
-                <div className="figma-lesson-text">
-                  <span className="figma-test-title">
-                    {dueReviewCount > 0 ? 'Latihan Uji Memori' : 'Ringkasan & Panduan Bab'}
-                  </span>
-                  <span className="figma-test-sub">
-                    {dueReviewCount > 0
-                      ? `Uji ${dueReviewCount} ungkapan yang masih perlu diperkuat di antrean SRS`
-                      : 'Lihat pola inti, catatan budaya, dan dengar semua frasa kunci bab ini'}
-                  </span>
+                <div className="figma-chapter-sub-row">
+                  <span>Pelajaran selesai</span>
+                  <strong className="figma-chapter-count">
+                    {doneInUnit}/{unit.lessons.length}
+                  </strong>
                 </div>
               </div>
-              <span className="figma-test-icon-outline" aria-hidden="true">
-                <BookmarkIcon size={18} />
-              </span>
-            </button>
-          </div>
-        </div>
-      </section>
 
-      {guidebookOpen && (
+              <div className="figma-lesson-timeline">
+                {unit.lessons.map((lesson, idx) => {
+                  const isCompleted = completedSet.has(lesson.id);
+                  const isActive = lesson.id === globalNextLessonId;
+                  const isFirstEver = unitIdx === 0 && idx === 0;
+
+                  return (
+                    <div key={lesson.id} className="figma-timeline-item">
+                      {idx > 0 && <span className="figma-connector-top" aria-hidden="true" />}
+                      <span className="figma-connector-bottom" aria-hidden="true" />
+
+                      <div
+                        className={`figma-lesson-row-card${isActive ? ' is-active' : ''}${
+                          isCompleted ? ' is-completed' : ''
+                        }`}
+                      >
+                        <button
+                          type="button"
+                          className="figma-lesson-main-hit"
+                          onClick={() => {
+                            playTapPop();
+                            onStartLesson(lesson);
+                          }}
+                        >
+                          <div
+                            className={`figma-lesson-thumb${isActive ? ' is-active' : ''}${
+                              isCompleted ? ' is-completed' : ''
+                            }`}
+                          >
+                            <div className="figma-lesson-thumb-inner">
+                              <img
+                                src={getLessonPhotoUrl(lesson.id)}
+                                alt=""
+                                width={56}
+                                height={56}
+                                fetchPriority={isFirstEver ? 'high' : undefined}
+                                loading={isFirstEver ? undefined : 'lazy'}
+                                className="figma-thumb-photo"
+                              />
+                            </div>
+                            {isCompleted && (
+                              <span className="figma-thumb-check" aria-hidden="true">
+                                <CheckMarkIcon size={12} />
+                              </span>
+                            )}
+                          </div>
+
+                          <div className="figma-lesson-text">
+                            <span className="figma-lesson-title">{lesson.title}</span>
+                            <span className="figma-lesson-sub">{lesson.topicNote}</span>
+                          </div>
+                        </button>
+
+                        <button
+                          type="button"
+                          className={`figma-card-bookmark-btn${isActive ? ' is-active' : ''}`}
+                          aria-label={`Panduan ${unit.title}`}
+                          onClick={() => {
+                            playTapPop();
+                            setGuidebookUnit(unit);
+                          }}
+                        >
+                          <BookmarkIcon size={19} />
+                        </button>
+                      </div>
+                    </div>
+                  );
+                })}
+
+                {/* End-of-Chapter Solid Blue Card (exact Figma "Test work" card) */}
+                <div className="figma-timeline-item">
+                  <span className="figma-connector-top is-blue" aria-hidden="true" />
+                  <button
+                    type="button"
+                    className="figma-chapter-test-card"
+                    onClick={() => {
+                      playTapPop();
+                      if (dueReviewCount > 0) {
+                        onOpenReview();
+                      } else {
+                        setGuidebookUnit(unit);
+                      }
+                    }}
+                  >
+                    <div className="figma-lesson-card-left">
+                      <div className="figma-test-thumb">
+                        <div className="figma-lesson-thumb-inner">
+                          <img
+                            src={getChapterTestPhotoUrl(unit.order)}
+                            alt=""
+                            width={56}
+                            height={56}
+                            loading="lazy"
+                            className="figma-thumb-photo"
+                          />
+                        </div>
+                      </div>
+                      <div className="figma-lesson-text">
+                        <span className="figma-test-title">
+                          {dueReviewCount > 0 ? 'Uji Kemampuan' : 'Panduan & Uji Bab'}
+                        </span>
+                        <span className="figma-test-sub">
+                          {dueReviewCount > 0
+                            ? `Uji ${dueReviewCount} ungkapan dari memori untuk mantapkan bab ini`
+                            : 'Lihat pola inti, catatan budaya, dan frasa kunci bab ini'}
+                        </span>
+                      </div>
+                    </div>
+                    <span className="figma-test-icon-outline" aria-hidden="true">
+                      <BookmarkIcon size={19} />
+                    </span>
+                  </button>
+                </div>
+              </div>
+            </section>
+          );
+        })}
+      </div>
+
+      {guidebookUnit && (
         <GuidebookModal
-          unit={activeUnit}
+          unit={guidebookUnit}
           speechLocale={pack.speechLocale}
-          onClose={() => setGuidebookOpen(false)}
+          onClose={() => setGuidebookUnit(null)}
           onSpeechError={onSpeechError}
         />
       )}

@@ -2478,3 +2478,392 @@
 .figma-media-speed-btn:hover {
   background-color: rgba(255, 255, 255, 0.16);
 }
+
+/* === Exact Figma Book Screen, Vocabulary Screen & Bottom Sheet Polish === */
+.figma-book-header {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-bottom: 22px;
+}
+
+.figma-book-toprow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.figma-popover-wrap {
+  position: relative;
+}
+
+.figma-flag-trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 46px;
+  padding: 2px 8px 2px 2px;
+  border-radius: var(--radius-pill);
+  border: none;
+  background: transparent;
+  color: var(--ink-primary);
+  font-family: inherit;
+}
+
+.figma-flag-trigger:hover {
+  background-color: var(--bg-subtle);
+}
+
+.figma-top-metrics {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.figma-inline-metric {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 40px;
+  padding: 4px 8px;
+  border-radius: var(--radius-sm);
+  border: none;
+  background: transparent;
+  color: var(--ink-primary);
+  font-family: inherit;
+  font-size: 1.05rem;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+}
+
+.figma-inline-metric.is-btn:hover {
+  background-color: var(--bg-subtle);
+}
+
+.figma-book-levelrow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.figma-level-dropdown-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  padding: 4px 10px 4px 2px;
+  border-radius: var(--radius-sm);
+  border: none;
+  background: transparent;
+  color: var(--ink-primary);
+  font-family: inherit;
+  font-size: 1.22rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.figma-level-dropdown-btn:hover {
+  background-color: var(--bg-subtle);
+}
+
+.figma-square-icon-btn {
+  width: 42px;
+  height: 42px;
+  flex-shrink: 0;
+  border-radius: var(--radius-sm);
+  border: none;
+  background-color: var(--bg-subtle);
+  color: var(--ink-primary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 140ms ease;
+}
+
+.figma-square-icon-btn:hover {
+  background-color: var(--brand-tint);
+  color: var(--brand-tint-ink);
+}
+
+.figma-dropdown-menu {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  z-index: 60;
+  min-width: 215px;
+  padding: 6px;
+  border-radius: var(--radius-sm);
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-hairline);
+  box-shadow: var(--shadow-modal);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.figma-dropdown-item {
+  width: 100%;
+  min-height: 44px;
+  padding: 8px 10px;
+  border-radius: var(--radius-xs);
+  border: none;
+  background: transparent;
+  color: var(--ink-primary);
+  font-family: inherit;
+  font-size: 0.9rem;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-align: left;
+}
+
+.figma-dropdown-item:hover {
+  background-color: var(--bg-subtle);
+}
+
+.figma-dropdown-item.is-selected {
+  background-color: var(--brand-tint);
+  color: var(--brand-tint-ink);
+  font-weight: 600;
+}
+
+.figma-dropdown-badge {
+  font-size: 0.74rem;
+  font-weight: 700;
+  padding: 2px 7px;
+  border-radius: 6px;
+  background-color: var(--bg-subtle);
+  color: var(--ink-primary);
+}
+
+.figma-dropdown-item.is-selected .figma-dropdown-badge {
+  background-color: var(--brand);
+  color: var(--brand-on);
+}
+
+/* Chapters Stack & Exact Figma Row Cards */
+.figma-chapters-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.figma-chapter-title-grid {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.figma-chapter-dash {
+  width: 18px;
+  height: 2px;
+  border-radius: 2px;
+  background-color: var(--ink-muted);
+  flex-shrink: 0;
+}
+
+.figma-lesson-row-card {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 8px 14px 8px 8px;
+  border-radius: var(--radius-sm);
+  background-color: var(--bg-card);
+  transition: background-color 140ms ease;
+}
+
+.figma-lesson-row-card:hover {
+  background-color: var(--bg-subtle);
+}
+
+.figma-lesson-row-card.is-active {
+  background-color: var(--brand-tint);
+}
+
+.figma-lesson-main-hit {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 2px;
+  border: none;
+  background: transparent;
+  color: var(--ink-primary);
+  font-family: inherit;
+  text-align: left;
+}
+
+.figma-card-bookmark-btn {
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+  border-radius: var(--radius-sm);
+  border: none;
+  background-color: var(--bg-subtle);
+  color: var(--ink-primary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.figma-card-bookmark-btn.is-active {
+  background-color: transparent;
+  border: 2px solid var(--brand);
+  color: var(--brand);
+}
+
+.figma-card-bookmark-btn:hover {
+  background-color: var(--bg-hover);
+}
+
+/* Vocabulary Screen Exact Polish */
+.figma-vocab-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.figma-section-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.figma-section-title {
+  margin: 0;
+  font-size: 1.15rem;
+  font-weight: 600;
+}
+
+.figma-vocab-thumb.is-ringed {
+  padding: 3px;
+  border: 2px solid var(--brand);
+}
+
+.figma-vocab-right-col {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.figma-mastery-bars {
+  color: var(--ink-primary);
+  display: inline-flex;
+  align-items: center;
+}
+
+/* Tutor Media Card Top-Right Bookmark */
+.figma-media-bookmark {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-sm);
+  background-color: var(--bg-subtle);
+  color: var(--ink-primary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* True Figma Overlay Bottom Sheet Feedback (exact match to Lesson Screen - 3) */
+.figma-sheet-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 90;
+  background-color: rgba(19, 19, 19, 0.22);
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.figma-bottom-sheet {
+  width: 100%;
+  max-width: 680px;
+  background-color: var(--bg-subtle);
+  border-radius: var(--radius-sheet) var(--radius-sheet) 0 0;
+  box-shadow: var(--shadow-sheet);
+  padding: 24px 24px calc(24px + env(safe-area-inset-bottom, 0px));
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.figma-bottom-sheet.is-wrong {
+  background-color: var(--danger-tint);
+}
+
+.figma-sheet-heading {
+  margin: 0;
+  font-size: 1.2rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--success-tint-ink);
+}
+
+.figma-bottom-sheet.is-wrong .figma-sheet-heading {
+  color: var(--danger);
+}
+
+.figma-sheet-note {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.figma-sheet-note-label {
+  font-size: 0.9rem;
+  color: var(--ink-muted);
+}
+
+.figma-sheet-explanation {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.45;
+  color: var(--ink-primary);
+}
+
+.figma-sheet-cta {
+  width: 100%;
+  min-height: 50px;
+  padding: 12px 20px;
+  border-radius: var(--radius-sm);
+  border: none;
+  font-family: inherit;
+  font-size: 1.04rem;
+  font-weight: 600;
+  transition: opacity 140ms ease, transform 80ms ease;
+}
+
+.figma-sheet-cta:active {
+  transform: scale(0.99);
+}
+
+.figma-sheet-cta.is-success {
+  background-color: var(--success);
+  color: var(--success-on);
+}
+
+.figma-sheet-cta.is-danger {
+  background-color: var(--danger);
+  color: var(--danger-on);
+}

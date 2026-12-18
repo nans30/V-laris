@@ -24,7 +24,10 @@ import type {
   VocabItem
 } from '../types/curriculum';
 import {
+  BookmarkIcon,
   CheckMarkIcon,
+  CircleCheckIcon,
+  CircleXIcon,
   CloseMarkIcon,
   HeartIcon,
   MicIcon,
@@ -739,7 +742,7 @@ export function SessionRunner({
               melihat petunjuk konteks sebelum membuka artinya.
             </p>
 
-            {/* Figma Lesson Media Card with Tutor Photo + Crisp Blue Audio Bar */}
+            {/* Figma Lesson Media Card with Tutor Photo + Bookmark Badge + Crisp Blue Audio Bar */}
             <div className="figma-media-card">
               <img
                 src={getTutorMediaPhotoUrl(lesson.order)}
@@ -749,6 +752,9 @@ export function SessionRunner({
                 fetchPriority="high"
                 className="figma-media-photo"
               />
+              <span className="figma-media-bookmark" aria-hidden="true">
+                <BookmarkIcon size={18} />
+              </span>
               <div className="figma-media-bar">
                 <button
                   type="button"
@@ -1219,75 +1225,92 @@ export function SessionRunner({
               </p>
             )}
 
-            {/* Constructive & Concise Feedback Panel */}
+            {/* Constructive & Concise Feedback: True Figma Overlay Bottom Sheet (rounded-t-[28px]) */}
             {feedback && (
-              <div
-                className={`feedback-panel${feedback.isCorrect ? '' : ' is-wrong'}`}
-                role="status"
-                aria-live="polite"
-              >
-                <h2 className="feedback-heading">
-                  {feedback.isCorrect ? (
-                    <>
-                      <CheckMarkIcon size={20} />
-                      <span>Tepat sekali!</span>
-                    </>
-                  ) : (
-                    <>
-                      <CloseMarkIcon size={20} />
-                      <span>Hampir tepat, mari rapikan</span>
-                    </>
-                  )}
-                </h2>
+              <div className="figma-sheet-overlay" role="status" aria-live="polite">
+                <div className={`figma-bottom-sheet${feedback.isCorrect ? '' : ' is-wrong'}`}>
+                  <h2 className="figma-sheet-heading">
+                    {feedback.isCorrect ? (
+                      <>
+                        <CircleCheckIcon size={24} />
+                        <span>Tepat</span>
+                      </>
+                    ) : (
+                      <>
+                        <CircleXIcon size={24} />
+                        <span>Hampir tepat</span>
+                      </>
+                    )}
+                  </h2>
 
-                {!feedback.isCorrect && feedback.mismatchHint && (
-                  <p className="feedback-body">
-                    <strong>Bagian yang keliru:</strong> {feedback.mismatchHint}
-                  </p>
-                )}
+                  <div className="figma-sheet-note">
+                    <span className="figma-sheet-note-label">Catatan:</span>
 
-                {feedback.minorAccentNote && (
-                  <p className="feedback-body">{feedback.minorAccentNote}</p>
-                )}
+                    {!feedback.isCorrect && feedback.mismatchHint && (
+                      <p className="feedback-body">
+                        <strong>Bagian keliru:</strong> {feedback.mismatchHint}
+                      </p>
+                    )}
 
-                {!feedback.isCorrect && (
-                  <div className="feedback-native-box">
-                    <div>
-                      <span
-                        style={{
-                          display: 'block',
-                          fontSize: '0.78rem',
-                          color: 'var(--ink-muted)',
-                          fontWeight: 700
-                        }}
-                      >
-                        Versi alami penutur asli
-                      </span>
-                      <strong style={{ fontFamily: 'var(--font-display)', fontSize: '1.15rem' }}>
-                        {currentChallenge.naturalAnswer}
-                      </strong>
-                    </div>
-                    <button
-                      type="button"
-                      className="icon-btn"
-                      aria-label="Dengarkan versi penutur asli"
-                      onClick={() =>
-                        playAudio(currentChallenge.audioText ?? currentChallenge.naturalAnswer)
-                      }
-                    >
-                      <SpeakerIcon size={18} />
-                    </button>
+                    {feedback.minorAccentNote && (
+                      <p className="feedback-body">{feedback.minorAccentNote}</p>
+                    )}
+
+                    {!feedback.isCorrect && (
+                      <div className="feedback-native-box">
+                        <div>
+                          <span
+                            style={{
+                              display: 'block',
+                              fontSize: '0.76rem',
+                              color: 'var(--ink-muted)',
+                              fontWeight: 600
+                            }}
+                          >
+                            Versi alami penutur asli
+                          </span>
+                          <strong style={{ fontSize: '1.06rem' }}>
+                            {currentChallenge.naturalAnswer}
+                          </strong>
+                        </div>
+                        <button
+                          type="button"
+                          className="icon-btn is-compact"
+                          aria-label="Dengarkan versi penutur asli"
+                          onClick={() =>
+                            playAudio(currentChallenge.audioText ?? currentChallenge.naturalAnswer)
+                          }
+                        >
+                          <SpeakerIcon size={18} />
+                        </button>
+                      </div>
+                    )}
+
+                    <p className="figma-sheet-explanation">
+                      {currentChallenge.conciseExplanationId}
+                    </p>
+
+                    {!feedback.isCorrect && (
+                      <p className="feedback-srs-note">
+                        Ditandai ke antrean Ulangi (SRS) dan akan diuji lagi di akhir sesi.
+                      </p>
+                    )}
                   </div>
-                )}
 
-                <p className="feedback-body">{currentChallenge.conciseExplanationId}</p>
-
-                {!feedback.isCorrect && (
-                  <p className="feedback-srs-note">
-                    Ungkapan ini sudah ditandai ke antrean Ulangi (SRS) dan akan diuji lagi di akhir
-                    sesi ini.
-                  </p>
-                )}
+                  <button
+                    type="button"
+                    className={`figma-sheet-cta${feedback.isCorrect ? ' is-success' : ' is-danger'}`}
+                    onClick={handleContinueAfterFeedback}
+                  >
+                    {currentChallenge.kind === 'match'
+                      ? 'Lanjut ke Latihan Dengar'
+                      : currentIdx + 1 < queue.length
+                      ? 'Lanjutkan'
+                      : hasSpeakStage
+                      ? 'Lanjut ke Latihan Bicara'
+                      : 'Lihat Ringkasan'}
+                  </button>
+                </div>
               </div>
             )}
 
@@ -1306,41 +1329,17 @@ export function SessionRunner({
                     ? `Pasangan cocok: ${matchedPairIds.length} dari ${
                         currentChallenge.matchPairs?.length ?? 0
                       }`
-                    : feedback
-                    ? 'Lanjutkan setelah membaca umpan balik.'
                     : 'Coba jawab dulu sebelum melihat kunci.'}
                 </span>
               )}
 
-              {currentChallenge.kind === 'match' ? (
-                feedback && (
-                  <button
-                    type="button"
-                    className="btn-success"
-                    onClick={handleContinueAfterFeedback}
-                  >
-                    Lanjut ke Latihan Dengar
-                  </button>
-                )
-              ) : !feedback ? (
+              {currentChallenge.kind !== 'match' && !feedback && (
                 <button
                   type="button"
                   className="btn-primary"
                   onClick={handleCheckAnswer}
                 >
                   Periksa Jawaban
-                </button>
-              ) : (
-                <button
-                  type="button"
-                  className="btn-success"
-                  onClick={handleContinueAfterFeedback}
-                >
-                  {currentIdx + 1 < queue.length
-                    ? 'Lanjut ke Soal Berikutnya'
-                    : hasSpeakStage
-                    ? 'Lanjut ke Latihan Bicara'
-                    : 'Lihat Ringkasan Sesi'}
                 </button>
               )}
             </div>

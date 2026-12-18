@@ -9,6 +9,8 @@ import {
   BookmarkIcon,
   CircleCheckIcon,
   CircleXIcon,
+  MasteryBarsIcon,
+  SearchIcon,
   SpeakerIcon
 } from './Icons';
 
@@ -34,6 +36,7 @@ export function GlossaryView({
   onSpeechError
 }: GlossaryViewProps) {
   const [query, setQuery] = useState('');
+  const [searchOpen, setSearchOpen] = useState(false);
   const [filter, setFilter] = useState<StatusFilter>('all');
 
   const pack = LANGUAGE_PACKS[language];
@@ -47,12 +50,15 @@ export function GlossaryView({
         lesson.newVocab.map((vocab) => {
           const rec = srsMap[vocab.id];
           let status: 'due' | 'learning' | 'mastered' = 'learning';
+          let bars: 1 | 2 | 3 = 2;
           if (dueVocabIds.has(vocab.id)) {
             status = 'due';
+            bars = 1;
           } else if (rec && rec.correctStreak >= 2) {
             status = 'mastered';
+            bars = 3;
           }
-          return { vocab, lessonId: lesson.id, status };
+          return { vocab, status, bars };
         })
       );
   }, [language, completedSet, dueVocabIds, srsMap]);
@@ -84,17 +90,40 @@ export function GlossaryView({
 
   return (
     <div>
-      <header className="page-header">
-        <div>
-          <h1 className="page-title">Kamus ({pack.nativeName})</h1>
-          <p className="page-subtitle">
-            Pantau kata yang perlu diulang, sedang dilatih, dan sudah dikuasai lengkap dengan
-            contoh kalimat aslinya.
-          </p>
-        </div>
+      {/* Exact Figma Vocabulary Screen Header: Title left + Square Search Icon Button right */}
+      <header className="figma-vocab-header">
+        <h1 className="page-title">Kamus</h1>
+        <button
+          type="button"
+          className="figma-square-icon-btn"
+          aria-expanded={searchOpen}
+          aria-label="Cari kosakata"
+          onClick={() => {
+            playTapPop();
+            setSearchOpen((v) => !v);
+          }}
+        >
+          <SearchIcon size={20} />
+        </button>
       </header>
 
-      {/* Figma Vocabulary Screen: 3 Clean Colored Summary Tiles */}
+      {searchOpen && (
+        <div className="field-group" style={{ marginBottom: '16px' }}>
+          <label htmlFor="glossary-search" className="sr-only">
+            Cari ungkapan atau arti
+          </label>
+          <input
+            id="glossary-search"
+            type="search"
+            className="text-input"
+            value={query}
+            onChange={(e) => setQuery(e.target.value)}
+            placeholder={`Cari ungkapan ${pack.nameId} atau arti...`}
+          />
+        </div>
+      )}
+
+      {/* Exact Figma 3 Colored Summary Tiles */}
       <div className="figma-vocab-stats" role="group" aria-label="Filter status penguasaan kosakata">
         <button
           type="button"
@@ -139,13 +168,13 @@ export function GlossaryView({
         </button>
       </div>
 
-      {/* Saved Vocabulary Soft-Blue Row (Figma Vocabulary Screen) */}
+      {/* Exact Figma Soft-Blue Saved Vocabulary Bar */}
       <div className="figma-saved-bar">
         <div className="figma-saved-left">
           <span className="figma-saved-icon" aria-hidden="true">
             <BookmarkIcon size={18} />
           </span>
-          <span>Total ungkapan tersimpan ({pack.nameId})</span>
+          <span>Kosakata tersimpan ({pack.nativeName})</span>
         </div>
         <strong className="figma-saved-count">{learnedItems.length}</strong>
       </div>
@@ -154,8 +183,8 @@ export function GlossaryView({
         <section className="empty-state-box" aria-label="Kamus masih kosong">
           <h2 className="empty-state-title">Kamus {pack.nameId} masih kosong</h2>
           <p className="empty-state-text">
-            Selesaikan pelajaran pertama di tab Belajar supaya pola i+1 dan contoh kalimat
-            alaminya otomatis tercatat di sini.
+            Selesaikan pelajaran pertama di tab Belajar supaya pola i+1 dan contoh kalimat aslinya
+            otomatis tercatat di sini.
           </p>
           <button type="button" className="btn-primary" onClick={onGoToLearn}>
             Mulai Pelajaran Pertama
@@ -163,28 +192,11 @@ export function GlossaryView({
         </section>
       ) : (
         <>
-          <div className="filter-toolbar">
-            <div className="field-group search-field">
-              <label htmlFor="glossary-search" className="field-label">
-                Cari ungkapan atau arti
-              </label>
-              <input
-                id="glossary-search"
-                type="search"
-                className="text-input"
-                value={query}
-                onChange={(e) => setQuery(e.target.value)}
-                placeholder="Misal: nama, kopi, terima kasih..."
-              />
-            </div>
-
+          <div className="figma-section-row">
+            <h2 className="figma-section-title">Ungkapan Kamu</h2>
             {filter !== 'all' && (
-              <button
-                type="button"
-                className="btn-secondary"
-                onClick={() => setFilter('all')}
-              >
-                Tampilkan Semua ({learnedItems.length})
+              <button type="button" className="btn-ghost" onClick={() => setFilter('all')}>
+                Lihat Semua ({learnedItems.length})
               </button>
             )}
           </div>
@@ -208,59 +220,50 @@ export function GlossaryView({
             </section>
           ) : (
             <div className="figma-vocab-list">
-              {filteredItems.map(({ vocab, status }, idx) => (
+              {filteredItems.map(({ vocab, status, bars }, idx) => (
                 <article
                   key={vocab.id}
                   className={`figma-vocab-card${status === 'due' ? ' is-highlighted' : ''}`}
                 >
-                  <div className="figma-vocab-thumb">
+                  <div
+                    className={`figma-vocab-thumb${status === 'due' ? ' is-ringed' : ''}`}
+                  >
                     <img
                       src={getVocabPhotoUrl(idx)}
                       alt=""
-                      width={52}
-                      height={52}
+                      width={56}
+                      height={56}
                       loading="lazy"
                       className="figma-thumb-photo"
                     />
                   </div>
                   <div className="figma-vocab-body">
-                    <div className="figma-vocab-top">
-                      <h2 className="figma-vocab-term">{vocab.term}</h2>
-                      <span
-                        className={`glossary-status ${
-                          status === 'due'
-                            ? 'is-due'
-                            : status === 'mastered'
-                            ? 'is-mastered'
-                            : ''
-                        }`}
-                      >
-                        {status === 'due'
-                          ? 'Perlu Ulang'
-                          : status === 'mastered'
-                          ? 'Dikuasai'
-                          : 'Dilatih'}
-                      </span>
-                    </div>
-                    <p className="figma-vocab-meaning">
-                      {vocab.meaningId} <span className="vocab-pronunciation">({vocab.pronunciation})</span>
-                    </p>
+                    <h3 className="figma-vocab-term">{vocab.term}</h3>
+                    <p className="figma-vocab-meaning">{vocab.meaningId}</p>
                     <p className="figma-vocab-example">
-                      <em>{vocab.exampleSentence}</em> ({vocab.exampleTranslationId})
+                      <em>{vocab.exampleSentence}</em>
                     </p>
                   </div>
-                  <button
-                    type="button"
-                    className="icon-btn is-compact"
-                    aria-label={`Putar pengucapan ${vocab.term}`}
-                    onClick={() =>
-                      speakText(vocab.exampleSentence, pack.speechLocale, 0.95, {
-                        onError: onSpeechError
-                      })
-                    }
-                  >
-                    <SpeakerIcon size={17} />
-                  </button>
+                  <div className="figma-vocab-right-col">
+                    <span
+                      className="figma-mastery-bars"
+                      aria-label={`Tingkat penguasaan ${bars} dari 3`}
+                    >
+                      <MasteryBarsIcon level={bars} size={20} />
+                    </span>
+                    <button
+                      type="button"
+                      className="icon-btn is-compact"
+                      aria-label={`Putar pengucapan ${vocab.term}`}
+                      onClick={() =>
+                        speakText(vocab.exampleSentence, pack.speechLocale, 0.95, {
+                          onError: onSpeechError
+                        })
+                      }
+                    >
+                      <SpeakerIcon size={17} />
+                    </button>
+                  </div>
                 </article>
               ))}
             </div>
@@ -274,7 +277,7 @@ export function GlossaryView({
                 style={{ width: '100%' }}
                 onClick={onStartReview}
               >
-                Ulangi {counts.due} Ungkapan Sekarang
+                Ulangi
               </button>
             </div>
           )}
