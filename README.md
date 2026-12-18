@@ -16,9 +16,9 @@ Aplikasi web belajar bahasa multi-bahasa (PWA) untuk Bahasa Inggris, Jerman, Pra
 4. **Tahap 4: Latihan Bicara (Speak This Sentence):** Waveform suara animasi + Web Speech Recognition untuk menyorot kata yang cocok saat diucapkan, dilengkapi opsi lewati tanpa mikrofon.
 5. **Umpan Balik Ringkas & Panduan Unit:** Penjelasan kesalahan 1-2 kalimat beserta versi alami penutur asli, serta modal **Panduan Unit** (pola inti, catatan budaya, **Jebakan Umum**, dan frasa kunci ber-audio) di setiap unit.
 
-## Cakupan Kurikulum CEFR v3 (5 Section, 20 Unit, 80 Pelajaran, 180 Ungkapan, 355 Latihan)
+## Cakupan Kurikulum CEFR v3 (5 Section, 20 Unit, 120 Pelajaran, 300 Ungkapan, 555 Latihan)
 
-Setiap bahasa (**Inggris**, **Jerman**, **Prancis**, **Spanyol**) tersusun dalam 5 Section CEFR bertingkat dari nol hingga menengah atas (masing-masing 3 pelajaran inti + 1 **Boss Review** sintesis di akhir bab):
+Setiap bahasa (**Inggris**, **Jerman**, **Prancis**, **Spanyol**) tersusun dalam 5 Section CEFR bertingkat dari nol hingga menengah atas (masing-masing **5 pelajaran inti + 1 Boss Review** sintesis = **6 pelajaran per bab**):
 
 - **Section 1: Rookie (`A1.1`):** Sapaan pertama, perkenalan nama, kata sopan, kabar harian, asal kota, dan Boss Review.
 - **Section 2: Explorer (`A1.2`):** Memesan kopi/roti, belanja, menanyakan harga, arah transportasi, dan Boss Review.

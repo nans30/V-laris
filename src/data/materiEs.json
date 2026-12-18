@@ -557,6 +557,377 @@
           "unitId": "es-u0",
           "language": "es",
           "order": 4,
+          "title": "Asal Kota & Negara",
+          "topicNote": "Menanyakan dan menyebut asal tempat tinggal",
+          "culturalTip": "Untuk menyebut negara atau kota asal, gunakan \"Soy de...\" (bukan \"Estoy de...\").",
+          "estimatedMinutes": 4,
+          "xpReward": 40,
+          "passageTitle": "Berkenalan di hostel Madrid",
+          "passageType": "dialog",
+          "lines": [
+            {
+              "speaker": "Mateo",
+              "text": "¡Hola! ¿De dónde eres?",
+              "translationId": "Halo! Dari mana asalmu?",
+              "highlightTerms": [
+                "¿De dónde eres?"
+              ]
+            },
+            {
+              "speaker": "Rina",
+              "text": "Soy de Indonesia, pero ahora vivo en Madrid.",
+              "translationId": "Saya berasal dari Indonesia, tetapi sekarang saya tinggal di Madrid.",
+              "highlightTerms": [
+                "Soy de",
+                "vivo en"
+              ]
+            },
+            {
+              "speaker": "Mateo",
+              "text": "¡Qué bien! Yo soy de Valencia y vivo en el centro.",
+              "translationId": "Keren! Saya berasal dari Valencia dan tinggal di pusat kota.",
+              "highlightTerms": [
+                "soy de",
+                "vivo en"
+              ]
+            }
+          ],
+          "newVocab": [
+            {
+              "id": "es-u0-l4-v1",
+              "language": "es",
+              "level": "A1.1",
+              "term": "¿De dónde eres?",
+              "pronunciation": "de don-de e-res",
+              "contextClue": "Pertanyaan akrab untuk menanyakan asal seseorang.",
+              "meaningId": "Dari mana asalmu?",
+              "exampleSentence": "Hola Sofía, ¿de dónde eres?",
+              "exampleTranslationId": "Halo Sofía, dari mana asalmu?",
+              "unitId": "es-u0",
+              "lessonId": "es-u0-l4"
+            },
+            {
+              "id": "es-u0-l4-v2",
+              "language": "es",
+              "level": "A1.1",
+              "term": "Soy de",
+              "pronunciation": "soi de",
+              "contextClue": "Menyebut kota atau negara asal.",
+              "meaningId": "Saya berasal dari",
+              "exampleSentence": "Soy de Yakarta.",
+              "exampleTranslationId": "Saya berasal dari Jakarta.",
+              "unitId": "es-u0",
+              "lessonId": "es-u0-l4"
+            },
+            {
+              "id": "es-u0-l4-v3",
+              "language": "es",
+              "level": "A1.1",
+              "term": "Vivo en",
+              "pronunciation": "bi-bo en",
+              "contextClue": "Menyebut tempat tinggal saat ini.",
+              "meaningId": "Saya tinggal di",
+              "exampleSentence": "Vivo en Barcelona con mi familia.",
+              "exampleTranslationId": "Saya tinggal di Barcelona bersama keluarga saya.",
+              "unitId": "es-u0",
+              "lessonId": "es-u0-l4"
+            }
+          ],
+          "challenges": [
+            {
+              "id": "es-u0-l4-c1",
+              "kind": "match",
+              "promptId": "Pasangkan ungkapan asal dan tempat tinggal dengan artinya.",
+              "targetVocabId": "es-u0-l4-v1",
+              "matchPairs": [
+                {
+                  "id": "es-u0-l4-p1",
+                  "left": "¿De dónde eres?",
+                  "right": "Dari mana asalmu?"
+                },
+                {
+                  "id": "es-u0-l4-p2",
+                  "left": "Soy de",
+                  "right": "Saya berasal dari"
+                },
+                {
+                  "id": "es-u0-l4-p3",
+                  "left": "Vivo en",
+                  "right": "Saya tinggal di"
+                }
+              ],
+              "acceptedAnswers": [
+                "matched"
+              ],
+              "naturalAnswer": "¿De dónde eres? = Dari mana asalmu?, Soy de = Saya berasal dari, Vivo en = Saya tinggal di",
+              "conciseExplanationId": "Tiga frasa ini adalah dasar untuk memperkenalkan asal dan domisili dalam bahasa Spanyol."
+            },
+            {
+              "id": "es-u0-l4-c2",
+              "kind": "listen",
+              "promptId": "Dengarkan audio lalu pilih arti yang paling tepat.",
+              "audioText": "Soy de Indonesia, pero ahora vivo en Madrid.",
+              "targetVocabId": "es-u0-l4-v2",
+              "options": [
+                "Saya berasal dari Indonesia, tetapi sekarang saya tinggal di Madrid.",
+                "Saya tinggal di Indonesia dan akan pergi ke Madrid.",
+                "Saya berasal dari Madrid dan ingin ke Indonesia.",
+                "Saya bekerja di Madrid bersama teman dari Indonesia."
+              ],
+              "acceptedAnswers": [
+                "Saya berasal dari Indonesia, tetapi sekarang saya tinggal di Madrid."
+              ],
+              "naturalAnswer": "Saya berasal dari Indonesia, tetapi sekarang saya tinggal di Madrid.",
+              "conciseExplanationId": "\"Soy de\" menyebut asal, sedangkan \"vivo en\" menyebut tempat tinggal sekarang."
+            },
+            {
+              "id": "es-u0-l4-c3",
+              "kind": "fill-blank",
+              "promptId": "Lengkapi kalimat berikut: \"Saya tinggal di Barcelona.\"",
+              "contextSnippet": "_____ Barcelona.",
+              "hint": "Gunakan bentuk kata kerja vivir untuk subjek yo.",
+              "targetVocabId": "es-u0-l4-v3",
+              "options": [
+                "Vivo en",
+                "Soy de",
+                "¿De dónde eres?",
+                "Me llamo"
+              ],
+              "acceptedAnswers": [
+                "Vivo en"
+              ],
+              "naturalAnswer": "Vivo en",
+              "conciseExplanationId": "\"Vivo en\" dipakai untuk menyatakan tempat tinggal saat ini."
+            },
+            {
+              "id": "es-u0-l4-c4",
+              "kind": "build",
+              "promptId": "Susun kata berikut menjadi kalimat: \"Saya berasal dari Valencia.\"",
+              "hint": "Mulai dengan Soy diikuti preposisi de.",
+              "targetVocabId": "es-u0-l4-v2",
+              "wordBank": [
+                "Soy",
+                "de",
+                "Valencia"
+              ],
+              "acceptedAnswers": [
+                "Soy de Valencia",
+                "Soy de Valencia."
+              ],
+              "naturalAnswer": "Soy de Valencia",
+              "conciseExplanationId": "Struktur \"Soy de + kota/negara\" tidak memerlukan kata subjek \"yo\"."
+            },
+            {
+              "id": "es-u0-l4-c5",
+              "kind": "type",
+              "promptId": "Ketik pertanyaan bahasa Spanyol untuk \"Dari mana asalmu?\"",
+              "contextSnippet": "¡Hola! _____",
+              "hint": "Pelafalan: de don-de e-res",
+              "targetVocabId": "es-u0-l4-v1",
+              "acceptedAnswers": [
+                "¿De dónde eres?",
+                "De dónde eres?",
+                "de donde eres"
+              ],
+              "naturalAnswer": "¿De dónde eres?",
+              "conciseExplanationId": "Gunakan tanda tanya terbalik ¿ di awal dan aksen pada \"dónde\"."
+            }
+          ]
+        },
+        {
+          "id": "es-u0-l5",
+          "unitId": "es-u0",
+          "language": "es",
+          "order": 5,
+          "title": "Usia & Nomor Telepon",
+          "topicNote": "Menyebut usia dengan tener dan berbagi kontak",
+          "culturalTip": "Dalam bahasa Spanyol, usia dinyatakan dengan \"tener\" (memiliki), bukan \"ser\" (adalah).",
+          "estimatedMinutes": 4,
+          "xpReward": 40,
+          "passageTitle": "Mendaftar kursus bahasa Spanyol",
+          "passageType": "dialog",
+          "lines": [
+            {
+              "speaker": "Recepcionista",
+              "text": "Buenas tardes. ¿Cuántos años tienes?",
+              "translationId": "Selamat sore. Berapa usiamu?",
+              "highlightTerms": [
+                "¿Cuántos años tienes?"
+              ]
+            },
+            {
+              "speaker": "Bagas",
+              "text": "Tengo veinte años. Quiero estudiar español aquí.",
+              "translationId": "Usia saya dua puluh tahun. Saya ingin belajar bahasa Spanyol di sini.",
+              "highlightTerms": [
+                "Tengo veinte años"
+              ]
+            },
+            {
+              "speaker": "Recepcionista",
+              "text": "Perfecto. ¿Cuál es tu teléfono?",
+              "translationId": "Sempurna. Berapa nomor teleponmu?",
+              "highlightTerms": []
+            },
+            {
+              "speaker": "Bagas",
+              "text": "Mi número es seis, cuatro, dos, uno, cinco.",
+              "translationId": "Nomor saya adalah enam, empat, dua, satu, lima.",
+              "highlightTerms": [
+                "Mi número es"
+              ]
+            }
+          ],
+          "newVocab": [
+            {
+              "id": "es-u0-l5-v1",
+              "language": "es",
+              "level": "A1.1",
+              "term": "¿Cuántos años tienes?",
+              "pronunciation": "kwan-tos a-nyos tye-nes",
+              "contextClue": "Pertanyaan standar menanyakan umur secara santai.",
+              "meaningId": "Berapa usiamu?",
+              "exampleSentence": "Perdón, ¿cuántos años tienes?",
+              "exampleTranslationId": "Permisi, berapa usiamu?",
+              "unitId": "es-u0",
+              "lessonId": "es-u0-l5"
+            },
+            {
+              "id": "es-u0-l5-v2",
+              "language": "es",
+              "level": "A1.1",
+              "term": "Tengo veinte años",
+              "pronunciation": "teng-go bein-te a-nyos",
+              "contextClue": "Cara alami menyebut usia 20 tahun.",
+              "meaningId": "Usia saya dua puluh tahun",
+              "exampleSentence": "Me llamo Ana y tengo veinte años.",
+              "exampleTranslationId": "Nama saya Ana dan usia saya dua puluh tahun.",
+              "unitId": "es-u0",
+              "lessonId": "es-u0-l5"
+            },
+            {
+              "id": "es-u0-l5-v3",
+              "language": "es",
+              "level": "A1.1",
+              "term": "Mi número es",
+              "pronunciation": "mi nu-me-ro es",
+              "contextClue": "Pembuka saat menyebutkan nomor telepon atau kamar.",
+              "meaningId": "Nomor saya adalah",
+              "exampleSentence": "Mi número es seis, uno, dos, tres.",
+              "exampleTranslationId": "Nomor saya adalah enam, satu, dua, tiga.",
+              "unitId": "es-u0",
+              "lessonId": "es-u0-l5"
+            }
+          ],
+          "challenges": [
+            {
+              "id": "es-u0-l5-c1",
+              "kind": "match",
+              "promptId": "Pasangkan ungkapan usia dan kontak dengan artinya.",
+              "targetVocabId": "es-u0-l5-v1",
+              "matchPairs": [
+                {
+                  "id": "es-u0-l5-p1",
+                  "left": "¿Cuántos años tienes?",
+                  "right": "Berapa usiamu?"
+                },
+                {
+                  "id": "es-u0-l5-p2",
+                  "left": "Tengo veinte años",
+                  "right": "Usia saya dua puluh tahun"
+                },
+                {
+                  "id": "es-u0-l5-p3",
+                  "left": "Mi número es",
+                  "right": "Nomor saya adalah"
+                }
+              ],
+              "acceptedAnswers": [
+                "matched"
+              ],
+              "naturalAnswer": "¿Cuántos años tienes? = Berapa usiamu?, Tengo veinte años = Usia saya dua puluh tahun, Mi número es = Nomor saya adalah",
+              "conciseExplanationId": "Ingat huruf ñ pada \"años\" dibaca seperti \"ny\" dalam bahasa Indonesia."
+            },
+            {
+              "id": "es-u0-l5-c2",
+              "kind": "listen",
+              "promptId": "Dengarkan audio lalu pilih terjemahan yang sesuai.",
+              "audioText": "Tengo veinte años. Quiero estudiar español aquí.",
+              "targetVocabId": "es-u0-l5-v2",
+              "options": [
+                "Usia saya dua puluh tahun. Saya ingin belajar bahasa Spanyol di sini.",
+                "Usia saya dua puluh tahun. Saya tinggal di Spanyol.",
+                "Saya punya dua puluh buku bahasa Spanyol di sini.",
+                "Saya datang dua puluh menit yang lalu untuk belajar."
+              ],
+              "acceptedAnswers": [
+                "Usia saya dua puluh tahun. Saya ingin belajar bahasa Spanyol di sini."
+              ],
+              "naturalAnswer": "Usia saya dua puluh tahun. Saya ingin belajar bahasa Spanyol di sini.",
+              "conciseExplanationId": "\"Tengo veinte años\" secara harfiah berarti \"saya memiliki 20 tahun\"."
+            },
+            {
+              "id": "es-u0-l5-c3",
+              "kind": "spot-mistake",
+              "promptId": "Pilih kalimat yang benar secara tata bahasa untuk \"Usia saya dua puluh tahun\".",
+              "contextSnippet": "Hindari menerjemahkan \"I am 20\" secara harfiah dengan \"Soy\".",
+              "hint": "Bahasa Spanyol memakai kata kerja tener (tengo) untuk usia.",
+              "targetVocabId": "es-u0-l5-v2",
+              "options": [
+                "Tengo veinte años.",
+                "Soy veinte años.",
+                "Estoy veinte años.",
+                "Tengo veinte ano."
+              ],
+              "acceptedAnswers": [
+                "Tengo veinte años."
+              ],
+              "naturalAnswer": "Tengo veinte años.",
+              "conciseExplanationId": "Selalu pakai \"Tengo\" dan huruf \"ñ\" pada \"años\" saat menyebut usia."
+            },
+            {
+              "id": "es-u0-l5-c4",
+              "kind": "build",
+              "promptId": "Susun kata berikut menjadi: \"Nomor saya adalah enam, satu, dua.\"",
+              "hint": "Awali dengan Mi número es.",
+              "targetVocabId": "es-u0-l5-v3",
+              "wordBank": [
+                "Mi",
+                "número",
+                "es",
+                "seis,",
+                "uno,",
+                "dos"
+              ],
+              "acceptedAnswers": [
+                "Mi número es seis, uno, dos",
+                "Mi número es seis uno dos"
+              ],
+              "naturalAnswer": "Mi número es seis, uno, dos",
+              "conciseExplanationId": "Di Spanyol, nomor telepon biasa disebutkan per digit atau berpasangan."
+            },
+            {
+              "id": "es-u0-l5-c5",
+              "kind": "type",
+              "promptId": "Ketik ungkapan untuk \"Nomor saya adalah\".",
+              "contextSnippet": "_____ seis, cuatro, dos.",
+              "hint": "Pelafalan: mi nu-me-ro es",
+              "targetVocabId": "es-u0-l5-v3",
+              "acceptedAnswers": [
+                "Mi número es",
+                "mi número es",
+                "mi numero es"
+              ],
+              "naturalAnswer": "Mi número es",
+              "conciseExplanationId": "Tepat! \"Número\" memiliki aksen tajam di huruf ú."
+            }
+          ]
+        },
+        {
+          "id": "es-u0-boss",
+          "unitId": "es-u0",
+          "language": "es",
+          "order": 6,
           "title": "Boss Review: Unit 1: ¡Hola!, Nama & Kata Sopan",
           "topicNote": "Ujian gabungan seluruh frasa inti pada unit ini",
           "culturalTip": "Selesaikan Boss Review untuk mengunci ingatan jangka panjang!",
@@ -588,7 +959,7 @@
           "newVocab": [],
           "challenges": [
             {
-              "id": "es-u0-l4-c1",
+              "id": "es-u0-boss-c1",
               "kind": "boss-review",
               "promptId": "Dalam situasi nyata, ungkapan mana yang berarti \"Nama saya\"?",
               "targetVocabId": "es-v-me-llamo",
@@ -606,7 +977,7 @@
               "sourceLessonTitle": "Unit 1: ¡Hola!, Nama & Kata Sopan"
             },
             {
-              "id": "es-u0-l4-c2",
+              "id": "es-u0-boss-c2",
               "kind": "spot-mistake",
               "promptId": "Pilih kalimat yang paling tepat dan alami untuk: \"Permisi, boleh saya lewat?\"",
               "targetVocabId": "es-v-perdon",
@@ -624,7 +995,7 @@
               "sourceLessonTitle": "Unit 1: ¡Hola!, Nama & Kata Sopan"
             },
             {
-              "id": "es-u0-l4-c3",
+              "id": "es-u0-boss-c3",
               "kind": "type",
               "promptId": "Ketik ungkapan target untuk: \"Apa kabar?\"",
               "contextSnippet": "_____ (Apa kabar?)",
@@ -1184,6 +1555,378 @@
           "unitId": "es-u1",
           "language": "es",
           "order": 4,
+          "title": "Mencari Arah di Kota",
+          "topicNote": "Bertanya dan memahami petunjuk arah di jalan",
+          "culturalTip": "Warga lokal Spanyol sering memakai \"sigue todo recto\" (lurus terus) sambil menunjuk arah dengan tangan.",
+          "estimatedMinutes": 4,
+          "xpReward": 50,
+          "passageTitle": "Mencari stasiun metro terdekat",
+          "passageType": "dialog",
+          "lines": [
+            {
+              "speaker": "Nadia",
+              "text": "Disculpa, ¿dónde está la estación de metro?",
+              "translationId": "Permisi, di mana stasiun metro?",
+              "highlightTerms": []
+            },
+            {
+              "speaker": "Vecino",
+              "text": "Sigue todo recto dos calles y luego gira a la izquierda.",
+              "translationId": "Lurus terus dua blok lalu belok ke kiri.",
+              "highlightTerms": [
+                "todo recto",
+                "a la izquierda"
+              ]
+            },
+            {
+              "speaker": "Nadia",
+              "text": "¿Está lejos de aquí?",
+              "translationId": "Apakah jauh dari sini?",
+              "highlightTerms": []
+            },
+            {
+              "speaker": "Vecino",
+              "text": "No, está cerca, a cinco minutos a pie.",
+              "translationId": "Tidak, lokasinya dekat, lima menit jalan kaki.",
+              "highlightTerms": [
+                "está cerca"
+              ]
+            }
+          ],
+          "newVocab": [
+            {
+              "id": "es-u1-l4-v1",
+              "language": "es",
+              "level": "A1.2",
+              "term": "todo recto",
+              "pronunciation": "to-do rek-to",
+              "contextClue": "Petunjuk arah untuk terus berjalan lurus.",
+              "meaningId": "lurus terus",
+              "exampleSentence": "Sigue todo recto hasta la plaza.",
+              "exampleTranslationId": "Lurus terus sampai alun-alun.",
+              "unitId": "es-u1",
+              "lessonId": "es-u1-l4"
+            },
+            {
+              "id": "es-u1-l4-v2",
+              "language": "es",
+              "level": "A1.2",
+              "term": "a la izquierda",
+              "pronunciation": "a la is-kyer-da",
+              "contextClue": "Menunjukkan arah belok atau posisi di kiri.",
+              "meaningId": "ke kiri / di sebelah kiri",
+              "exampleSentence": "El museo está a la izquierda.",
+              "exampleTranslationId": "Museumnya ada di sebelah kiri.",
+              "unitId": "es-u1",
+              "lessonId": "es-u1-l4"
+            },
+            {
+              "id": "es-u1-l4-v3",
+              "language": "es",
+              "level": "A1.2",
+              "term": "está cerca",
+              "pronunciation": "es-ta ser-ka",
+              "contextClue": "Menyatakan lokasi yang tidak jauh.",
+              "meaningId": "lokasinya dekat",
+              "exampleSentence": "La farmacia está cerca del hotel.",
+              "exampleTranslationId": "Apoteknya dekat dari hotel.",
+              "unitId": "es-u1",
+              "lessonId": "es-u1-l4"
+            }
+          ],
+          "challenges": [
+            {
+              "id": "es-u1-l4-c1",
+              "kind": "match",
+              "promptId": "Pasangkan frasa petunjuk arah dengan artinya.",
+              "targetVocabId": "es-u1-l4-v1",
+              "matchPairs": [
+                {
+                  "id": "es-u1-l4-p1",
+                  "left": "todo recto",
+                  "right": "lurus terus"
+                },
+                {
+                  "id": "es-u1-l4-p2",
+                  "left": "a la izquierda",
+                  "right": "ke kiri / di sebelah kiri"
+                },
+                {
+                  "id": "es-u1-l4-p3",
+                  "left": "está cerca",
+                  "right": "lokasinya dekat"
+                }
+              ],
+              "acceptedAnswers": [
+                "matched"
+              ],
+              "naturalAnswer": "todo recto = lurus terus, a la izquierda = ke kiri / di sebelah kiri, está cerca = lokasinya dekat",
+              "conciseExplanationId": "Kata kerja \"estar\" selalu dipakai untuk menyatakan lokasi tempat."
+            },
+            {
+              "id": "es-u1-l4-c2",
+              "kind": "listen",
+              "promptId": "Dengarkan audio lalu pilih petunjuk arah yang benar.",
+              "audioText": "Sigue todo recto dos calles y luego gira a la izquierda.",
+              "targetVocabId": "es-u1-l4-v2",
+              "options": [
+                "Lurus terus dua blok lalu belok ke kiri.",
+                "Lurus terus dua blok lalu belok ke kanan.",
+                "Belok ke kiri sekarang lalu lurus tiga blok.",
+                "Putar balik di ujung jalan sebelah kiri."
+              ],
+              "acceptedAnswers": [
+                "Lurus terus dua blok lalu belok ke kiri."
+              ],
+              "naturalAnswer": "Lurus terus dua blok lalu belok ke kiri.",
+              "conciseExplanationId": "\"Sigue todo recto\" = lurus terus, \"gira a la izquierda\" = belok ke kiri."
+            },
+            {
+              "id": "es-u1-l4-c3",
+              "kind": "mcq",
+              "promptId": "Apa arti \"está cerca\" dalam kalimat berikut?",
+              "contextSnippet": "No, está cerca, a cinco minutos a pie.",
+              "hint": "Lawan kata dari \"lejos\" (jauh).",
+              "targetVocabId": "es-u1-l4-v3",
+              "options": [
+                "lokasinya dekat",
+                "tokonya tutup",
+                "jalannya macet",
+                "tiketnya murah"
+              ],
+              "acceptedAnswers": [
+                "lokasinya dekat"
+              ],
+              "naturalAnswer": "lokasinya dekat",
+              "conciseExplanationId": "\"Cerca\" berarti dekat; dengan \"estar\" menjadi \"está cerca\"."
+            },
+            {
+              "id": "es-u1-l4-c4",
+              "kind": "build",
+              "promptId": "Susun kalimat: \"Museumnya ada di sebelah kiri.\"",
+              "hint": "Mulai dengan El museo está.",
+              "targetVocabId": "es-u1-l4-v2",
+              "wordBank": [
+                "El",
+                "museo",
+                "está",
+                "a",
+                "la",
+                "izquierda"
+              ],
+              "acceptedAnswers": [
+                "El museo está a la izquierda",
+                "El museo está a la izquierda."
+              ],
+              "naturalAnswer": "El museo está a la izquierda",
+              "conciseExplanationId": "Gunakan \"está\" untuk lokasi, diikuti \"a la izquierda\"."
+            },
+            {
+              "id": "es-u1-l4-c5",
+              "kind": "type",
+              "promptId": "Ketik frasa bahasa Spanyol untuk \"lurus terus\".",
+              "contextSnippet": "Sigue _____ hasta la plaza.",
+              "hint": "Pelafalan: to-do rek-to",
+              "targetVocabId": "es-u1-l4-v1",
+              "acceptedAnswers": [
+                "todo recto",
+                "Todo recto"
+              ],
+              "naturalAnswer": "todo recto",
+              "conciseExplanationId": "Tepat! \"Todo recto\" dipakai di Spanyol untuk arah lurus terus."
+            }
+          ]
+        },
+        {
+          "id": "es-u1-l5",
+          "unitId": "es-u1",
+          "language": "es",
+          "order": 5,
+          "title": "Belanja di Pasar Lokal",
+          "topicNote": "Menanyakan harga, memutuskan beli, dan bayar",
+          "culturalTip": "Saat memutuskan membeli barang di toko Spanyol, \"me lo llevo\" (saya ambil ini) jauh lebih alami daripada \"lo compro\".",
+          "estimatedMinutes": 4,
+          "xpReward": 50,
+          "passageTitle": "Membeli tas di pasar akhir pekan",
+          "passageType": "dialog",
+          "lines": [
+            {
+              "speaker": "Reza",
+              "text": "Hola, ¿cuánto cuesta este bolso azul?",
+              "translationId": "Halo, berapa harga tas biru ini?",
+              "highlightTerms": [
+                "¿cuánto cuesta"
+              ]
+            },
+            {
+              "speaker": "Vendedora",
+              "text": "Cuesta veinticinco euros, está hecho a mano.",
+              "translationId": "Harganya dua puluh lima euro, buatan tangan.",
+              "highlightTerms": []
+            },
+            {
+              "speaker": "Reza",
+              "text": "Me gusta mucho, me lo llevo. ¿Puedo pagar con tarjeta?",
+              "translationId": "Saya suka sekali, saya ambil ini. Bisakah saya bayar dengan kartu?",
+              "highlightTerms": [
+                "me lo llevo",
+                "con tarjeta"
+              ]
+            },
+            {
+              "speaker": "Vendedora",
+              "text": "Sí, sin problema. Aquí tienes.",
+              "translationId": "Ya, tidak masalah. Ini dia.",
+              "highlightTerms": []
+            }
+          ],
+          "newVocab": [
+            {
+              "id": "es-u1-l5-v1",
+              "language": "es",
+              "level": "A1.2",
+              "term": "¿cuánto cuesta",
+              "pronunciation": "kwan-to kwes-ta",
+              "contextClue": "Pertanyaan menanyakan harga satu barang.",
+              "meaningId": "berapa harganya",
+              "exampleSentence": "Perdón, ¿cuánto cuesta esta camiseta?",
+              "exampleTranslationId": "Permisi, berapa harga kaus ini?",
+              "unitId": "es-u1",
+              "lessonId": "es-u1-l5"
+            },
+            {
+              "id": "es-u1-l5-v2",
+              "language": "es",
+              "level": "A1.2",
+              "term": "me lo llevo",
+              "pronunciation": "me lo ye-bo",
+              "contextClue": "Ungkapan alami saat memutuskan membeli barang.",
+              "meaningId": "saya ambil ini / saya beli",
+              "exampleSentence": "Es perfecto, me lo llevo.",
+              "exampleTranslationId": "Ini sempurna, saya ambil ini.",
+              "unitId": "es-u1",
+              "lessonId": "es-u1-l5"
+            },
+            {
+              "id": "es-u1-l5-v3",
+              "language": "es",
+              "level": "A1.2",
+              "term": "con tarjeta",
+              "pronunciation": "kon tar-he-ta",
+              "contextClue": "Menyebut metode pembayaran nontunai.",
+              "meaningId": "dengan kartu",
+              "exampleSentence": "Prefiero pagar con tarjeta.",
+              "exampleTranslationId": "Saya lebih suka membayar dengan kartu.",
+              "unitId": "es-u1",
+              "lessonId": "es-u1-l5"
+            }
+          ],
+          "challenges": [
+            {
+              "id": "es-u1-l5-c1",
+              "kind": "match",
+              "promptId": "Pasangkan ungkapan belanja berikut dengan artinya.",
+              "targetVocabId": "es-u1-l5-v1",
+              "matchPairs": [
+                {
+                  "id": "es-u1-l5-p1",
+                  "left": "¿cuánto cuesta",
+                  "right": "berapa harganya"
+                },
+                {
+                  "id": "es-u1-l5-p2",
+                  "left": "me lo llevo",
+                  "right": "saya ambil ini / saya beli"
+                },
+                {
+                  "id": "es-u1-l5-p3",
+                  "left": "con tarjeta",
+                  "right": "dengan kartu"
+                }
+              ],
+              "acceptedAnswers": [
+                "matched"
+              ],
+              "naturalAnswer": "¿cuánto cuesta = berapa harganya, me lo llevo = saya ambil ini / saya beli, con tarjeta = dengan kartu",
+              "conciseExplanationId": "Tiga frasa ini mencakup seluruh alur belanja: tanya harga, pilih barang, lalu bayar."
+            },
+            {
+              "id": "es-u1-l5-c2",
+              "kind": "listen",
+              "promptId": "Dengarkan audio lalu pilih arti yang paling sesuai.",
+              "audioText": "Me gusta mucho, me lo llevo. ¿Puedo pagar con tarjeta?",
+              "targetVocabId": "es-u1-l5-v2",
+              "options": [
+                "Saya suka sekali, saya ambil ini. Bisakah saya bayar dengan kartu?",
+                "Saya suka sekali, tapi harganya terlalu mahal.",
+                "Saya ingin melihat warna lain dan bayar tunai.",
+                "Bolehkah saya mencoba tas ini sebelum membeli?"
+              ],
+              "acceptedAnswers": [
+                "Saya suka sekali, saya ambil ini. Bisakah saya bayar dengan kartu?"
+              ],
+              "naturalAnswer": "Saya suka sekali, saya ambil ini. Bisakah saya bayar dengan kartu?",
+              "conciseExplanationId": "\"Me lo llevo\" menandakan kamu sepakat membeli barang tersebut."
+            },
+            {
+              "id": "es-u1-l5-c3",
+              "kind": "micro-story",
+              "promptId": "Kamu menyukai sebuah tas di pasar lokal dan ingin langsung membelinya. Apa yang paling alami kamu katakan kepada penjual?",
+              "contextSnippet": "Vendedora: \"Cuesta veinte euros.\"",
+              "hint": "Gunakan frasa dari kata kerja llevarse.",
+              "targetVocabId": "es-u1-l5-v2",
+              "options": [
+                "Me gusta mucho, me lo llevo.",
+                "Me gusta mucho, todo recto.",
+                "Me gusta mucho, de nada.",
+                "Me gusta mucho, está cerca."
+              ],
+              "acceptedAnswers": [
+                "Me gusta mucho, me lo llevo."
+              ],
+              "naturalAnswer": "Me gusta mucho, me lo llevo.",
+              "conciseExplanationId": "\"Me lo llevo\" adalah cara paling natural untuk berkata \"saya beli ini\"."
+            },
+            {
+              "id": "es-u1-l5-c4",
+              "kind": "build",
+              "promptId": "Susun kalimat: \"Bisakah saya bayar dengan kartu?\"",
+              "hint": "Awali dengan ¿Puedo pagar.",
+              "targetVocabId": "es-u1-l5-v3",
+              "wordBank": [
+                "¿Puedo",
+                "pagar",
+                "con",
+                "tarjeta?"
+              ],
+              "acceptedAnswers": [
+                "¿Puedo pagar con tarjeta?",
+                "Puedo pagar con tarjeta?"
+              ],
+              "naturalAnswer": "¿Puedo pagar con tarjeta?",
+              "conciseExplanationId": "Gunakan \"con tarjeta\" untuk kartu, atau \"en efectivo\" untuk uang tunai."
+            },
+            {
+              "id": "es-u1-l5-c5",
+              "kind": "type",
+              "promptId": "Ketik frasa bahasa Spanyol untuk \"dengan kartu\".",
+              "contextSnippet": "Prefiero pagar _____.",
+              "hint": "Pelafalan: kon tar-he-ta",
+              "targetVocabId": "es-u1-l5-v3",
+              "acceptedAnswers": [
+                "con tarjeta",
+                "Con tarjeta"
+              ],
+              "naturalAnswer": "con tarjeta",
+              "conciseExplanationId": "Benar! Huruf \"j\" pada \"tarjeta\" dibaca seperti \"h\" agak tegas."
+            }
+          ]
+        },
+        {
+          "id": "es-u1-boss",
+          "unitId": "es-u1",
+          "language": "es",
+          "order": 6,
           "title": "Boss Review: Unit 2: Kafe Madrid & Restoran",
           "topicNote": "Ujian gabungan seluruh frasa inti pada unit ini",
           "culturalTip": "Selesaikan Boss Review untuk mengunci ingatan jangka panjang!",
@@ -1206,7 +1949,7 @@
           "newVocab": [],
           "challenges": [
             {
-              "id": "es-u1-l4-c1",
+              "id": "es-u1-boss-c1",
               "kind": "boss-review",
               "promptId": "Dalam situasi nyata, ungkapan mana yang berarti \"tolong buatkan/berikan saya\"?",
               "targetVocabId": "es-v-me-pones",
@@ -1224,7 +1967,7 @@
               "sourceLessonTitle": "Unit 2: Kafe Madrid & Restoran"
             },
             {
-              "id": "es-u1-l4-c2",
+              "id": "es-u1-boss-c2",
               "kind": "spot-mistake",
               "promptId": "Pilih kalimat yang paling tepat dan alami untuk: \"Tagihannya, tolong.\"",
               "targetVocabId": "es-v-la-cuenta",
@@ -1242,7 +1985,7 @@
               "sourceLessonTitle": "Unit 2: Kafe Madrid & Restoran"
             },
             {
-              "id": "es-u1-l4-c3",
+              "id": "es-u1-boss-c3",
               "kind": "type",
               "promptId": "Ketik ungkapan target untuk: \"pulang-pergi\"",
               "contextSnippet": "_____ (pulang-pergi)",
@@ -1796,6 +2539,378 @@
           "unitId": "es-u2",
           "language": "es",
           "order": 4,
+          "title": "Rutinitas Pagi & Kebiasaan",
+          "topicNote": "Menjelaskan kebiasaan harian dengan soler dan frekuensi",
+          "culturalTip": "Kata kerja \"soler + infinitivo\" adalah cara paling elegan di Spanyol untuk bilang \"biasanya melakukan sesuatu\".",
+          "estimatedMinutes": 5,
+          "xpReward": 60,
+          "passageTitle": "Pagi hari sebelum berangkat kerja",
+          "passageType": "paragraf",
+          "lines": [
+            {
+              "speaker": "Clara",
+              "text": "Entre semana suelo levantarme a las siete para empezar el día sin prisas.",
+              "translationId": "Pada hari kerja saya biasanya bangun pukul tujuh agar memulai hari tanpa terburu-buru.",
+              "highlightTerms": [
+                "suelo levantarme"
+              ]
+            },
+            {
+              "speaker": "Clara",
+              "text": "A menudo preparo un café fuerte y reviso mis mensajes en la cocina.",
+              "translationId": "Saya sering kali menyiapkan kopi kental dan mengecek pesan di dapur.",
+              "highlightTerms": [
+                "A menudo"
+              ]
+            },
+            {
+              "speaker": "Clara",
+              "text": "Antes de salir, siempre compruebo si llevo las llaves y los auriculares.",
+              "translationId": "Sebelum keluar rumah, saya selalu memastikan apakah saya membawa kunci dan earphone.",
+              "highlightTerms": [
+                "Antes de salir"
+              ]
+            }
+          ],
+          "newVocab": [
+            {
+              "id": "es-u2-l4-v1",
+              "language": "es",
+              "level": "A2",
+              "term": "suelo levantarme",
+              "pronunciation": "swe-lo le-ban-tar-me",
+              "contextClue": "Menyatakan kebiasaan bangun tidur secara rutin.",
+              "meaningId": "saya biasanya bangun",
+              "exampleSentence": "Los domingos suelo levantarme más tarde.",
+              "exampleTranslationId": "Setiap hari Minggu saya biasanya bangun lebih siang.",
+              "unitId": "es-u2",
+              "lessonId": "es-u2-l4"
+            },
+            {
+              "id": "es-u2-l4-v2",
+              "language": "es",
+              "level": "A2",
+              "term": "a menudo",
+              "pronunciation": "a me-nu-do",
+              "contextClue": "Keterangan frekuensi untuk aktivitas yang sering terjadi.",
+              "meaningId": "sering kali",
+              "exampleSentence": "Voy al gimnasio a menudo.",
+              "exampleTranslationId": "Saya sering kali pergi ke pusat kebugaran.",
+              "unitId": "es-u2",
+              "lessonId": "es-u2-l4"
+            },
+            {
+              "id": "es-u2-l4-v3",
+              "language": "es",
+              "level": "A2",
+              "term": "antes de salir",
+              "pronunciation": "an-tes de sa-lir",
+              "contextClue": "Menjelaskan urutan kegiatan sebelum berangkat.",
+              "meaningId": "sebelum keluar / sebelum berangkat",
+              "exampleSentence": "Apago las luces antes de salir.",
+              "exampleTranslationId": "Saya mematikan lampu sebelum keluar rumah.",
+              "unitId": "es-u2",
+              "lessonId": "es-u2-l4"
+            }
+          ],
+          "challenges": [
+            {
+              "id": "es-u2-l4-c1",
+              "kind": "match",
+              "promptId": "Pasangkan ungkapan rutinitas harian dengan artinya.",
+              "targetVocabId": "es-u2-l4-v1",
+              "matchPairs": [
+                {
+                  "id": "es-u2-l4-p1",
+                  "left": "suelo levantarme",
+                  "right": "saya biasanya bangun"
+                },
+                {
+                  "id": "es-u2-l4-p2",
+                  "left": "a menudo",
+                  "right": "sering kali"
+                },
+                {
+                  "id": "es-u2-l4-p3",
+                  "left": "antes de salir",
+                  "right": "sebelum keluar / sebelum berangkat"
+                }
+              ],
+              "acceptedAnswers": [
+                "matched"
+              ],
+              "naturalAnswer": "suelo levantarme = saya biasanya bangun, a menudo = sering kali, antes de salir = sebelum keluar / sebelum berangkat",
+              "conciseExplanationId": "Setelah \"antes de\", selalu gunakan kata kerja bentuk dasar (infinitivo) seperti \"salir\"."
+            },
+            {
+              "id": "es-u2-l4-c2",
+              "kind": "listen",
+              "promptId": "Dengarkan audio lalu pilih arti yang tepat.",
+              "audioText": "A menudo preparo un café fuerte y reviso mis mensajes en la cocina.",
+              "targetVocabId": "es-u2-l4-v2",
+              "options": [
+                "Saya sering kali menyiapkan kopi kental dan mengecek pesan di dapur.",
+                "Saya jarang minum kopi di dapur pada pagi hari.",
+                "Saya selalu membeli kopi di kafe dekat kantor.",
+                "Saya menyiapkan sarapan setelah mengirim pesan."
+              ],
+              "acceptedAnswers": [
+                "Saya sering kali menyiapkan kopi kental dan mengecek pesan di dapur."
+              ],
+              "naturalAnswer": "Saya sering kali menyiapkan kopi kental dan mengecek pesan di dapur.",
+              "conciseExplanationId": "\"A menudo\" adalah sinonim alami dari \"con frecuencia\" (sering kali)."
+            },
+            {
+              "id": "es-u2-l4-c3",
+              "kind": "fill-blank",
+              "promptId": "Lengkapi kalimat: \"Saya mematikan lampu sebelum keluar rumah.\"",
+              "contextSnippet": "Apago las luces _____.",
+              "hint": "Gunakan frasa urutan waktu dengan kata kerja salir.",
+              "targetVocabId": "es-u2-l4-v3",
+              "options": [
+                "antes de salir",
+                "a menudo",
+                "suelo levantarme",
+                "poco a poco"
+              ],
+              "acceptedAnswers": [
+                "antes de salir"
+              ],
+              "naturalAnswer": "antes de salir",
+              "conciseExplanationId": "\"Antes de + infinitivo\" dipakai saat subjek kedua tindakan sama."
+            },
+            {
+              "id": "es-u2-l4-c4",
+              "kind": "build",
+              "promptId": "Susun kalimat: \"Saya biasanya bangun pukul tujuh.\"",
+              "hint": "Mulai dengan suelo levantarme.",
+              "targetVocabId": "es-u2-l4-v1",
+              "wordBank": [
+                "Suelo",
+                "levantarme",
+                "a",
+                "las",
+                "siete"
+              ],
+              "acceptedAnswers": [
+                "Suelo levantarme a las siete",
+                "Suelo levantarme a las siete."
+              ],
+              "naturalAnswer": "Suelo levantarme a las siete",
+              "conciseExplanationId": "Pronomina refleksif \"-me\" menempel di akhir \"levantar\" setelah \"suelo\"."
+            },
+            {
+              "id": "es-u2-l4-c5",
+              "kind": "type",
+              "promptId": "Ketik frasa bahasa Spanyol untuk \"sering kali\".",
+              "contextSnippet": "Voy al gimnasio _____.",
+              "hint": "Pelafalan: a me-nu-do",
+              "targetVocabId": "es-u2-l4-v2",
+              "acceptedAnswers": [
+                "a menudo",
+                "A menudo"
+              ],
+              "naturalAnswer": "a menudo",
+              "conciseExplanationId": "Bagus! \"A menudo\" sangat sering dipakai untuk bercerita soal kebiasaan."
+            }
+          ]
+        },
+        {
+          "id": "es-u2-l5",
+          "unitId": "es-u2",
+          "language": "es",
+          "order": 5,
+          "title": "Cerita Liburan Akhir Pekan",
+          "topicNote": "Menceritakan pengalaman seru di waktu lampau",
+          "culturalTip": "Ungkapan \"lo pasamos genial\" (kami bersenang-senang sekali) adalah reaksi khas penutur Spanyol setelah liburan atau acara seru.",
+          "estimatedMinutes": 5,
+          "xpReward": 60,
+          "passageTitle": "Obrolan Senin pagi di kampus",
+          "passageType": "dialog",
+          "lines": [
+            {
+              "speaker": "Diego",
+              "text": "¿Qué hiciste el fin de semana pasado?",
+              "translationId": "Apa yang kamu lakukan akhir pekan lalu?",
+              "highlightTerms": [
+                "el fin de semana pasado"
+              ]
+            },
+            {
+              "speaker": "Sinta",
+              "text": "Fui a Toledo con unos amigos y lo pasamos genial.",
+              "translationId": "Saya pergi ke Toledo bersama beberapa teman dan kami bersenang-senang sekali.",
+              "highlightTerms": [
+                "lo pasamos genial"
+              ]
+            },
+            {
+              "speaker": "Diego",
+              "text": "¿No hacía demasiado calor para caminar?",
+              "translationId": "Bukankah terlalu panas untuk berjalan kaki?",
+              "highlightTerms": []
+            },
+            {
+              "speaker": "Sinta",
+              "text": "Un poco, pero las vistas eran increíbles, así que valió la pena.",
+              "translationId": "Agak panas, tetapi pemandangannya luar biasa, jadi sangat sepadan.",
+              "highlightTerms": [
+                "valió la pena"
+              ]
+            }
+          ],
+          "newVocab": [
+            {
+              "id": "es-u2-l5-v1",
+              "language": "es",
+              "level": "A2",
+              "term": "el fin de semana pasado",
+              "pronunciation": "el fin de se-ma-na pa-sa-do",
+              "contextClue": "Penanda waktu lampau untuk akhir pekan sebelumnya.",
+              "meaningId": "akhir pekan lalu",
+              "exampleSentence": "El fin de semana pasado visité a mis padres.",
+              "exampleTranslationId": "Akhir pekan lalu saya mengunjungi orang tua saya.",
+              "unitId": "es-u2",
+              "lessonId": "es-u2-l5"
+            },
+            {
+              "id": "es-u2-l5-v2",
+              "language": "es",
+              "level": "A2",
+              "term": "lo pasamos genial",
+              "pronunciation": "lo pa-sa-mos he-nyal",
+              "contextClue": "Menggambarkan pengalaman bersama yang sangat menyenangkan.",
+              "meaningId": "kami bersenang-senang sekali",
+              "exampleSentence": "En la fiesta de ayer lo pasamos genial.",
+              "exampleTranslationId": "Di pesta kemarin kami bersenang-senang sekali.",
+              "unitId": "es-u2",
+              "lessonId": "es-u2-l5"
+            },
+            {
+              "id": "es-u2-l5-v3",
+              "language": "es",
+              "level": "A2",
+              "term": "valió la pena",
+              "pronunciation": "ba-lyo la pe-na",
+              "contextClue": "Menyatakan bahwa usaha atau perjalanan terasa sepadan.",
+              "meaningId": "sangat sepadan / tidak sia-sia",
+              "exampleSentence": "El viaje fue largo, pero valió la pena.",
+              "exampleTranslationId": "Perjalanannya panjang, tetapi sangat sepadan.",
+              "unitId": "es-u2",
+              "lessonId": "es-u2-l5"
+            }
+          ],
+          "challenges": [
+            {
+              "id": "es-u2-l5-c1",
+              "kind": "match",
+              "promptId": "Pasangkan ungkapan cerita akhir pekan dengan artinya.",
+              "targetVocabId": "es-u2-l5-v1",
+              "matchPairs": [
+                {
+                  "id": "es-u2-l5-p1",
+                  "left": "el fin de semana pasado",
+                  "right": "akhir pekan lalu"
+                },
+                {
+                  "id": "es-u2-l5-p2",
+                  "left": "lo pasamos genial",
+                  "right": "kami bersenang-senang sekali"
+                },
+                {
+                  "id": "es-u2-l5-p3",
+                  "left": "valió la pena",
+                  "right": "sangat sepadan / tidak sia-sia"
+                }
+              ],
+              "acceptedAnswers": [
+                "matched"
+              ],
+              "naturalAnswer": "el fin de semana pasado = akhir pekan lalu, lo pasamos genial = kami bersenang-senang sekali, valió la pena = sangat sepadan / tidak sia-sia",
+              "conciseExplanationId": "Bentuk lampau \"pasamos\" dan \"valió\" menceritakan kejadian yang sudah selesai."
+            },
+            {
+              "id": "es-u2-l5-c2",
+              "kind": "listen",
+              "promptId": "Dengarkan audio lalu pilih arti yang paling tepat.",
+              "audioText": "Fui a Toledo con unos amigos y lo pasamos genial.",
+              "targetVocabId": "es-u2-l5-v2",
+              "options": [
+                "Saya pergi ke Toledo bersama beberapa teman dan kami bersenang-senang sekali.",
+                "Saya ingin pergi ke Toledo bersama teman minggu depan.",
+                "Teman-teman saya tinggal di Toledo dan bekerja di sana.",
+                "Saya pergi sendirian ke Toledo dan merasa bosan."
+              ],
+              "acceptedAnswers": [
+                "Saya pergi ke Toledo bersama beberapa teman dan kami bersenang-senang sekali."
+              ],
+              "naturalAnswer": "Saya pergi ke Toledo bersama beberapa teman dan kami bersenang-senang sekali.",
+              "conciseExplanationId": "\"Fui\" adalah bentuk lampau dari \"ir\" (pergi), dipadukan dengan \"lo pasamos genial\"."
+            },
+            {
+              "id": "es-u2-l5-c3",
+              "kind": "spot-mistake",
+              "promptId": "Pilih kalimat yang tepat untuk \"Perjalanannya panjang, tetapi sangat sepadan.\"",
+              "contextSnippet": "Perhatikan kesesuaian waktu lampau (Pretérito Indefinido).",
+              "hint": "Gunakan bentuk lampau \"valió la pena\".",
+              "targetVocabId": "es-u2-l5-v3",
+              "options": [
+                "El viaje fue largo, pero valió la pena.",
+                "El viaje fue largo, pero valió el pena.",
+                "El viaje fue largo, pero valemos la pena.",
+                "El viaje fue largo, pero vale el pena."
+              ],
+              "acceptedAnswers": [
+                "El viaje fue largo, pero valió la pena."
+              ],
+              "naturalAnswer": "El viaje fue largo, pero valió la pena.",
+              "conciseExplanationId": "\"Pena\" berjenis feminin sehingga memakai \"la pena\", dan bentuk lampaunya adalah \"valió\"."
+            },
+            {
+              "id": "es-u2-l5-c4",
+              "kind": "build",
+              "promptId": "Susun kalimat: \"Di pesta kemarin kami bersenang-senang sekali.\"",
+              "hint": "Awali dengan En la fiesta de ayer.",
+              "targetVocabId": "es-u2-l5-v2",
+              "wordBank": [
+                "En",
+                "la",
+                "fiesta",
+                "de",
+                "ayer",
+                "lo",
+                "pasamos",
+                "genial"
+              ],
+              "acceptedAnswers": [
+                "En la fiesta de ayer lo pasamos genial",
+                "En la fiesta de ayer lo pasamos genial."
+              ],
+              "naturalAnswer": "En la fiesta de ayer lo pasamos genial",
+              "conciseExplanationId": "Frasa \"lo pasamos genial\" tidak memerlukan kata subjek \"nosotros\"."
+            },
+            {
+              "id": "es-u2-l5-c5",
+              "kind": "type",
+              "promptId": "Ketik frasa bahasa Spanyol untuk \"sangat sepadan\" (bentuk lampau).",
+              "contextSnippet": "El viaje fue largo, pero _____.",
+              "hint": "Pelafalan: ba-lyo la pe-na",
+              "targetVocabId": "es-u2-l5-v3",
+              "acceptedAnswers": [
+                "valió la pena",
+                "Valió la pena",
+                "valio la pena"
+              ],
+              "naturalAnswer": "valió la pena",
+              "conciseExplanationId": "Tepat! Jangan lupa aksen pada \"ó\" di kata \"valió\"."
+            }
+          ]
+        },
+        {
+          "id": "es-u2-boss",
+          "unitId": "es-u2",
+          "language": "es",
+          "order": 6,
           "title": "Boss Review: Unit 3: Akhir Pekan & Kebiasaan",
           "topicNote": "Ujian gabungan seluruh frasa inti pada unit ini",
           "culturalTip": "Selesaikan Boss Review untuk mengunci ingatan jangka panjang!",
@@ -1818,7 +2933,7 @@
           "newVocab": [],
           "challenges": [
             {
-              "id": "es-u2-l4-c1",
+              "id": "es-u2-boss-c1",
               "kind": "boss-review",
               "promptId": "Dalam situasi nyata, ungkapan mana yang berarti \"apakah kamu mau / tertarik\"?",
               "targetVocabId": "es-v-te-apetece",
@@ -1836,7 +2951,7 @@
               "sourceLessonTitle": "Unit 3: Akhir Pekan & Kebiasaan"
             },
             {
-              "id": "es-u2-l4-c2",
+              "id": "es-u2-boss-c2",
               "kind": "spot-mistake",
               "promptId": "Pilih kalimat yang paling tepat dan alami untuk: \"Pada awalnya semua tampak sulit.\"",
               "targetVocabId": "es-v-al-principio",
@@ -1854,7 +2969,7 @@
               "sourceLessonTitle": "Unit 3: Akhir Pekan & Kebiasaan"
             },
             {
-              "id": "es-u2-l4-c3",
+              "id": "es-u2-boss-c3",
               "kind": "type",
               "promptId": "Ketik ungkapan target untuk: \"Menurut saya / saya rasa\"",
               "contextSnippet": "_____ (Menurut saya / saya rasa)",
@@ -2415,6 +3530,382 @@
           "unitId": "es-u3",
           "language": "es",
           "order": 4,
+          "title": "Memberi Saran & Solusi",
+          "topicNote": "Menyampaikan usulan halus memakai kondisional",
+          "culturalTip": "Awali saran kepada rekan kerja dengan \"Yo que tú...\" (kalau aku jadi kamu) agar terdengar suportif, bukan menggurui.",
+          "estimatedMinutes": 5,
+          "xpReward": 70,
+          "passageTitle": "Berdiskusi soal proyek yang tertunda",
+          "passageType": "dialog",
+          "lines": [
+            {
+              "speaker": "Fajar",
+              "text": "Tenemos demasiadas tareas esta semana y no sé por dónde empezar.",
+              "translationId": "Kita punya terlalu banyak tugas minggu ini dan saya tidak tahu harus mulai dari mana.",
+              "highlightTerms": []
+            },
+            {
+              "speaker": "Elena",
+              "text": "Yo que tú, hablaría primero con el cliente para aclarar el plazo.",
+              "translationId": "Kalau aku jadi kamu, aku akan bicara dulu dengan klien untuk memastikan tenggatnya.",
+              "highlightTerms": [
+                "Yo que tú"
+              ]
+            },
+            {
+              "speaker": "Fajar",
+              "text": "Buena idea. ¿Y qué hacemos con el diseño nuevo?",
+              "translationId": "Ide bagus. Lalu bagaimana dengan desain barunya?",
+              "highlightTerms": []
+            },
+            {
+              "speaker": "Elena",
+              "text": "Convendría dar prioridad a los errores críticos antes de lanzar nada.",
+              "translationId": "Sebaiknya kita memprioritaskan bug kritis sebelum merilis apa pun.",
+              "highlightTerms": [
+                "Convendría",
+                "dar prioridad"
+              ]
+            }
+          ],
+          "newVocab": [
+            {
+              "id": "es-u3-l4-v1",
+              "language": "es",
+              "level": "B1",
+              "term": "Yo que tú",
+              "pronunciation": "yo ke tu",
+              "contextClue": "Pembuka saran akrab sebelum kata kerja kondisional.",
+              "meaningId": "kalau aku jadi kamu",
+              "exampleSentence": "Yo que tú, descansaría un poco hoy.",
+              "exampleTranslationId": "Kalau aku jadi kamu, aku akan istirahat sebentar hari ini.",
+              "unitId": "es-u3",
+              "lessonId": "es-u3-l4"
+            },
+            {
+              "id": "es-u3-l4-v2",
+              "language": "es",
+              "level": "B1",
+              "term": "Convendría",
+              "pronunciation": "kon-ben-dri-a",
+              "contextClue": "Menyampaikan rekomendasi objektif secara sopan.",
+              "meaningId": "sebaiknya / akan lebih bijak jika",
+              "exampleSentence": "Convendría revisar el informe otra vez.",
+              "exampleTranslationId": "Sebaiknya kita memeriksa laporan itu sekali lagi.",
+              "unitId": "es-u3",
+              "lessonId": "es-u3-l4"
+            },
+            {
+              "id": "es-u3-l4-v3",
+              "language": "es",
+              "level": "B1",
+              "term": "dar prioridad",
+              "pronunciation": "dar pryo-ri-dad",
+              "contextClue": "Menentukan tugas mana yang harus didahulukan.",
+              "meaningId": "memprioritaskan",
+              "exampleSentence": "Debemos dar prioridad a la seguridad.",
+              "exampleTranslationId": "Kita harus memprioritaskan keamanan.",
+              "unitId": "es-u3",
+              "lessonId": "es-u3-l4"
+            }
+          ],
+          "challenges": [
+            {
+              "id": "es-u3-l4-c1",
+              "kind": "match",
+              "promptId": "Pasangkan frasa pemberi saran berikut dengan artinya.",
+              "targetVocabId": "es-u3-l4-v1",
+              "matchPairs": [
+                {
+                  "id": "es-u3-l4-p1",
+                  "left": "Yo que tú",
+                  "right": "kalau aku jadi kamu"
+                },
+                {
+                  "id": "es-u3-l4-p2",
+                  "left": "Convendría",
+                  "right": "sebaiknya / akan lebih bijak jika"
+                },
+                {
+                  "id": "es-u3-l4-p3",
+                  "left": "dar prioridad",
+                  "right": "memprioritaskan"
+                }
+              ],
+              "acceptedAnswers": [
+                "matched"
+              ],
+              "naturalAnswer": "Yo que tú = kalau aku jadi kamu, Convendría = sebaiknya / akan lebih bijak jika, dar prioridad = memprioritaskan",
+              "conciseExplanationId": "Bentuk kondisional \"convendría\" (dari convenir) membuat saran terdengar diplomatis."
+            },
+            {
+              "id": "es-u3-l4-c2",
+              "kind": "listen",
+              "promptId": "Dengarkan audio lalu pilih arti kalimat yang tepat.",
+              "audioText": "Convendría dar prioridad a los errores críticos antes de lanzar nada.",
+              "targetVocabId": "es-u3-l4-v2",
+              "options": [
+                "Sebaiknya kita memprioritaskan bug kritis sebelum merilis apa pun.",
+                "Kita sudah memperbaiki semua bug kritis kemarin.",
+                "Tidak perlu memprioritaskan bug kecil sebelum peluncuran.",
+                "Klien meminta kita menunda rilis hingga bulan depan."
+              ],
+              "acceptedAnswers": [
+                "Sebaiknya kita memprioritaskan bug kritis sebelum merilis apa pun."
+              ],
+              "naturalAnswer": "Sebaiknya kita memprioritaskan bug kritis sebelum merilis apa pun.",
+              "conciseExplanationId": "\"Convendría + infinitivo\" memberi rekomendasi yang tegas namun sopan."
+            },
+            {
+              "id": "es-u3-l4-c3",
+              "kind": "mcq",
+              "promptId": "Kapan ungkapan \"Yo que tú\" paling tepat digunakan?",
+              "contextSnippet": "Yo que tú, hablaría primero con el cliente.",
+              "hint": "Perhatikan bentuk kata kerja \"hablaría\" yang mengikutinya.",
+              "targetVocabId": "es-u3-l4-v1",
+              "options": [
+                "Saat memberi saran pribadi dengan nada akrab dan suportif",
+                "Saat melaporkan kejadian lampau secara formal",
+                "Saat menolak undangan rapat dengan alasan mendesak",
+                "Saat meminta izin cuti kepada atasan"
+              ],
+              "acceptedAnswers": [
+                "Saat memberi saran pribadi dengan nada akrab dan suportif"
+              ],
+              "naturalAnswer": "Saat memberi saran pribadi dengan nada akrab dan suportif",
+              "conciseExplanationId": "\"Yo que tú\" hampir selalu diikuti kata kerja bentuk kondisional (-ía)."
+            },
+            {
+              "id": "es-u3-l4-c4",
+              "kind": "build",
+              "promptId": "Susun kalimat: \"Kita harus memprioritaskan keamanan.\"",
+              "hint": "Mulai dengan Debemos dar prioridad.",
+              "targetVocabId": "es-u3-l4-v3",
+              "wordBank": [
+                "Debemos",
+                "dar",
+                "prioridad",
+                "a",
+                "la",
+                "seguridad"
+              ],
+              "acceptedAnswers": [
+                "Debemos dar prioridad a la seguridad",
+                "Debemos dar prioridad a la seguridad."
+              ],
+              "naturalAnswer": "Debemos dar prioridad a la seguridad",
+              "conciseExplanationId": "Frasa \"dar prioridad\" selalu diikuti preposisi \"a\" sebelum objeknya."
+            },
+            {
+              "id": "es-u3-l4-c5",
+              "kind": "type",
+              "promptId": "Ketik ungkapan bahasa Spanyol untuk \"sebaiknya / akan lebih bijak jika\".",
+              "contextSnippet": "_____ revisar el informe otra vez.",
+              "hint": "Pelafalan: kon-ben-dri-a",
+              "targetVocabId": "es-u3-l4-v2",
+              "acceptedAnswers": [
+                "Convendría",
+                "convendría",
+                "convendria"
+              ],
+              "naturalAnswer": "Convendría",
+              "conciseExplanationId": "Mantap! \"Convendría\" berasal dari kata kerja \"convenir\" dalam bentuk kondisional."
+            }
+          ]
+        },
+        {
+          "id": "es-u3-l5",
+          "unitId": "es-u3",
+          "language": "es",
+          "order": 5,
+          "title": "Menjelaskan Masalah Teknis",
+          "topicNote": "Melaporkan kendala mendadak dan mencari solusi cepat",
+          "culturalTip": "Di kantor berbahasa Spanyol, \"ha surgido un imprevisto\" terdengar jauh lebih profesional daripada sekadar bilang \"hay un problema\".",
+          "estimatedMinutes": 5,
+          "xpReward": 70,
+          "passageTitle": "Kendala presentasi sebelum rapat klien",
+          "passageType": "dialog",
+          "lines": [
+            {
+              "speaker": "Javier",
+              "text": "Perdona la demora, ha surgido un imprevisto con el servidor de pruebas.",
+              "translationId": "Maaf terlambat, muncul kendala tak terduga pada server uji coba.",
+              "highlightTerms": [
+                "ha surgido un imprevisto"
+              ]
+            },
+            {
+              "speaker": "Maya",
+              "text": "¿Es grave? La reunión empieza en media hora.",
+              "translationId": "Apakah parah? Rapatnya mulai setengah jam lagi.",
+              "highlightTerms": []
+            },
+            {
+              "speaker": "Javier",
+              "text": "Por suerte ya logramos dar con la solución y estamos reiniciando todo.",
+              "translationId": "Untungnya kami sudah berhasil menemukan solusinya dan sedang memulai ulang semuanya.",
+              "highlightTerms": [
+                "dar con la solución"
+              ]
+            },
+            {
+              "speaker": "Maya",
+              "text": "Genial, así llegaremos a tiempo para la demo.",
+              "translationId": "Bagus sekali, jadi kita akan siap tepat waktu untuk demonya.",
+              "highlightTerms": [
+                "a tiempo"
+              ]
+            }
+          ],
+          "newVocab": [
+            {
+              "id": "es-u3-l5-v1",
+              "language": "es",
+              "level": "B1",
+              "term": "ha surgido un imprevisto",
+              "pronunciation": "a sur-hi-do un im-pre-bis-to",
+              "contextClue": "Cara profesional menjelaskan kendala mendadak.",
+              "meaningId": "muncul kendala tak terduga",
+              "exampleSentence": "Lo siento, ha surgido un imprevisto en el envío.",
+              "exampleTranslationId": "Maaf, muncul kendala tak terduga pada pengiriman.",
+              "unitId": "es-u3",
+              "lessonId": "es-u3-l5"
+            },
+            {
+              "id": "es-u3-l5-v2",
+              "language": "es",
+              "level": "B1",
+              "term": "dar con la solución",
+              "pronunciation": "dar kon la so-lu-syon",
+              "contextClue": "Berhasil menemukan jalan keluar dari suatu masalah.",
+              "meaningId": "menemukan solusinya",
+              "exampleSentence": "Tras dos horas pudimos dar con la solución.",
+              "exampleTranslationId": "Setelah dua jam kami berhasil menemukan solusinya.",
+              "unitId": "es-u3",
+              "lessonId": "es-u3-l5"
+            },
+            {
+              "id": "es-u3-l5-v3",
+              "language": "es",
+              "level": "B1",
+              "term": "a tiempo",
+              "pronunciation": "a tyem-po",
+              "contextClue": "Menunjukkan ketepatan waktu sebelum tenggat.",
+              "meaningId": "tepat waktu",
+              "exampleSentence": "Entregamos el proyecto a tiempo.",
+              "exampleTranslationId": "Kami menyerahkan proyeknya tepat waktu.",
+              "unitId": "es-u3",
+              "lessonId": "es-u3-l5"
+            }
+          ],
+          "challenges": [
+            {
+              "id": "es-u3-l5-c1",
+              "kind": "match",
+              "promptId": "Pasangkan ungkapan penanganan kendala kerja dengan artinya.",
+              "targetVocabId": "es-u3-l5-v1",
+              "matchPairs": [
+                {
+                  "id": "es-u3-l5-p1",
+                  "left": "ha surgido un imprevisto",
+                  "right": "muncul kendala tak terduga"
+                },
+                {
+                  "id": "es-u3-l5-p2",
+                  "left": "dar con la solución",
+                  "right": "menemukan solusinya"
+                },
+                {
+                  "id": "es-u3-l5-p3",
+                  "left": "a tiempo",
+                  "right": "tepat waktu"
+                }
+              ],
+              "acceptedAnswers": [
+                "matched"
+              ],
+              "naturalAnswer": "ha surgido un imprevisto = muncul kendala tak terduga, dar con la solución = menemukan solusinya, a tiempo = tepat waktu",
+              "conciseExplanationId": "\"Dar con + kata benda\" berarti berhasil menemukan sesuatu yang dicari."
+            },
+            {
+              "id": "es-u3-l5-c2",
+              "kind": "listen",
+              "promptId": "Dengarkan audio lalu pilih arti yang paling akurat.",
+              "audioText": "Por suerte ya logramos dar con la solución y estamos reiniciando todo.",
+              "targetVocabId": "es-u3-l5-v2",
+              "options": [
+                "Untungnya kami sudah berhasil menemukan solusinya dan sedang memulai ulang semuanya.",
+                "Sayangnya kami belum menemukan solusi dan harus menunda rapat.",
+                "Kami meminta tim lain mencari solusi untuk masalah server ini.",
+                "Server sudah normal sejak pagi tanpa perlu dimulai ulang."
+              ],
+              "acceptedAnswers": [
+                "Untungnya kami sudah berhasil menemukan solusinya dan sedang memulai ulang semuanya."
+              ],
+              "naturalAnswer": "Untungnya kami sudah berhasil menemukan solusinya dan sedang memulai ulang semuanya.",
+              "conciseExplanationId": "\"Logramos dar con la solución\" berarti \"kami berhasil menemukan solusinya\"."
+            },
+            {
+              "id": "es-u3-l5-c3",
+              "kind": "micro-story",
+              "promptId": "Server demo mendadak error 30 menit sebelum rapat klien. Bagaimana cara paling profesional mengabari rekan timmu?",
+              "contextSnippet": "Maya: \"¿Por qué aún no suben los archivos?\"",
+              "hint": "Gunakan frasa formal untuk kendala tak terduga.",
+              "targetVocabId": "es-u3-l5-v1",
+              "options": [
+                "Perdona, ha surgido un imprevisto con el servidor.",
+                "Perdona, lo pasamos genial con el servidor.",
+                "Perdona, me lo llevo con el servidor.",
+                "Perdona, suelo levantarme con el servidor."
+              ],
+              "acceptedAnswers": [
+                "Perdona, ha surgido un imprevisto con el servidor."
+              ],
+              "naturalAnswer": "Perdona, ha surgido un imprevisto con el servidor.",
+              "conciseExplanationId": "\"Ha surgido un imprevisto\" terdengar tenang, sopan, dan profesional di tempat kerja."
+            },
+            {
+              "id": "es-u3-l5-c4",
+              "kind": "build",
+              "promptId": "Susun kalimat: \"Kami menyerahkan proyeknya tepat waktu.\"",
+              "hint": "Awali dengan Entregamos el proyecto.",
+              "targetVocabId": "es-u3-l5-v3",
+              "wordBank": [
+                "Entregamos",
+                "el",
+                "proyecto",
+                "a",
+                "tiempo"
+              ],
+              "acceptedAnswers": [
+                "Entregamos el proyecto a tiempo",
+                "Entregamos el proyecto a tiempo."
+              ],
+              "naturalAnswer": "Entregamos el proyecto a tiempo",
+              "conciseExplanationId": "Bedakan \"a tiempo\" (tepat waktu sebelum terlambat) dengan \"en punto\" (tepat pada jamnya)."
+            },
+            {
+              "id": "es-u3-l5-c5",
+              "kind": "type",
+              "promptId": "Ketik frasa bahasa Spanyol untuk \"menemukan solusinya\".",
+              "contextSnippet": "Pudimos _____ rápidamente.",
+              "hint": "Pelafalan: dar kon la so-lu-syon",
+              "targetVocabId": "es-u3-l5-v2",
+              "acceptedAnswers": [
+                "dar con la solución",
+                "Dar con la solución",
+                "dar con la solucion"
+              ],
+              "naturalAnswer": "dar con la solución",
+              "conciseExplanationId": "Tepat! \"Dar con la solución\" sangat lazim dipakai dalam konteks kerja tim."
+            }
+          ]
+        },
+        {
+          "id": "es-u3-boss",
+          "unitId": "es-u3",
+          "language": "es",
+          "order": 6,
           "title": "Boss Review: Unit 4: Opini, Kerja Tim & Cerita Nyata",
           "topicNote": "Ujian gabungan seluruh frasa inti pada unit ini",
           "culturalTip": "Selesaikan Boss Review untuk mengunci ingatan jangka panjang!",
@@ -2437,7 +3928,7 @@
           "newVocab": [],
           "challenges": [
             {
-              "id": "es-u3-l4-c1",
+              "id": "es-u3-boss-c1",
               "kind": "boss-review",
               "promptId": "Dalam situasi nyata, ungkapan mana yang berarti \"Jujur saja\"?",
               "targetVocabId": "es-v-sincero",
@@ -2455,7 +3946,7 @@
               "sourceLessonTitle": "Unit 4: Opini, Kerja Tim & Cerita Nyata"
             },
             {
-              "id": "es-u3-l4-c2",
+              "id": "es-u3-boss-c2",
               "kind": "spot-mistake",
               "promptId": "Pilih kalimat yang paling tepat dan alami untuk: \"Saya yang mengurus pengiriman emailnya.\"",
               "targetVocabId": "es-v-me-encargo",
@@ -2473,7 +3964,7 @@
               "sourceLessonTitle": "Unit 4: Opini, Kerja Tim & Cerita Nyata"
             },
             {
-              "id": "es-u3-l4-c3",
+              "id": "es-u3-boss-c3",
               "kind": "type",
               "promptId": "Ketik ungkapan target untuk: \"untungnya\"",
               "contextSnippet": "_____ (untungnya)",
@@ -3033,6 +4524,372 @@
           "unitId": "es-u4",
           "language": "es",
           "order": 4,
+          "title": "Menyanggah dengan Elegan",
+          "topicNote": "Mengajukan syarat dan keberatan diplomatis dalam diskusi",
+          "culturalTip": "Frasa \"siempre y cuando\" (asalkan) selalu diikuti Subjuntivo, ciri khas penutur tingkat B2 yang rapi dan meyakinkan.",
+          "estimatedMinutes": 5,
+          "xpReward": 80,
+          "passageTitle": "Evaluasi strategi ekspansi pasar",
+          "passageType": "dialog",
+          "lines": [
+            {
+              "speaker": "Directora",
+              "text": "La propuesta de expansión resulta atractiva; no obstante, el presupuesto inicial parece elevado.",
+              "translationId": "Proposal ekspansi ini tampak menarik; meskipun demikian, anggaran awalnya terasa tinggi.",
+              "highlightTerms": [
+                "no obstante"
+              ]
+            },
+            {
+              "speaker": "Álvaro",
+              "text": "Podemos reducir los costes en un veinte por ciento, siempre y cuando ajustemos el calendario.",
+              "translationId": "Kita bisa menekan biaya sebesar dua puluh persen, asalkan kita menyesuaikan jadwalnya.",
+              "highlightTerms": [
+                "siempre y cuando"
+              ]
+            },
+            {
+              "speaker": "Directora",
+              "text": "Me parece razonable, pero no debemos pasar por alto los requisitos legales del país.",
+              "translationId": "Menurut saya masuk akal, tetapi kita tidak boleh mengabaikan persyaratan hukum negara tersebut.",
+              "highlightTerms": [
+                "pasar por alto"
+              ]
+            }
+          ],
+          "newVocab": [
+            {
+              "id": "es-u4-l4-v1",
+              "language": "es",
+              "level": "B2",
+              "term": "no obstante",
+              "pronunciation": "no obs-tan-te",
+              "contextClue": "Penghubung kontras formal yang lebih halus dari pero.",
+              "meaningId": "meskipun demikian / namun",
+              "exampleSentence": "El plan es ambicioso; no obstante, es viable.",
+              "exampleTranslationId": "Rencana ini ambisius; meskipun demikian, tetap layak dijalankan.",
+              "unitId": "es-u4",
+              "lessonId": "es-u4-l4"
+            },
+            {
+              "id": "es-u4-l4-v2",
+              "language": "es",
+              "level": "B2",
+              "term": "siempre y cuando",
+              "pronunciation": "syem-pre i kwan-do",
+              "contextClue": "Menetapkan syarat mutlak dalam negosiasi.",
+              "meaningId": "asalkan / dengan syarat",
+              "exampleSentence": "Firmaremos el contrato siempre y cuando cumplan los plazos.",
+              "exampleTranslationId": "Kami akan menandatangani kontrak asalkan mereka mematuhi tenggat.",
+              "unitId": "es-u4",
+              "lessonId": "es-u4-l4"
+            },
+            {
+              "id": "es-u4-l4-v3",
+              "language": "es",
+              "level": "B2",
+              "term": "pasar por alto",
+              "pronunciation": "pa-sar por al-to",
+              "contextClue": "Mengingatkan agar detail penting tidak terlewat.",
+              "meaningId": "mengabaikan / melewatkan",
+              "exampleSentence": "No podemos pasar por alto ese detalle.",
+              "exampleTranslationId": "Kita tidak bisa mengabaikan detail itu.",
+              "unitId": "es-u4",
+              "lessonId": "es-u4-l4"
+            }
+          ],
+          "challenges": [
+            {
+              "id": "es-u4-l4-c1",
+              "kind": "match",
+              "promptId": "Pasangkan ungkapan argumen B2 berikut dengan artinya.",
+              "targetVocabId": "es-u4-l4-v1",
+              "matchPairs": [
+                {
+                  "id": "es-u4-l4-p1",
+                  "left": "no obstante",
+                  "right": "meskipun demikian / namun"
+                },
+                {
+                  "id": "es-u4-l4-p2",
+                  "left": "siempre y cuando",
+                  "right": "asalkan / dengan syarat"
+                },
+                {
+                  "id": "es-u4-l4-p3",
+                  "left": "pasar por alto",
+                  "right": "mengabaikan / melewatkan"
+                }
+              ],
+              "acceptedAnswers": [
+                "matched"
+              ],
+              "naturalAnswer": "no obstante = meskipun demikian / namun, siempre y cuando = asalkan / dengan syarat, pasar por alto = mengabaikan / melewatkan",
+              "conciseExplanationId": "Ketiga frasa ini memberi bobot analitis yang kuat saat berdiskusi atau bernegosiasi."
+            },
+            {
+              "id": "es-u4-l4-c2",
+              "kind": "listen",
+              "promptId": "Dengarkan audio lalu pilih terjemahan yang paling tepat.",
+              "audioText": "Podemos reducir los costes en un veinte por ciento, siempre y cuando ajustemos el calendario.",
+              "targetVocabId": "es-u4-l4-v2",
+              "options": [
+                "Kita bisa menekan biaya sebesar dua puluh persen, asalkan kita menyesuaikan jadwalnya.",
+                "Biaya naik dua puluh persen karena jadwalnya berubah.",
+                "Kita tidak bisa menekan biaya meskipun jadwalnya disesuaikan.",
+                "Jadwal akan dipercepat dua puluh persen tanpa mengurangi biaya."
+              ],
+              "acceptedAnswers": [
+                "Kita bisa menekan biaya sebesar dua puluh persen, asalkan kita menyesuaikan jadwalnya."
+              ],
+              "naturalAnswer": "Kita bisa menekan biaya sebesar dua puluh persen, asalkan kita menyesuaikan jadwalnya.",
+              "conciseExplanationId": "Perhatikan \"ajustemos\" adalah bentuk Subjuntivo yang wajib muncul setelah \"siempre y cuando\"."
+            },
+            {
+              "id": "es-u4-l4-c3",
+              "kind": "fill-blank",
+              "promptId": "Lengkapi kalimat: \"Kita tidak boleh mengabaikan detail itu.\"",
+              "contextSnippet": "No debemos _____ ese detalle.",
+              "hint": "Idiom untuk melewatkan atau tidak memperhatikan sesuatu.",
+              "targetVocabId": "es-u4-l4-v3",
+              "options": [
+                "pasar por alto",
+                "no obstante",
+                "siempre y cuando",
+                "dar prioridad"
+              ],
+              "acceptedAnswers": [
+                "pasar por alto"
+              ],
+              "naturalAnswer": "pasar por alto",
+              "conciseExplanationId": "\"Pasar por alto\" secara harfiah berarti melewati di atasnya, yakni mengabaikan."
+            },
+            {
+              "id": "es-u4-l4-c4",
+              "kind": "build",
+              "promptId": "Susun kalimat: \"Kita tidak bisa mengabaikan detail itu.\"",
+              "hint": "Awali dengan No podemos.",
+              "targetVocabId": "es-u4-l4-v3",
+              "wordBank": [
+                "No",
+                "podemos",
+                "pasar",
+                "por",
+                "alto",
+                "ese",
+                "detalle"
+              ],
+              "acceptedAnswers": [
+                "No podemos pasar por alto ese detalle",
+                "No podemos pasar por alto ese detalle."
+              ],
+              "naturalAnswer": "No podemos pasar por alto ese detalle",
+              "conciseExplanationId": "Struktur \"No podemos pasar por alto + objek\" sangat efektif dalam rapat evaluasi."
+            },
+            {
+              "id": "es-u4-l4-c5",
+              "kind": "type",
+              "promptId": "Ketik penghubung formal bahasa Spanyol untuk \"meskipun demikian\".",
+              "contextSnippet": "El plan es ambicioso; _____, es viable.",
+              "hint": "Pelafalan: no obs-tan-te",
+              "targetVocabId": "es-u4-l4-v1",
+              "acceptedAnswers": [
+                "no obstante",
+                "No obstante"
+              ],
+              "naturalAnswer": "no obstante",
+              "conciseExplanationId": "Tepat! \"No obstante\" adalah padanan formal dari \"sin embargo\"."
+            }
+          ]
+        },
+        {
+          "id": "es-u4-l5",
+          "unitId": "es-u4",
+          "language": "es",
+          "order": 5,
+          "title": "Presentasi Strategis & Penutup",
+          "topicNote": "Menyoroti poin utama dan menyimpulkan secara meyakinkan",
+          "culturalTip": "Saat menutup presentasi bisnis di Spanyol, \"en resumidas cuentas\" memberi sinyal jelas bahwa kamu masuk ke kesimpulan inti.",
+          "estimatedMinutes": 5,
+          "xpReward": 80,
+          "passageTitle": "Ringkasan laporan kuartal di dewan direksi",
+          "passageType": "paragraf",
+          "lines": [
+            {
+              "speaker": "Narrador",
+              "text": "Cabe destacar que los ingresos digitales crecieron un treinta por ciento este trimestre.",
+              "translationId": "Patut digarisbawahi bahwa pendapatan digital tumbuh tiga puluh persen pada kuartal ini.",
+              "highlightTerms": [
+                "Cabe destacar"
+              ]
+            },
+            {
+              "speaker": "Narrador",
+              "text": "En resumidas cuentas, nuestra estrategia de atención al cliente está dando resultados sólidos.",
+              "translationId": "Singkat kata, strategi layanan pelanggan kita membuahkan hasil yang kokoh.",
+              "highlightTerms": [
+                "En resumidas cuentas"
+              ]
+            },
+            {
+              "speaker": "Narrador",
+              "text": "Ahora es el momento ideal para dar un paso adelante e invertir en automatización.",
+              "translationId": "Sekarang adalah saat yang tepat untuk mengambil langkah maju dan berinvestasi pada otomatisasi.",
+              "highlightTerms": [
+                "dar un paso adelante"
+              ]
+            }
+          ],
+          "newVocab": [
+            {
+              "id": "es-u4-l5-v1",
+              "language": "es",
+              "level": "B2",
+              "term": "cabe destacar",
+              "pronunciation": "ka-be des-ta-kar",
+              "contextClue": "Menyoroti fakta atau capaian terpenting dalam presentasi.",
+              "meaningId": "patut digarisbawahi / perlu disoroti",
+              "exampleSentence": "Cabe destacar el esfuerzo de todo el equipo.",
+              "exampleTranslationId": "Patut digarisbawahi usaha keras seluruh tim.",
+              "unitId": "es-u4",
+              "lessonId": "es-u4-l5"
+            },
+            {
+              "id": "es-u4-l5-v2",
+              "language": "es",
+              "level": "B2",
+              "term": "en resumidas cuentas",
+              "pronunciation": "en re-su-mi-das kwen-tas",
+              "contextClue": "Penanda ringkasan sebelum menyampaikan inti kesimpulan.",
+              "meaningId": "singkat kata / pada intinya",
+              "exampleSentence": "En resumidas cuentas, cumplimos todos los objetivos.",
+              "exampleTranslationId": "Singkat kata, kita memenuhi semua target.",
+              "unitId": "es-u4",
+              "lessonId": "es-u4-l5"
+            },
+            {
+              "id": "es-u4-l5-v3",
+              "language": "es",
+              "level": "B2",
+              "term": "dar un paso adelante",
+              "pronunciation": "dar un pa-so a-de-lan-te",
+              "contextClue": "Mengajak tim maju ke tahap berikutnya dengan berani.",
+              "meaningId": "mengambil langkah maju",
+              "exampleSentence": "Es hora de dar un paso adelante en innovación.",
+              "exampleTranslationId": "Sudah saatnya mengambil langkah maju dalam inovasi.",
+              "unitId": "es-u4",
+              "lessonId": "es-u4-l5"
+            }
+          ],
+          "challenges": [
+            {
+              "id": "es-u4-l5-c1",
+              "kind": "match",
+              "promptId": "Pasangkan frasa presentasi strategis dengan artinya.",
+              "targetVocabId": "es-u4-l5-v1",
+              "matchPairs": [
+                {
+                  "id": "es-u4-l5-p1",
+                  "left": "cabe destacar",
+                  "right": "patut digarisbawahi / perlu disoroti"
+                },
+                {
+                  "id": "es-u4-l5-p2",
+                  "left": "en resumidas cuentas",
+                  "right": "singkat kata / pada intinya"
+                },
+                {
+                  "id": "es-u4-l5-p3",
+                  "left": "dar un paso adelante",
+                  "right": "mengambil langkah maju"
+                }
+              ],
+              "acceptedAnswers": [
+                "matched"
+              ],
+              "naturalAnswer": "cabe destacar = patut digarisbawahi / perlu disoroti, en resumidas cuentas = singkat kata / pada intinya, dar un paso adelante = mengambil langkah maju",
+              "conciseExplanationId": "Tiga ekspresi ini membantu menyusun presentasi B2 dengan alur sorotan, ringkasan, dan ajakan."
+            },
+            {
+              "id": "es-u4-l5-c2",
+              "kind": "listen",
+              "promptId": "Dengarkan audio lalu pilih ringkasan arti yang benar.",
+              "audioText": "En resumidas cuentas, nuestra estrategia de atención al cliente está dando resultados sólidos.",
+              "targetVocabId": "es-u4-l5-v2",
+              "options": [
+                "Singkat kata, strategi layanan pelanggan kita membuahkan hasil yang kokoh.",
+                "Secara rinci, layanan pelanggan perlu dirombak total tahun depan.",
+                "Singkat kata, anggaran layanan pelanggan terlalu besar.",
+                "Strategi baru belum menunjukkan hasil pada kuartal ini."
+              ],
+              "acceptedAnswers": [
+                "Singkat kata, strategi layanan pelanggan kita membuahkan hasil yang kokoh."
+              ],
+              "naturalAnswer": "Singkat kata, strategi layanan pelanggan kita membuahkan hasil yang kokoh.",
+              "conciseExplanationId": "\"En resumidas cuentas\" adalah penanda kesimpulan yang sangat alami dalam bahasa Spanyol."
+            },
+            {
+              "id": "es-u4-l5-c3",
+              "kind": "spot-mistake",
+              "promptId": "Pilih kalimat yang tepat dan alami untuk \"Patut digarisbawahi usaha seluruh tim.\"",
+              "contextSnippet": "Kata kerja \"caber\" dalam ekspresi ini selalu berbentuk tunggal \"cabe\".",
+              "hint": "Gunakan \"Cabe destacar\" diikuti kata benda langsung.",
+              "targetVocabId": "es-u4-l5-v1",
+              "options": [
+                "Cabe destacar el esfuerzo de todo el equipo.",
+                "Caben destacar el esfuerzo de todo el equipo.",
+                "Cabe destacando el esfuerzo de todo el equipo.",
+                "Cabe a destacar el esfuerzo de todo el equipo."
+              ],
+              "acceptedAnswers": [
+                "Cabe destacar el esfuerzo de todo el equipo."
+              ],
+              "naturalAnswer": "Cabe destacar el esfuerzo de todo el equipo.",
+              "conciseExplanationId": "\"Cabe destacar\" tidak memakai preposisi \"a\" dan selalu diikuti infinitivo \"destacar\"."
+            },
+            {
+              "id": "es-u4-l5-c4",
+              "kind": "build",
+              "promptId": "Susun kalimat: \"Sudah saatnya mengambil langkah maju.\"",
+              "hint": "Awali dengan Es hora de.",
+              "targetVocabId": "es-u4-l5-v3",
+              "wordBank": [
+                "Es",
+                "hora",
+                "de",
+                "dar",
+                "un",
+                "paso",
+                "adelante"
+              ],
+              "acceptedAnswers": [
+                "Es hora de dar un paso adelante",
+                "Es hora de dar un paso adelante."
+              ],
+              "naturalAnswer": "Es hora de dar un paso adelante",
+              "conciseExplanationId": "\"Dar un paso adelante\" memberi penutup presentasi yang optimistis dan tegas."
+            },
+            {
+              "id": "es-u4-l5-c5",
+              "kind": "type",
+              "promptId": "Ketik frasa bahasa Spanyol untuk \"singkat kata / pada intinya\".",
+              "contextSnippet": "_____, cumplimos todos los objetivos.",
+              "hint": "Pelafalan: en re-su-mi-das kwen-tas",
+              "targetVocabId": "es-u4-l5-v2",
+              "acceptedAnswers": [
+                "En resumidas cuentas",
+                "en resumidas cuentas"
+              ],
+              "naturalAnswer": "En resumidas cuentas",
+              "conciseExplanationId": "Luar biasa! \"En resumidas cuentas\" siap dipakai untuk menutup argumen dengan rapi."
+            }
+          ]
+        },
+        {
+          "id": "es-u4-boss",
+          "unitId": "es-u4",
+          "language": "es",
+          "order": 6,
           "title": "Boss Review: Unit 5: Negosiasi, Argumen & Idiom Mahir",
           "topicNote": "Ujian gabungan seluruh frasa inti pada unit ini",
           "culturalTip": "Selesaikan Boss Review untuk mengunci ingatan jangka panjang!",
@@ -3055,7 +4912,7 @@
           "newVocab": [],
           "challenges": [
             {
-              "id": "es-u4-l4-c1",
+              "id": "es-u4-boss-c1",
               "kind": "boss-review",
               "promptId": "Dalam situasi nyata, ungkapan mana yang berarti \"Di satu sisi ... di sisi lain\"?",
               "targetVocabId": "es-v-por-un-lado",
@@ -3073,7 +4930,7 @@
               "sourceLessonTitle": "Unit 5: Negosiasi, Argumen & Idiom Mahir"
             },
             {
-              "id": "es-u4-l4-c2",
+              "id": "es-u4-boss-c2",
               "kind": "spot-mistake",
               "promptId": "Pilih kalimat yang paling tepat dan alami untuk: \"Saya lebih suka langsung ke intinya saat rapat.\"",
               "targetVocabId": "es-v-ir-al-grano",
@@ -3091,7 +4948,7 @@
               "sourceLessonTitle": "Unit 5: Negosiasi, Argumen & Idiom Mahir"
             },
             {
-              "id": "es-u4-l4-c3",
+              "id": "es-u4-boss-c3",
               "kind": "type",
               "promptId": "Ketik ungkapan target untuk: \"mulai dari nol\"",
               "contextSnippet": "_____ (mulai dari nol)",

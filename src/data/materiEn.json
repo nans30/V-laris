@@ -587,6 +587,364 @@
           "unitId": "en-u0",
           "language": "en",
           "order": 4,
+          "title": "Angka, Umur & Pekerjaan",
+          "topicNote": "Menyebut usia dan pekerjaan secara singkat dan alami",
+          "culturalTip": "Saat menyebutkan profesi tunggal dalam bahasa Inggris, selalu pakai artikel \"a\" atau \"an\", misalnya \"a designer\" atau \"an engineer\".",
+          "estimatedMinutes": 4,
+          "xpReward": 45,
+          "passageTitle": "Obrolan santai di ruang komunitas",
+          "passageType": "dialog",
+          "lines": [
+            {
+              "speaker": "Liam",
+              "text": "Hi Dira! What do you do here in Bandung?",
+              "translationId": "Hai Dira! Apa pekerjaanmu di Bandung?",
+              "highlightTerms": [
+                "What do you do"
+              ]
+            },
+            {
+              "speaker": "Dira",
+              "text": "I work as a graphic designer. I am 24 years old.",
+              "translationId": "Saya bekerja sebagai desainer grafis. Umur saya 24 tahun.",
+              "highlightTerms": [
+                "I work as",
+                "years old"
+              ]
+            },
+            {
+              "speaker": "Liam",
+              "text": "Cool! I work as an English teacher.",
+              "translationId": "Keren! Saya bekerja sebagai guru bahasa Inggris.",
+              "highlightTerms": [
+                "I work as"
+              ]
+            }
+          ],
+          "newVocab": [
+            {
+              "id": "en-u0-l4-v1",
+              "language": "en",
+              "term": "I work as",
+              "pronunciation": "ai werk ez",
+              "contextClue": "Dipakai Dira sebelum menyebutkan profesinya.",
+              "meaningId": "Saya bekerja sebagai",
+              "exampleSentence": "I work as a nurse in a local clinic.",
+              "exampleTranslationId": "Saya bekerja sebagai perawat di klinik setempat.",
+              "unitId": "en-u0",
+              "lessonId": "en-u0-l4"
+            },
+            {
+              "id": "en-u0-l4-v2",
+              "language": "en",
+              "term": "years old",
+              "pronunciation": "yirz old",
+              "contextClue": "Dipakai setelah angka untuk menyebutkan usia seseorang.",
+              "meaningId": "tahun (usia)",
+              "exampleSentence": "My little brother is ten years old.",
+              "exampleTranslationId": "Adik laki-laki saya berumur sepuluh tahun.",
+              "unitId": "en-u0",
+              "lessonId": "en-u0-l4"
+            },
+            {
+              "id": "en-u0-l4-v3",
+              "language": "en",
+              "term": "What do you do",
+              "pronunciation": "wot du yu du",
+              "contextClue": "Pertanyaan standar untuk menanyakan pekerjaan seseorang.",
+              "meaningId": "Apa pekerjaanmu",
+              "exampleSentence": "Nice to meet you! What do you do?",
+              "exampleTranslationId": "Senang berkenalan! Apa pekerjaanmu?",
+              "unitId": "en-u0",
+              "lessonId": "en-u0-l4"
+            }
+          ],
+          "challenges": [
+            {
+              "id": "en-u0-l4-c1",
+              "kind": "match",
+              "promptId": "Pasangkan ungkapan pekerjaan dan usia dengan artinya.",
+              "targetVocabId": "en-u0-l4-v1",
+              "matchPairs": [
+                {
+                  "id": "p1",
+                  "left": "I work as",
+                  "right": "Saya bekerja sebagai"
+                },
+                {
+                  "id": "p2",
+                  "left": "years old",
+                  "right": "tahun (usia)"
+                },
+                {
+                  "id": "p3",
+                  "left": "What do you do",
+                  "right": "Apa pekerjaanmu"
+                }
+              ],
+              "acceptedAnswers": [
+                "matched"
+              ],
+              "naturalAnswer": "Semua pasangan cocok",
+              "conciseExplanationId": "Tiga frasa ini paling sering dipakai saat kenalan baru menanyakan latar belakangmu."
+            },
+            {
+              "id": "en-u0-l4-c2",
+              "kind": "listen",
+              "promptId": "Dengarkan audio lalu pilih kalimat yang diucapkan.",
+              "audioText": "I work as a graphic designer. I am 24 years old.",
+              "targetVocabId": "en-u0-l4-v2",
+              "options": [
+                "I work as a graphic designer. I am 24 years old.",
+                "I work at a graphic studio. I am 24 days old.",
+                "I live as a graphic designer. I am 34 years old.",
+                "I work as a teacher. I am 24 years old."
+              ],
+              "acceptedAnswers": [
+                "I work as a graphic designer. I am 24 years old."
+              ],
+              "naturalAnswer": "I work as a graphic designer. I am 24 years old.",
+              "conciseExplanationId": "Perhatikan penggunaan \"I am ... years old\" untuk menyebut usia, bukan \"I have\"."
+            },
+            {
+              "id": "en-u0-l4-c3",
+              "kind": "fill-blank",
+              "promptId": "Lengkapi pertanyaan untuk menanyakan profesi teman barumu.",
+              "contextSnippet": "Hi Dira! _____ here in Bandung?",
+              "hint": "Gunakan frasa 4 kata yang biasa menanyakan pekerjaan.",
+              "targetVocabId": "en-u0-l4-v3",
+              "options": [
+                "What do you do",
+                "How old are you",
+                "Where do you live",
+                "What is your name"
+              ],
+              "acceptedAnswers": [
+                "What do you do"
+              ],
+              "naturalAnswer": "What do you do",
+              "conciseExplanationId": "\"What do you do?\" adalah cara paling alami menanyakan pekerjaan tanpa terdengar kaku."
+            },
+            {
+              "id": "en-u0-l4-c4",
+              "kind": "build",
+              "promptId": "Susun kalimat: \"Saya bekerja sebagai guru.\"",
+              "hint": "Mulai dengan \"I work as\" lalu tambahkan artikel \"a\".",
+              "targetVocabId": "en-u0-l4-v1",
+              "wordBank": [
+                "I",
+                "work",
+                "as",
+                "a",
+                "teacher."
+              ],
+              "acceptedAnswers": [
+                "I work as a teacher.",
+                "I work as a teacher"
+              ],
+              "naturalAnswer": "I work as a teacher.",
+              "conciseExplanationId": "Artikel \"a\" wajib hadir sebelum profesi tunggal seperti \"teacher\"."
+            },
+            {
+              "id": "en-u0-l4-c5",
+              "kind": "type",
+              "promptId": "Ketik frasa bahasa Inggris untuk \"Saya bekerja sebagai\" agar kalimat ini lengkap.",
+              "contextSnippet": "_____ a software engineer.",
+              "hint": "Terdiri dari 3 kata singkat: I ... as.",
+              "targetVocabId": "en-u0-l4-v1",
+              "acceptedAnswers": [
+                "I work as",
+                "i work as"
+              ],
+              "naturalAnswer": "I work as",
+              "conciseExplanationId": "Pola \"I work as + a/an + profesi\" selalu aman dipakai di situasi santai maupun formal."
+            }
+          ]
+        },
+        {
+          "id": "en-u0-l5",
+          "unitId": "en-u0",
+          "language": "en",
+          "order": 5,
+          "title": "Berpamitan & Bertemu Lagi",
+          "topicNote": "Menutup percakapan dengan hangat dan sopan",
+          "culturalTip": "\"Take care!\" bukan hanya untuk orang yang bepergian jauh, tapi juga salam penutup hangat kepada teman atau rekan kerja.",
+          "estimatedMinutes": 4,
+          "xpReward": 50,
+          "passageTitle": "Selesai kelas bahasa sore hari",
+          "passageType": "dialog",
+          "lines": [
+            {
+              "speaker": "Emma",
+              "text": "Thanks for chatting today, Budi! Have a nice day.",
+              "translationId": "Terima kasih sudah mengobrol hari ini, Budi! Semoga harimu menyenangkan.",
+              "highlightTerms": [
+                "Have a nice day"
+              ]
+            },
+            {
+              "speaker": "Budi",
+              "text": "You too, Emma! See you soon in class.",
+              "translationId": "Kamu juga, Emma! Sampai jumpa segera di kelas.",
+              "highlightTerms": [
+                "See you soon"
+              ]
+            },
+            {
+              "speaker": "Emma",
+              "text": "Bye, Budi! Take care on your way home.",
+              "translationId": "Dadah, Budi! Hati-hati di jalan pulang.",
+              "highlightTerms": [
+                "Take care"
+              ]
+            }
+          ],
+          "newVocab": [
+            {
+              "id": "en-u0-l5-v1",
+              "language": "en",
+              "term": "See you soon",
+              "pronunciation": "si yu sun",
+              "contextClue": "Ucapan Budi karena mereka akan bertemu lagi di kelas berikutnya.",
+              "meaningId": "Sampai jumpa segera",
+              "exampleSentence": "Thanks for lunch! See you soon.",
+              "exampleTranslationId": "Terima kasih makan siangnya! Sampai jumpa segera.",
+              "unitId": "en-u0",
+              "lessonId": "en-u0-l5"
+            },
+            {
+              "id": "en-u0-l5-v2",
+              "language": "en",
+              "term": "Have a nice day",
+              "pronunciation": "hev e nais dei",
+              "contextClue": "Salam penutup ramah yang diucapkan Emma sebelum pulang.",
+              "meaningId": "Semoga harimu menyenangkan",
+              "exampleSentence": "Here is your coffee. Have a nice day!",
+              "exampleTranslationId": "Ini kopimu. Semoga harimu menyenangkan!",
+              "unitId": "en-u0",
+              "lessonId": "en-u0-l5"
+            },
+            {
+              "id": "en-u0-l5-v3",
+              "language": "en",
+              "term": "Take care",
+              "pronunciation": "teik ker",
+              "contextClue": "Pesan hangat Emma agar Budi berhati-hati saat pulang.",
+              "meaningId": "Hati-hati / Jaga dirimu",
+              "exampleSentence": "Good night and take care!",
+              "exampleTranslationId": "Selamat malam dan jaga dirimu!",
+              "unitId": "en-u0",
+              "lessonId": "en-u0-l5"
+            }
+          ],
+          "challenges": [
+            {
+              "id": "en-u0-l5-c1",
+              "kind": "match",
+              "promptId": "Pasangkan ungkapan berpamitan dengan artinya.",
+              "targetVocabId": "en-u0-l5-v1",
+              "matchPairs": [
+                {
+                  "id": "p1",
+                  "left": "See you soon",
+                  "right": "Sampai jumpa segera"
+                },
+                {
+                  "id": "p2",
+                  "left": "Have a nice day",
+                  "right": "Semoga harimu menyenangkan"
+                },
+                {
+                  "id": "p3",
+                  "left": "Take care",
+                  "right": "Hati-hati / Jaga dirimu"
+                }
+              ],
+              "acceptedAnswers": [
+                "matched"
+              ],
+              "naturalAnswer": "Semua pasangan cocok",
+              "conciseExplanationId": "Kombinasikan salah satu frasa ini dengan \"Bye!\" agar perpisahan terdengar ramah."
+            },
+            {
+              "id": "en-u0-l5-c2",
+              "kind": "listen",
+              "promptId": "Dengarkan audio lalu pilih kalimat yang diucapkan.",
+              "audioText": "Thanks for chatting today, Budi! Have a nice day.",
+              "targetVocabId": "en-u0-l5-v2",
+              "options": [
+                "Thanks for chatting today, Budi! Have a nice day.",
+                "Thanks for waiting today, Budi! Have a nice night.",
+                "Thanks for coming today, Budi! See you next week.",
+                "Thanks for calling today, Budi! Take care now."
+              ],
+              "acceptedAnswers": [
+                "Thanks for chatting today, Budi! Have a nice day."
+              ],
+              "naturalAnswer": "Thanks for chatting today, Budi! Have a nice day.",
+              "conciseExplanationId": "\"Have a nice day\" cocok dipakai di pagi atau siang hari saat mengakhiri obrolan."
+            },
+            {
+              "id": "en-u0-l5-c3",
+              "kind": "spot-mistake",
+              "promptId": "Temanmu menulis \"Have nice day!\" saat berpamitan. Pilih perbaikan yang tepat.",
+              "contextSnippet": "Budi: Have nice day!",
+              "hint": "Kata benda tunggal \"day\" butuh artikel \"a\".",
+              "targetVocabId": "en-u0-l5-v2",
+              "options": [
+                "Have a nice day!",
+                "Have the nice day!",
+                "Has a nice day!",
+                "Having nice day!"
+              ],
+              "acceptedAnswers": [
+                "Have a nice day!"
+              ],
+              "naturalAnswer": "Have a nice day!",
+              "conciseExplanationId": "Selalu sertakan artikel \"a\" di antara \"Have\" dan \"nice day\"."
+            },
+            {
+              "id": "en-u0-l5-c4",
+              "kind": "build",
+              "promptId": "Susun ucapan perpisahan: \"Sampai jumpa segera, hati-hati!\"",
+              "hint": "Gabungkan \"See you soon,\" lalu \"take care!\"",
+              "targetVocabId": "en-u0-l5-v3",
+              "wordBank": [
+                "See",
+                "you",
+                "soon,",
+                "take",
+                "care!"
+              ],
+              "acceptedAnswers": [
+                "See you soon, take care!",
+                "See you soon take care"
+              ],
+              "naturalAnswer": "See you soon, take care!",
+              "conciseExplanationId": "Menggabungkan \"See you soon\" dan \"take care\" sangat alami saat menutup pertemuan."
+            },
+            {
+              "id": "en-u0-l5-c5",
+              "kind": "type",
+              "promptId": "Ketik ucapan bahasa Inggris untuk \"Sampai jumpa segera\".",
+              "contextSnippet": "Bye, Emma! _____!",
+              "hint": "Mulai dengan kata \"See\".",
+              "targetVocabId": "en-u0-l5-v1",
+              "acceptedAnswers": [
+                "See you soon",
+                "see you soon",
+                "See you soon!"
+              ],
+              "naturalAnswer": "See you soon",
+              "conciseExplanationId": "\"See you soon\" fleksibel dipakai saat kamu tahu akan bertemu lagi dalam waktu dekat."
+            }
+          ]
+        },
+        {
+          "id": "en-u0-boss",
+          "unitId": "en-u0",
+          "language": "en",
+          "order": 6,
           "title": "Unit 1 Boss Review: Obrolan Pertama",
           "topicNote": "Ujian santai menggabungkan semua frasa Unit 1",
           "culturalTip": "Di akhir setiap unit, selesaikan Boss Review untuk mengunci ingatan jangka panjangmu!",
@@ -635,7 +993,7 @@
           "newVocab": [],
           "challenges": [
             {
-              "id": "en-u0-l4-c1",
+              "id": "en-u0-boss-c1",
               "kind": "boss-review",
               "promptId": "Kamu mau duduk di kursi kosong sebelah orang asing. Kalimat pembuka mana yang paling sopan?",
               "targetVocabId": "en-v-excuse-me",
@@ -654,7 +1012,7 @@
               "sourceLessonTitle": "Kata Ajaib & Sopan Santun"
             },
             {
-              "id": "en-u0-l4-c2",
+              "id": "en-u0-boss-c2",
               "kind": "spot-mistake",
               "promptId": "Perbaiki kalimat perkenalan ini: \"Hello, my name Reno. I from Indonesia.\"",
               "hint": "Ada 2 kata kerja bantu ('is' dan 'am') yang hilang.",
@@ -673,7 +1031,7 @@
               "sourceLessonTitle": "Halo & Nama Saya"
             },
             {
-              "id": "en-u0-l4-c3",
+              "id": "en-u0-boss-c3",
               "kind": "build",
               "promptId": "Susun percakapan lengkap: \"Terima kasih banyak! Sama-sama!\"",
               "targetVocabId": "en-v-thank-you-much",
@@ -695,7 +1053,7 @@
               "sourceLessonTitle": "Kata Ajaib & Sopan Santun"
             },
             {
-              "id": "en-u0-l4-c4",
+              "id": "en-u0-boss-c4",
               "kind": "type",
               "promptId": "Terjemahkan ke bahasa Inggris: \"Kamu berasal dari mana?\"",
               "hint": "4 kata, diawali 'Where...'",
@@ -1291,6 +1649,374 @@
           "unitId": "en-u1",
           "language": "en",
           "order": 4,
+          "title": "Belanja & Menanyakan Harga",
+          "topicNote": "Bertanya harga, mencoba barang, dan memilih cara bayar di toko",
+          "culturalTip": "Di toko pakaian, menanyakan \"Can I try it on?\" sangat umum sebelum membeli; staf akan langsung mengarahkanmu ke ruang pas (fitting room).",
+          "estimatedMinutes": 4,
+          "xpReward": 55,
+          "passageTitle": "Membeli jaket di toko lokal",
+          "passageType": "dialog",
+          "lines": [
+            {
+              "speaker": "Raka",
+              "text": "Excuse me, how much is this blue jacket?",
+              "translationId": "Permisi, berapa harga jaket biru ini?",
+              "highlightTerms": [
+                "how much is"
+              ]
+            },
+            {
+              "speaker": "Staff",
+              "text": "It is 45 dollars. Would you like to try it on?",
+              "translationId": "Harganya 45 dolar. Apakah kamu mau mencobanya?",
+              "highlightTerms": [
+                "try it on"
+              ]
+            },
+            {
+              "speaker": "Raka",
+              "text": "Yes, please! And can I pay by card?",
+              "translationId": "Ya, tolong! Dan bisakah saya bayar dengan kartu?",
+              "highlightTerms": [
+                "pay by card"
+              ]
+            },
+            {
+              "speaker": "Staff",
+              "text": "Sure, we accept both card and cash.",
+              "translationId": "Tentu, kami menerima kartu maupun tunai.",
+              "highlightTerms": []
+            }
+          ],
+          "newVocab": [
+            {
+              "id": "en-u1-l4-v1",
+              "language": "en",
+              "term": "How much is",
+              "pronunciation": "hau mach iz",
+              "contextClue": "Dipakai Raka untuk menanyakan harga satu jaket.",
+              "meaningId": "Berapa harga (untuk satu barang)",
+              "exampleSentence": "How much is this notebook?",
+              "exampleTranslationId": "Berapa harga buku catatan ini?",
+              "unitId": "en-u1",
+              "lessonId": "en-u1-l4"
+            },
+            {
+              "id": "en-u1-l4-v2",
+              "language": "en",
+              "term": "try it on",
+              "pronunciation": "trai it on",
+              "contextClue": "Tawaran staf agar Raka mengecek ukuran jaket sebelum membeli.",
+              "meaningId": "mencobanya (pakaian/sepatu)",
+              "exampleSentence": "I like these shoes. Can I try them on?",
+              "exampleTranslationId": "Saya suka sepatu ini. Boleh saya mencobanya?",
+              "unitId": "en-u1",
+              "lessonId": "en-u1-l4"
+            },
+            {
+              "id": "en-u1-l4-v3",
+              "language": "en",
+              "term": "pay by card",
+              "pronunciation": "pei bai kard",
+              "contextClue": "Pertanyaan Raka tentang metode pembayaran non-tunai.",
+              "meaningId": "bayar dengan kartu",
+              "exampleSentence": "Is it okay if I pay by card?",
+              "exampleTranslationId": "Apakah tidak apa-apa jika saya bayar dengan kartu?",
+              "unitId": "en-u1",
+              "lessonId": "en-u1-l4"
+            }
+          ],
+          "challenges": [
+            {
+              "id": "en-u1-l4-c1",
+              "kind": "match",
+              "promptId": "Pasangkan frasa belanja dengan artinya dalam bahasa Indonesia.",
+              "targetVocabId": "en-u1-l4-v1",
+              "matchPairs": [
+                {
+                  "id": "p1",
+                  "left": "How much is",
+                  "right": "Berapa harga (untuk satu barang)"
+                },
+                {
+                  "id": "p2",
+                  "left": "try it on",
+                  "right": "mencobanya (pakaian/sepatu)"
+                },
+                {
+                  "id": "p3",
+                  "left": "pay by card",
+                  "right": "bayar dengan kartu"
+                }
+              ],
+              "acceptedAnswers": [
+                "matched"
+              ],
+              "naturalAnswer": "Semua pasangan cocok",
+              "conciseExplanationId": "Tiga frasa ini mencakup seluruh alur belanja dasar: tanya harga, coba, lalu bayar."
+            },
+            {
+              "id": "en-u1-l4-c2",
+              "kind": "listen",
+              "promptId": "Dengarkan audio lalu pilih kalimat yang diucapkan.",
+              "audioText": "It is 45 dollars. Would you like to try it on?",
+              "targetVocabId": "en-u1-l4-v2",
+              "options": [
+                "It is 45 dollars. Would you like to try it on?",
+                "It is 55 dollars. Would you like to take it off?",
+                "It is 45 dollars. Would you like to pay by cash?",
+                "It is 40 dollars. Would you like to buy it now?"
+              ],
+              "acceptedAnswers": [
+                "It is 45 dollars. Would you like to try it on?"
+              ],
+              "naturalAnswer": "It is 45 dollars. Would you like to try it on?",
+              "conciseExplanationId": "Phrasal verb \"try on\" selalu dipisah oleh kata ganti \"it\" menjadi \"try it on\"."
+            },
+            {
+              "id": "en-u1-l4-c3",
+              "kind": "mcq",
+              "promptId": "Kamu ingin memastikan apakah toko menerima kartu debit. Kalimat mana yang paling alami?",
+              "contextSnippet": "Raka berdiri di depan kasir sambil memegang kartu debit.",
+              "hint": "Gunakan preposisi \"by\" untuk kartu.",
+              "targetVocabId": "en-u1-l4-v3",
+              "options": [
+                "Can I pay by card?",
+                "Can I pay for card?",
+                "Can I buy in card?",
+                "Can I pay to card?"
+              ],
+              "acceptedAnswers": [
+                "Can I pay by card?"
+              ],
+              "naturalAnswer": "Can I pay by card?",
+              "conciseExplanationId": "Dalam bahasa Inggris, kita memakai \"pay by card\" (untuk kartu) dan \"pay in cash\" (untuk tunai)."
+            },
+            {
+              "id": "en-u1-l4-c4",
+              "kind": "build",
+              "promptId": "Susun pertanyaan: \"Berapa harga tas ini?\"",
+              "hint": "Mulai dengan \"How much is\".",
+              "targetVocabId": "en-u1-l4-v1",
+              "wordBank": [
+                "How",
+                "much",
+                "is",
+                "this",
+                "bag?"
+              ],
+              "acceptedAnswers": [
+                "How much is this bag?",
+                "How much is this bag"
+              ],
+              "naturalAnswer": "How much is this bag?",
+              "conciseExplanationId": "Pakai \"is\" untuk satu barang (\"this bag\"), dan \"are\" untuk barang jamak (\"these bags\")."
+            },
+            {
+              "id": "en-u1-l4-c5",
+              "kind": "type",
+              "promptId": "Lengkapi kalimat ini dengan frasa bahasa Inggris untuk \"mencobanya\".",
+              "contextSnippet": "I love this shirt. Can I _____?",
+              "hint": "3 kata: try ... on.",
+              "targetVocabId": "en-u1-l4-v2",
+              "acceptedAnswers": [
+                "try it on",
+                "Try it on"
+              ],
+              "naturalAnswer": "try it on",
+              "conciseExplanationId": "Ingat posisi \"it\" berada di tengah: \"try it on\", bukan \"try on it\"."
+            }
+          ]
+        },
+        {
+          "id": "en-u1-l5",
+          "unitId": "en-u1",
+          "language": "en",
+          "order": 5,
+          "title": "Makan Siang di Restoran",
+          "topicNote": "Memesan meja, meminta rekomendasi menu, dan meminta tagihan",
+          "culturalTip": "Di Amerika Serikat, tagihan restoran disebut \"the check\", sedangkan di Inggris lebih umum disebut \"the bill\". Keduanya dipahami di mana saja.",
+          "estimatedMinutes": 4,
+          "xpReward": 60,
+          "passageTitle": "Makan siang bersama teman",
+          "passageType": "dialog",
+          "lines": [
+            {
+              "speaker": "Sinta",
+              "text": "Hello! A table for two, please.",
+              "translationId": "Halo! Meja untuk dua orang, tolong.",
+              "highlightTerms": [
+                "table for two"
+              ]
+            },
+            {
+              "speaker": "Waiter",
+              "text": "Right this way. Here are your menus.",
+              "translationId": "Silakan lewat sini. Ini buku menunya.",
+              "highlightTerms": []
+            },
+            {
+              "speaker": "Sinta",
+              "text": "Everything looks great! What do you recommend?",
+              "translationId": "Semuanya terlihat enak! Apa yang kamu rekomendasikan?",
+              "highlightTerms": [
+                "do you recommend"
+              ]
+            },
+            {
+              "speaker": "Sinta",
+              "text": "That was delicious. Could we get the check please?",
+              "translationId": "Tadi enak sekali. Boleh kami minta tagihannya, tolong?",
+              "highlightTerms": [
+                "check please"
+              ]
+            }
+          ],
+          "newVocab": [
+            {
+              "id": "en-u1-l5-v1",
+              "language": "en",
+              "term": "table for two",
+              "pronunciation": "teibel for tu",
+              "contextClue": "Diucapkan Sinta saat masuk restoran bersama satu temannya.",
+              "meaningId": "meja untuk dua orang",
+              "exampleSentence": "Hi, do you have a table for two near the window?",
+              "exampleTranslationId": "Hai, apakah ada meja untuk dua orang dekat jendela?",
+              "unitId": "en-u1",
+              "lessonId": "en-u1-l5"
+            },
+            {
+              "id": "en-u1-l5-v2",
+              "language": "en",
+              "term": "do you recommend",
+              "pronunciation": "du yu rekomend",
+              "contextClue": "Cara Sinta meminta saran menu andalan dari pelayan.",
+              "meaningId": "yang kamu rekomendasikan",
+              "exampleSentence": "Which pasta dish do you recommend?",
+              "exampleTranslationId": "Menu pasta mana yang kamu rekomendasikan?",
+              "unitId": "en-u1",
+              "lessonId": "en-u1-l5"
+            },
+            {
+              "id": "en-u1-l5-v3",
+              "language": "en",
+              "term": "check please",
+              "pronunciation": "chek pliz",
+              "contextClue": "Ungkapan sopan Sinta setelah selesai makan untuk membayar.",
+              "meaningId": "minta tagihannya, tolong",
+              "exampleSentence": "Excuse me, could we have the check please?",
+              "exampleTranslationId": "Permisi, boleh kami minta tagihannya?",
+              "unitId": "en-u1",
+              "lessonId": "en-u1-l5"
+            }
+          ],
+          "challenges": [
+            {
+              "id": "en-u1-l5-c1",
+              "kind": "match",
+              "promptId": "Pasangkan ungkapan di restoran dengan artinya.",
+              "targetVocabId": "en-u1-l5-v1",
+              "matchPairs": [
+                {
+                  "id": "p1",
+                  "left": "table for two",
+                  "right": "meja untuk dua orang"
+                },
+                {
+                  "id": "p2",
+                  "left": "do you recommend",
+                  "right": "yang kamu rekomendasikan"
+                },
+                {
+                  "id": "p3",
+                  "left": "check please",
+                  "right": "minta tagihannya, tolong"
+                }
+              ],
+              "acceptedAnswers": [
+                "matched"
+              ],
+              "naturalAnswer": "Semua pasangan cocok",
+              "conciseExplanationId": "Tiga frasa ini membuat pengalaman makan di restoran luar negeri terasa lancar dari awal sampai bayar."
+            },
+            {
+              "id": "en-u1-l5-c2",
+              "kind": "listen",
+              "promptId": "Dengarkan audio lalu pilih kalimat yang diucapkan.",
+              "audioText": "Everything looks great! What do you recommend?",
+              "targetVocabId": "en-u1-l5-v2",
+              "options": [
+                "Everything looks great! What do you recommend?",
+                "Everything tastes sweet! What do you remember?",
+                "Everyone looks hungry! What do you order?",
+                "Everything looks fresh! Where do you sit?"
+              ],
+              "acceptedAnswers": [
+                "Everything looks great! What do you recommend?"
+              ],
+              "naturalAnswer": "Everything looks great! What do you recommend?",
+              "conciseExplanationId": "Pelafalan \"recommend\" bertekanan di suku kata terakhir: re-ko-MEND."
+            },
+            {
+              "id": "en-u1-l5-c3",
+              "kind": "fill-blank",
+              "promptId": "Lengkapi kalimat sopan untuk meminta tagihan di akhir makan.",
+              "contextSnippet": "That was delicious. Could we get the _____?",
+              "hint": "Gunakan frasa 2 kata untuk meminta tagihan dengan sopan.",
+              "targetVocabId": "en-u1-l5-v3",
+              "options": [
+                "check please",
+                "table for two",
+                "menu today",
+                "order here"
+              ],
+              "acceptedAnswers": [
+                "check please"
+              ],
+              "naturalAnswer": "check please",
+              "conciseExplanationId": "Menambahkan \"Could we get the...\" di depan \"check please\" membuatnya terdengar sangat sopan."
+            },
+            {
+              "id": "en-u1-l5-c4",
+              "kind": "build",
+              "promptId": "Susun permintaan: \"Meja untuk dua orang, tolong.\"",
+              "hint": "Mulai dengan artikel \"A\".",
+              "targetVocabId": "en-u1-l5-v1",
+              "wordBank": [
+                "A",
+                "table",
+                "for",
+                "two,",
+                "please."
+              ],
+              "acceptedAnswers": [
+                "A table for two, please.",
+                "A table for two please"
+              ],
+              "naturalAnswer": "A table for two, please.",
+              "conciseExplanationId": "Cukup ganti angkanya sesuai jumlah rombonganmu: \"table for three\", \"table for four\"."
+            },
+            {
+              "id": "en-u1-l5-c5",
+              "kind": "type",
+              "promptId": "Ketik frasa bahasa Inggris untuk \"yang kamu rekomendasikan\" untuk melengkapi pertanyaan ini.",
+              "contextSnippet": "What _____ for dessert?",
+              "hint": "3 kata: do you ...",
+              "targetVocabId": "en-u1-l5-v2",
+              "acceptedAnswers": [
+                "do you recommend",
+                "Do you recommend"
+              ],
+              "naturalAnswer": "do you recommend",
+              "conciseExplanationId": "Pastikan ejaan \"recommend\" memakai satu huruf \"c\" dan dua huruf \"m\"."
+            }
+          ]
+        },
+        {
+          "id": "en-u1-boss",
+          "unitId": "en-u1",
+          "language": "en",
+          "order": 6,
           "title": "Unit 2 Boss Review: Sehari di Kota Baru",
           "topicNote": "Tantangan gabungan kafe, perkenalan, dan arah kota",
           "estimatedMinutes": 5,
@@ -1330,7 +2056,7 @@
           "newVocab": [],
           "challenges": [
             {
-              "id": "en-u1-l4-c1",
+              "id": "en-u1-boss-c1",
               "kind": "boss-review",
               "promptId": "Barista bertanya 'For here or to go?'. Kamu ingin membungkus kopimu. Jawaban paling alami?",
               "targetVocabId": "en-v-to-go",
@@ -1349,7 +2075,7 @@
               "sourceLessonTitle": "Pagi di Kedai Kopi"
             },
             {
-              "id": "en-u1-l4-c2",
+              "id": "en-u1-boss-c2",
               "kind": "spot-mistake",
               "promptId": "Mana cara memesan yang paling sopan di kafe?",
               "targetVocabId": "en-v-could-i-have",
@@ -1367,7 +2093,7 @@
               "sourceLessonTitle": "Pagi di Kedai Kopi"
             },
             {
-              "id": "en-u1-l4-c3",
+              "id": "en-u1-boss-c3",
               "kind": "type",
               "promptId": "Lengkapi pertanyaan ke rekan yang baru pindah: \"Bagaimana adaptasimu sejauh ini?\" (2 kata).",
               "contextSnippet": "How are you _____ so far?",
@@ -1919,6 +2645,366 @@
           "unitId": "en-u2",
           "language": "en",
           "order": 4,
+          "title": "Meminta Bantuan & Tenggat Waktu",
+          "topicNote": "Meminta tolong rekan kerja dengan santai dan menyepakati deadline",
+          "culturalTip": "Dalam konteks kerja, \"by Friday\" berarti paling lambat hari Jumat (bisa lebih cepat), berbeda dari \"on Friday\" yang berarti tepat di hari Jumat.",
+          "estimatedMinutes": 4,
+          "xpReward": 60,
+          "passageTitle": "Menyiapkan deck presentasi bersama",
+          "passageType": "dialog",
+          "lines": [
+            {
+              "speaker": "Nadia",
+              "text": "Hey Kevin, could you give me a hand with these slides?",
+              "translationId": "Hei Kevin, bisakah kamu membantuku dengan slide-slide ini?",
+              "highlightTerms": [
+                "give me a hand"
+              ]
+            },
+            {
+              "speaker": "Kevin",
+              "text": "Sure, no problem at all! When do you need them?",
+              "translationId": "Tentu, sama sekali tidak masalah! Kapan kamu membutuhkannya?",
+              "highlightTerms": [
+                "no problem at all"
+              ]
+            },
+            {
+              "speaker": "Nadia",
+              "text": "If we can finish them by Friday, that would be awesome.",
+              "translationId": "Kalau kita bisa menyelesaikannya paling lambat hari Jumat, itu bakal luar biasa.",
+              "highlightTerms": [
+                "by Friday"
+              ]
+            }
+          ],
+          "newVocab": [
+            {
+              "id": "en-u2-l4-v1",
+              "language": "en",
+              "term": "give me a hand",
+              "pronunciation": "giv mi e hend",
+              "contextClue": "Cara akrab Nadia meminta bantuan tanpa terdengar memerintah.",
+              "meaningId": "membantuku",
+              "exampleSentence": "Could you give me a hand carrying these boxes?",
+              "exampleTranslationId": "Bisakah kamu membantuku mengangkat kotak-kotak ini?",
+              "unitId": "en-u2",
+              "lessonId": "en-u2-l4"
+            },
+            {
+              "id": "en-u2-l4-v2",
+              "language": "en",
+              "term": "by Friday",
+              "pronunciation": "bai fraidei",
+              "contextClue": "Batas waktu maksimal yang ditetapkan Nadia.",
+              "meaningId": "paling lambat hari Jumat",
+              "exampleSentence": "Please send the final report by Friday.",
+              "exampleTranslationId": "Tolong kirim laporan finalnya paling lambat hari Jumat.",
+              "unitId": "en-u2",
+              "lessonId": "en-u2-l4"
+            },
+            {
+              "id": "en-u2-l4-v3",
+              "language": "en",
+              "term": "no problem at all",
+              "pronunciation": "no problem et ol",
+              "contextClue": "Jawaban antusias Kevin yang menunjukkan ia senang membantu.",
+              "meaningId": "sama sekali tidak masalah",
+              "exampleSentence": "Thanks for waiting! - No problem at all.",
+              "exampleTranslationId": "Terima kasih sudah menunggu! - Sama sekali tidak masalah.",
+              "unitId": "en-u2",
+              "lessonId": "en-u2-l4"
+            }
+          ],
+          "challenges": [
+            {
+              "id": "en-u2-l4-c1",
+              "kind": "match",
+              "promptId": "Pasangkan ungkapan kolaborasi kerja dengan maknanya.",
+              "targetVocabId": "en-u2-l4-v1",
+              "matchPairs": [
+                {
+                  "id": "p1",
+                  "left": "give me a hand",
+                  "right": "membantuku"
+                },
+                {
+                  "id": "p2",
+                  "left": "by Friday",
+                  "right": "paling lambat hari Jumat"
+                },
+                {
+                  "id": "p3",
+                  "left": "no problem at all",
+                  "right": "sama sekali tidak masalah"
+                }
+              ],
+              "acceptedAnswers": [
+                "matched"
+              ],
+              "naturalAnswer": "Semua pasangan cocok",
+              "conciseExplanationId": "Ungkapan-ungkapan ini membuat komunikasi tim terasa suportif dan jelas tenggatnya."
+            },
+            {
+              "id": "en-u2-l4-c2",
+              "kind": "listen",
+              "promptId": "Dengarkan audio lalu pilih kalimat yang diucapkan.",
+              "audioText": "If we can finish them by Friday, that would be awesome.",
+              "targetVocabId": "en-u2-l4-v2",
+              "options": [
+                "If we can finish them by Friday, that would be awesome.",
+                "If we can send them on Friday, that would be helpful.",
+                "If we can finish them by Monday, that would be awesome.",
+                "If we can start them on Friday, that would be great."
+              ],
+              "acceptedAnswers": [
+                "If we can finish them by Friday, that would be awesome."
+              ],
+              "naturalAnswer": "If we can finish them by Friday, that would be awesome.",
+              "conciseExplanationId": "Kata \"by\" menandakan deadline atau batas akhir, bukan hari mulai."
+            },
+            {
+              "id": "en-u2-l4-c3",
+              "kind": "spot-mistake",
+              "promptId": "Rekanmu ingin bilang deadline laporan paling lambat Jumat, tapi menulis \"send it until Friday\". Pilih perbaikan terbaik.",
+              "contextSnippet": "Please send the report until Friday.",
+              "hint": "Untuk batas waktu tunggal, pakai \"by\", bukan \"until\".",
+              "targetVocabId": "en-u2-l4-v2",
+              "options": [
+                "Please send the report by Friday.",
+                "Please send the report to Friday.",
+                "Please send the report at Friday.",
+                "Please send the report since Friday."
+              ],
+              "acceptedAnswers": [
+                "Please send the report by Friday."
+              ],
+              "naturalAnswer": "Please send the report by Friday.",
+              "conciseExplanationId": "\"Until\" dipakai untuk aktivitas yang terus berlangsung, sedangkan deadline pengiriman selalu memakai \"by\"."
+            },
+            {
+              "id": "en-u2-l4-c4",
+              "kind": "build",
+              "promptId": "Susun permintaan: \"Bisakah kamu membantuku dengan ini?\"",
+              "hint": "Gunakan frasa idiom \"give me a hand\".",
+              "targetVocabId": "en-u2-l4-v1",
+              "wordBank": [
+                "Could",
+                "you",
+                "give",
+                "me",
+                "a",
+                "hand",
+                "with",
+                "this?"
+              ],
+              "acceptedAnswers": [
+                "Could you give me a hand with this?",
+                "Could you give me a hand with this"
+              ],
+              "naturalAnswer": "Could you give me a hand with this?",
+              "conciseExplanationId": "\"Could you give me a hand...\" jauh lebih hangat daripada \"Help me now\"."
+            },
+            {
+              "id": "en-u2-l4-c5",
+              "kind": "type",
+              "promptId": "Ketik balasan bahasa Inggris untuk \"sama sekali tidak masalah\".",
+              "contextSnippet": "Thanks for the quick help! - _____!",
+              "hint": "4 kata: no problem ...",
+              "targetVocabId": "en-u2-l4-v3",
+              "acceptedAnswers": [
+                "No problem at all",
+                "no problem at all",
+                "No problem at all!"
+              ],
+              "naturalAnswer": "No problem at all",
+              "conciseExplanationId": "Tambahan \"at all\" menegaskan bahwa bantuan tersebut benar-benar tidak merepotkanmu."
+            }
+          ]
+        },
+        {
+          "id": "en-u2-l5",
+          "unitId": "en-u2",
+          "language": "en",
+          "order": 5,
+          "title": "Kabar Lewat Chat & Email Singkat",
+          "topicNote": "Menindaklanjuti pesan kerja dan memberi pembaruan secara profesional",
+          "culturalTip": "Di chat kantor, \"as soon as possible\" sering disingkat \"ASAP\", tetapi dalam email formal lebih sopan menuliskannya lengkap.",
+          "estimatedMinutes": 4,
+          "xpReward": 65,
+          "passageTitle": "Email tindak lanjut ke vendor desain",
+          "passageType": "paragraf",
+          "lines": [
+            {
+              "speaker": "Email",
+              "text": "Hi Clara, I am writing to follow up on the logo draft we discussed yesterday.",
+              "translationId": "Hai Clara, saya menulis untuk menindaklanjuti draf logo yang kita bahas kemarin.",
+              "highlightTerms": [
+                "follow up on"
+              ]
+            },
+            {
+              "speaker": "Email",
+              "text": "Our team is waiting for the updated colors, so please share them as soon as possible.",
+              "translationId": "Tim kami sedang menunggu pembaruan warna, jadi mohon bagikan sesegera mungkin.",
+              "highlightTerms": [
+                "as soon as possible"
+              ]
+            },
+            {
+              "speaker": "Email",
+              "text": "I will keep you posted once our manager approves the final layout.",
+              "translationId": "Saya akan mengabarimu perkembangan terbaru begitu manajer kami menyetujui tata letak finalnya.",
+              "highlightTerms": [
+                "keep you posted"
+              ]
+            }
+          ],
+          "newVocab": [
+            {
+              "id": "en-u2-l5-v1",
+              "language": "en",
+              "term": "follow up on",
+              "pronunciation": "folou ap on",
+              "contextClue": "Dipakai di pembuka email untuk mengecek kelanjutan tugas sebelumnya.",
+              "meaningId": "menindaklanjuti",
+              "exampleSentence": "Let me follow up on your invoice with finance.",
+              "exampleTranslationId": "Biar saya tindak lanjuti fakturmu ke bagian keuangan.",
+              "unitId": "en-u2",
+              "lessonId": "en-u2-l5"
+            },
+            {
+              "id": "en-u2-l5-v2",
+              "language": "en",
+              "term": "keep you posted",
+              "pronunciation": "kip yu poustid",
+              "contextClue": "Janji pengirim email untuk memberi kabar terbaru nanti.",
+              "meaningId": "mengabarimu perkembangan terbaru",
+              "exampleSentence": "Do not worry, I will keep you posted.",
+              "exampleTranslationId": "Jangan khawatir, saya akan terus mengabarimu.",
+              "unitId": "en-u2",
+              "lessonId": "en-u2-l5"
+            },
+            {
+              "id": "en-u2-l5-v3",
+              "language": "en",
+              "term": "as soon as possible",
+              "pronunciation": "ez sun ez posibel",
+              "contextClue": "Penanda urgensi agar draf dikirim secepatnya.",
+              "meaningId": "sesegera mungkin",
+              "exampleSentence": "Please reply as soon as possible.",
+              "exampleTranslationId": "Mohon balas sesegera mungkin.",
+              "unitId": "en-u2",
+              "lessonId": "en-u2-l5"
+            }
+          ],
+          "challenges": [
+            {
+              "id": "en-u2-l5-c1",
+              "kind": "match",
+              "promptId": "Pasangkan frasa email kerja ini dengan artinya.",
+              "targetVocabId": "en-u2-l5-v1",
+              "matchPairs": [
+                {
+                  "id": "p1",
+                  "left": "follow up on",
+                  "right": "menindaklanjuti"
+                },
+                {
+                  "id": "p2",
+                  "left": "keep you posted",
+                  "right": "mengabarimu perkembangan terbaru"
+                },
+                {
+                  "id": "p3",
+                  "left": "as soon as possible",
+                  "right": "sesegera mungkin"
+                }
+              ],
+              "acceptedAnswers": [
+                "matched"
+              ],
+              "naturalAnswer": "Semua pasangan cocok",
+              "conciseExplanationId": "Tiga frasa ini adalah tulang punggung email dan chat kerja sehari-hari."
+            },
+            {
+              "id": "en-u2-l5-c2",
+              "kind": "listen",
+              "promptId": "Dengarkan audio lalu pilih kalimat yang diucapkan.",
+              "audioText": "I will keep you posted once our manager approves the final layout.",
+              "targetVocabId": "en-u2-l5-v2",
+              "options": [
+                "I will keep you posted once our manager approves the final layout.",
+                "I will keep your poster once our manager prints the final layout.",
+                "I will send you emails once our manager checks the first draft.",
+                "I will keep you waiting until our manager approves the layout."
+              ],
+              "acceptedAnswers": [
+                "I will keep you posted once our manager approves the final layout."
+              ],
+              "naturalAnswer": "I will keep you posted once our manager approves the final layout.",
+              "conciseExplanationId": "\"Keep someone posted\" artinya rutin memberi update begitu ada kabar baru."
+            },
+            {
+              "id": "en-u2-l5-c3",
+              "kind": "micro-story",
+              "promptId": "Berdasarkan email di atas, mengapa pengirim menghubungi Clara?",
+              "contextSnippet": "Email dikirim ke vendor desain sehari setelah diskusi logo.",
+              "hint": "Perhatikan kalimat pertama dan kedua email tersebut.",
+              "targetVocabId": "en-u2-l5-v1",
+              "options": [
+                "Untuk menindaklanjuti draf logo dan meminta pembaruan warna secepatnya",
+                "Untuk membatalkan proyek desain logo karena sudah disetujui manajer",
+                "Untuk menanyakan harga cetak brosur minggu depan",
+                "Untuk mengundang Clara ke rapat akhir pekan"
+              ],
+              "acceptedAnswers": [
+                "Untuk menindaklanjuti draf logo dan meminta pembaruan warna secepatnya"
+              ],
+              "naturalAnswer": "Untuk menindaklanjuti draf logo dan meminta pembaruan warna secepatnya",
+              "conciseExplanationId": "\"Follow up on the logo draft\" dan \"waiting for the updated colors\" menjelaskan tujuan utamanya."
+            },
+            {
+              "id": "en-u2-l5-c4",
+              "kind": "build",
+              "promptId": "Susun kalimat: \"Saya akan mengabarimu perkembangan terbaru.\"",
+              "hint": "Pakai pola \"I will keep you posted.\"",
+              "targetVocabId": "en-u2-l5-v2",
+              "wordBank": [
+                "I",
+                "will",
+                "keep",
+                "you",
+                "posted."
+              ],
+              "acceptedAnswers": [
+                "I will keep you posted.",
+                "I will keep you posted"
+              ],
+              "naturalAnswer": "I will keep you posted.",
+              "conciseExplanationId": "Bentuk lampau \"posted\" di sini berfungsi sebagai kata sifat, jadi jangan ubah menjadi \"post\"."
+            },
+            {
+              "id": "en-u2-l5-c5",
+              "kind": "type",
+              "promptId": "Ketik frasa bahasa Inggris untuk \"menindaklanjuti\" guna melengkapi kalimat ini.",
+              "contextSnippet": "I am calling to _____ my application.",
+              "hint": "3 kata: follow ... on.",
+              "targetVocabId": "en-u2-l5-v1",
+              "acceptedAnswers": [
+                "follow up on",
+                "Follow up on"
+              ],
+              "naturalAnswer": "follow up on",
+              "conciseExplanationId": "Gunakan preposisi \"on\" sebelum topik atau dokumen yang kamu tindak lanjuti."
+            }
+          ]
+        },
+        {
+          "id": "en-u2-boss",
+          "unitId": "en-u2",
+          "language": "en",
+          "order": 6,
           "title": "Unit 3 Boss Review: Koordinasi Tim",
           "topicNote": "Simulasi rapat, rencana fleksibel, dan ulasan kerja",
           "estimatedMinutes": 5,
@@ -1958,7 +3044,7 @@
           "newVocab": [],
           "challenges": [
             {
-              "id": "en-u2-l4-c1",
+              "id": "en-u2-boss-c1",
               "kind": "boss-review",
               "promptId": "Kamu mau memundurkan jadwal rapat karena ada urusan mendadak. Kalimat mana yang paling profesional?",
               "targetVocabId": "en-v-push-back",
@@ -1976,7 +3062,7 @@
               "sourceLessonTitle": "Menggeser Jadwal Rapat"
             },
             {
-              "id": "en-u2-l4-c2",
+              "id": "en-u2-boss-c2",
               "kind": "type",
               "promptId": "Lengkapi: \"Saya akan segera memeriksanya.\" (2 kata).",
               "contextSnippet": "I will check it _____.",
@@ -2491,6 +3577,366 @@
           "unitId": "en-u3",
           "language": "en",
           "order": 4,
+          "title": "Menjelaskan Masalah & Solusi",
+          "topicNote": "Mengurai akar masalah dan mengusulkan langkah teknis yang terstruktur",
+          "culturalTip": "Dalam rapat pemecahan masalah, memakai \"work around\" menunjukkan kamu fokus pada solusi cepat sambil tetap mengejar perbaikan permanen.",
+          "estimatedMinutes": 5,
+          "xpReward": 70,
+          "passageTitle": "Diskusi cepat saat aplikasi melambat",
+          "passageType": "dialog",
+          "lines": [
+            {
+              "speaker": "Maya",
+              "text": "The checkout page keeps timing out, so we need to narrow it down quickly.",
+              "translationId": "Halaman pembayaran terus timeout, jadi kita perlu mempersempit kemungkinannya dengan cepat.",
+              "highlightTerms": [
+                "narrow it down"
+              ]
+            },
+            {
+              "speaker": "Toby",
+              "text": "I checked the logs. The root cause is a slow payment API call.",
+              "translationId": "Saya sudah cek log-nya. Akar masalahnya adalah panggilan API pembayaran yang lambat.",
+              "highlightTerms": [
+                "root cause"
+              ]
+            },
+            {
+              "speaker": "Maya",
+              "text": "Can we work around it with a cache while they fix the server?",
+              "translationId": "Bisakah kita mengakali sementara dengan cache selagi mereka memperbaiki server?",
+              "highlightTerms": [
+                "work around"
+              ]
+            }
+          ],
+          "newVocab": [
+            {
+              "id": "en-u3-l4-v1",
+              "language": "en",
+              "term": "root cause",
+              "pronunciation": "rut koz",
+              "contextClue": "Istilah Toby untuk penyebab utama di balik gejala lambatnya halaman.",
+              "meaningId": "akar masalah",
+              "exampleSentence": "Fixing symptoms helps, but we must solve the root cause.",
+              "exampleTranslationId": "Memperbaiki gejala membantu, tapi kita harus menyelesaikan akar masalahnya.",
+              "unitId": "en-u3",
+              "lessonId": "en-u3-l4"
+            },
+            {
+              "id": "en-u3-l4-v2",
+              "language": "en",
+              "term": "work around",
+              "pronunciation": "werk eraun",
+              "contextClue": "Usulan Maya memakai solusi sementara agar pengguna tidak terhambat.",
+              "meaningId": "mengakali / mencari jalan pintas sementara",
+              "exampleSentence": "We found a way to work around the software bug.",
+              "exampleTranslationId": "Kami menemukan cara untuk mengakali bug perangkat lunak itu.",
+              "unitId": "en-u3",
+              "lessonId": "en-u3-l4"
+            },
+            {
+              "id": "en-u3-l4-v3",
+              "language": "en",
+              "term": "narrow it down",
+              "pronunciation": "nerou it daun",
+              "contextClue": "Langkah Maya menyaring banyak dugaan menjadi beberapa penyebab paling mungkin.",
+              "meaningId": "mempersempit kemungkinannya",
+              "exampleSentence": "There are ten candidates, so let us narrow it down to three.",
+              "exampleTranslationId": "Ada sepuluh kandidat, jadi mari kita persempit menjadi tiga.",
+              "unitId": "en-u3",
+              "lessonId": "en-u3-l4"
+            }
+          ],
+          "challenges": [
+            {
+              "id": "en-u3-l4-c1",
+              "kind": "match",
+              "promptId": "Pasangkan kosakata pemecahan masalah ini dengan artinya.",
+              "targetVocabId": "en-u3-l4-v1",
+              "matchPairs": [
+                {
+                  "id": "p1",
+                  "left": "root cause",
+                  "right": "akar masalah"
+                },
+                {
+                  "id": "p2",
+                  "left": "work around",
+                  "right": "mengakali / mencari jalan pintas sementara"
+                },
+                {
+                  "id": "p3",
+                  "left": "narrow it down",
+                  "right": "mempersempit kemungkinannya"
+                }
+              ],
+              "acceptedAnswers": [
+                "matched"
+              ],
+              "naturalAnswer": "Semua pasangan cocok",
+              "conciseExplanationId": "Tiga istilah ini sangat sering muncul dalam rapat produk, riset, dan operasional."
+            },
+            {
+              "id": "en-u3-l4-c2",
+              "kind": "listen",
+              "promptId": "Dengarkan audio lalu pilih kalimat yang diucapkan.",
+              "audioText": "Can we work around it with a cache while they fix the server?",
+              "targetVocabId": "en-u3-l4-v2",
+              "options": [
+                "Can we work around it with a cache while they fix the server?",
+                "Can we walk around it with cash while they check the service?",
+                "Can we work about it with a patch before they shut the server?",
+                "Can we work around it after they replace the entire server?"
+              ],
+              "acceptedAnswers": [
+                "Can we work around it with a cache while they fix the server?"
+              ],
+              "naturalAnswer": "Can we work around it with a cache while they fix the server?",
+              "conciseExplanationId": "Sebagai kata kerja ditulis terpisah (\"work around\"), sedangkan sebagai kata benda ditulis sambung (\"a workaround\")."
+            },
+            {
+              "id": "en-u3-l4-c3",
+              "kind": "fill-blank",
+              "promptId": "Pilih frasa yang tepat untuk menyaring terlalu banyak pilihan.",
+              "contextSnippet": "We have twenty ideas for the campaign, so let us _____ to the top two.",
+              "hint": "Artinya mempersempit pilihan.",
+              "targetVocabId": "en-u3-l4-v3",
+              "options": [
+                "narrow it down",
+                "work around",
+                "root cause",
+                "keep it posted"
+              ],
+              "acceptedAnswers": [
+                "narrow it down"
+              ],
+              "naturalAnswer": "narrow it down",
+              "conciseExplanationId": "\"Narrow it down to + angka/pilihan\" dipakai saat menyaring daftar panjang menjadi beberapa opsi terbaik."
+            },
+            {
+              "id": "en-u3-l4-c4",
+              "kind": "build",
+              "promptId": "Susun kalimat: \"Kita harus menemukan akar masalahnya.\"",
+              "hint": "Gunakan \"find the root cause.\" di akhir kalimat.",
+              "targetVocabId": "en-u3-l4-v1",
+              "wordBank": [
+                "We",
+                "need",
+                "to",
+                "find",
+                "the",
+                "root",
+                "cause."
+              ],
+              "acceptedAnswers": [
+                "We need to find the root cause.",
+                "We need to find the root cause"
+              ],
+              "naturalAnswer": "We need to find the root cause.",
+              "conciseExplanationId": "\"The root cause\" merujuk pada penyebab terdalam yang memicu rangkaian masalah."
+            },
+            {
+              "id": "en-u3-l4-c5",
+              "kind": "type",
+              "promptId": "Ketik frasa bahasa Inggris untuk \"akar masalah\" guna melengkapi kalimat ini.",
+              "contextSnippet": "Before writing a patch, let us confirm the _____.",
+              "hint": "2 kata: root ...",
+              "targetVocabId": "en-u3-l4-v1",
+              "acceptedAnswers": [
+                "root cause",
+                "Root cause"
+              ],
+              "naturalAnswer": "root cause",
+              "conciseExplanationId": "Frasa \"root cause\" langsung dipahami lintas divisi dari teknik hingga bisnis."
+            }
+          ]
+        },
+        {
+          "id": "en-u3-l5",
+          "unitId": "en-u3",
+          "language": "en",
+          "order": 5,
+          "title": "Refleksi Pengalaman & Pelajaran",
+          "topicNote": "Menceritakan keputusan masa lalu dan hasil kerja keras dengan nuansa B1",
+          "culturalTip": "Memulai cerita refleksi dengan \"Looking back,\" memberi sinyal ke pendengar bahwa kamu menilai masa lalu dengan perspektif yang lebih matang.",
+          "estimatedMinutes": 5,
+          "xpReward": 75,
+          "passageTitle": "Catatan singkat setelah pindah karier",
+          "passageType": "paragraf",
+          "lines": [
+            {
+              "speaker": "Narator",
+              "text": "Looking back, switching to product design two years ago felt terrifying at first.",
+              "translationId": "Kalau dipikir-pikir lagi, pindah ke desain produk dua tahun lalu awalnya terasa menakutkan.",
+              "highlightTerms": [
+                "Looking back"
+              ]
+            },
+            {
+              "speaker": "Narator",
+              "text": "I spent every weekend building small projects, and all that practice finally paid off.",
+              "translationId": "Saya menghabiskan setiap akhir pekan membangun proyek kecil, dan semua latihan itu akhirnya membuahkan hasil.",
+              "highlightTerms": [
+                "paid off"
+              ]
+            },
+            {
+              "speaker": "Narator",
+              "text": "Even the tough feedback along the way was completely worth the effort.",
+              "translationId": "Bahkan masukan keras di sepanjang jalan benar-benar sepadan dengan usahanya.",
+              "highlightTerms": [
+                "worth the effort"
+              ]
+            }
+          ],
+          "newVocab": [
+            {
+              "id": "en-u3-l5-v1",
+              "language": "en",
+              "term": "looking back",
+              "pronunciation": "luking bek",
+              "contextClue": "Pembuka refleksi narator saat menengok keputusannya dua tahun lalu.",
+              "meaningId": "kalau dipikir-pikir lagi / menengok ke belakang",
+              "exampleSentence": "Looking back, I am glad I took that internship.",
+              "exampleTranslationId": "Kalau dipikir-pikir lagi, saya bersyukur mengambil magang itu.",
+              "unitId": "en-u3",
+              "lessonId": "en-u3-l5"
+            },
+            {
+              "id": "en-u3-l5-v2",
+              "language": "en",
+              "term": "paid off",
+              "pronunciation": "peid of",
+              "contextClue": "Menunjukkan bahwa latihan akhir pekannya membawa hasil nyata.",
+              "meaningId": "membuahkan hasil",
+              "exampleSentence": "Months of rehearsal paid off on opening night.",
+              "exampleTranslationId": "Berbulan-bulan latihan membuahkan hasil di malam pembukaan.",
+              "unitId": "en-u3",
+              "lessonId": "en-u3-l5"
+            },
+            {
+              "id": "en-u3-l5-v3",
+              "language": "en",
+              "term": "worth the effort",
+              "pronunciation": "werth dhi efert",
+              "contextClue": "Kesimpulan narator bahwa hasil yang didapat sebanding dengan kerja kerasnya.",
+              "meaningId": "sepadan dengan usahanya",
+              "exampleSentence": "Learning a new language is hard, but it is worth the effort.",
+              "exampleTranslationId": "Belajar bahasa baru itu sulit, tetapi sepadan dengan usahanya.",
+              "unitId": "en-u3",
+              "lessonId": "en-u3-l5"
+            }
+          ],
+          "challenges": [
+            {
+              "id": "en-u3-l5-c1",
+              "kind": "match",
+              "promptId": "Pasangkan ungkapan refleksi pengalaman dengan maknanya.",
+              "targetVocabId": "en-u3-l5-v1",
+              "matchPairs": [
+                {
+                  "id": "p1",
+                  "left": "looking back",
+                  "right": "kalau dipikir-pikir lagi / menengok ke belakang"
+                },
+                {
+                  "id": "p2",
+                  "left": "paid off",
+                  "right": "membuahkan hasil"
+                },
+                {
+                  "id": "p3",
+                  "left": "worth the effort",
+                  "right": "sepadan dengan usahanya"
+                }
+              ],
+              "acceptedAnswers": [
+                "matched"
+              ],
+              "naturalAnswer": "Semua pasangan cocok",
+              "conciseExplanationId": "Ketiga frasa ini sering dipakai saat wawancara kerja untuk menceritakan pencapaianmu."
+            },
+            {
+              "id": "en-u3-l5-c2",
+              "kind": "listen",
+              "promptId": "Dengarkan audio lalu pilih kalimat yang diucapkan.",
+              "audioText": "I spent every weekend building small projects, and all that practice finally paid off.",
+              "targetVocabId": "en-u3-l5-v2",
+              "options": [
+                "I spent every weekend building small projects, and all that practice finally paid off.",
+                "I spent every morning buying small products, and all that money finally ran out.",
+                "I spent every weekend writing long reports, and all that practice quickly faded out.",
+                "I spent every summer studying design, and all that effort finally paid up."
+              ],
+              "acceptedAnswers": [
+                "I spent every weekend building small projects, and all that practice finally paid off."
+              ],
+              "naturalAnswer": "I spent every weekend building small projects, and all that practice finally paid off.",
+              "conciseExplanationId": "\"Pay off\" (bentuk lampau: \"paid off\") berarti usaha keras akhirnya membawa hasil positif."
+            },
+            {
+              "id": "en-u3-l5-c3",
+              "kind": "micro-story",
+              "promptId": "Bagaimana perasaan narator sekarang terhadap keputusannya pindah karier?",
+              "contextSnippet": "Narator sempat merasa takut dua tahun lalu, tetapi tetap berlatih setiap akhir pekan.",
+              "hint": "Lihat kalimat terakhir paragraf.",
+              "targetVocabId": "en-u3-l5-v3",
+              "options": [
+                "Ia merasa semua kerja keras dan masukan keras yang diterima benar-benar sepadan",
+                "Ia menyesal menghabiskan akhir pekannya untuk proyek kecil",
+                "Ia ingin kembali ke pekerjaan lamanya tahun depan",
+                "Ia merasa pindah karier terlalu mudah sejak hari pertama"
+              ],
+              "acceptedAnswers": [
+                "Ia merasa semua kerja keras dan masukan keras yang diterima benar-benar sepadan"
+              ],
+              "naturalAnswer": "Ia merasa semua kerja keras dan masukan keras yang diterima benar-benar sepadan",
+              "conciseExplanationId": "Ungkapan \"finally paid off\" dan \"completely worth the effort\" menegaskan rasa puasnya."
+            },
+            {
+              "id": "en-u3-l5-c4",
+              "kind": "build",
+              "promptId": "Susun kalimat: \"Semua kerja kerasmu akhirnya membuahkan hasil.\"",
+              "hint": "Akhiri dengan \"paid off.\"",
+              "targetVocabId": "en-u3-l5-v2",
+              "wordBank": [
+                "All",
+                "your",
+                "hard",
+                "work",
+                "finally",
+                "paid",
+                "off."
+              ],
+              "acceptedAnswers": [
+                "All your hard work finally paid off.",
+                "All your hard work finally paid off"
+              ],
+              "naturalAnswer": "All your hard work finally paid off.",
+              "conciseExplanationId": "Kata keterangan \"finally\" paling alami diletakkan tepat sebelum \"paid off\"."
+            },
+            {
+              "id": "en-u3-l5-c5",
+              "kind": "type",
+              "promptId": "Ketik frasa bahasa Inggris untuk \"sepadan dengan usahanya\".",
+              "contextSnippet": "The climb was steep, but the view was _____.",
+              "hint": "3 kata: worth the ...",
+              "targetVocabId": "en-u3-l5-v3",
+              "acceptedAnswers": [
+                "worth the effort",
+                "Worth the effort"
+              ],
+              "naturalAnswer": "worth the effort",
+              "conciseExplanationId": "Jangan lupa menyertakan \"the\" di tengah: \"worth the effort\"."
+            }
+          ]
+        },
+        {
+          "id": "en-u3-boss",
+          "unitId": "en-u3",
+          "language": "en",
+          "order": 6,
           "title": "Unit 4 Boss Review: Diskusi & Cerita B1",
           "topicNote": "Tantangan penutup Section 4 Trailblazer",
           "estimatedMinutes": 6,
@@ -2530,7 +3976,7 @@
           "newVocab": [],
           "challenges": [
             {
-              "id": "en-u3-l4-c1",
+              "id": "en-u3-boss-c1",
               "kind": "boss-review",
               "promptId": "Kamu tidak setuju dengan usulan rekanmu, tapi ingin tetap sopan dan profesional. Kalimat mana yang terbaik?",
               "targetVocabId": "en-v-coming-from",
@@ -2548,7 +3994,7 @@
               "sourceLessonTitle": "Opini & Ketidaksetujuan Halus"
             },
             {
-              "id": "en-u3-l4-c2",
+              "id": "en-u3-boss-c2",
               "kind": "spot-mistake",
               "promptId": "Pilih kalimat cerita yang benar secara tata bahasa.",
               "targetVocabId": "en-v-ended-up",
@@ -2566,7 +4012,7 @@
               "sourceLessonTitle": "Cerita Pendek: Ketinggalan Kereta"
             },
             {
-              "id": "en-u3-l4-c3",
+              "id": "en-u3-boss-c3",
               "kind": "type",
               "promptId": "Terjemahkan frasa kerja ini: \"Kita pasti akan menemukan solusinya.\" (ketik 3 kata terakhir).",
               "contextSnippet": "We will _____.",
@@ -3153,6 +4599,365 @@
           "unitId": "en-u4",
           "language": "en",
           "order": 4,
+          "title": "Presentasi Strategi & Persetujuan",
+          "topicNote": "Menyelaraskan ekspektasi tim dan memberi estimasi eksekutif dengan luwes",
+          "culturalTip": "Saat belum punya angka pasti di rapat bisnis, menyebut \"a ballpark figure\" menjaga kredibilitasmu karena pendengar tahu itu estimasi awal, bukan janji final.",
+          "estimatedMinutes": 5,
+          "xpReward": 80,
+          "passageTitle": "Rapat anggaran kuartal berikutnya",
+          "passageType": "dialog",
+          "lines": [
+            {
+              "speaker": "Elena",
+              "text": "Before we dive in, let us make sure everyone is on the same page about our Q3 target.",
+              "translationId": "Sebelum kita mulai, mari pastikan semua orang sepaham tentang target kuartal ketiga kita.",
+              "highlightTerms": [
+                "on the same page"
+              ]
+            },
+            {
+              "speaker": "Marcus",
+              "text": "Agreed. Small tweaks will not move the needle; we need a bold retention campaign.",
+              "translationId": "Setuju. Perubahan kecil tidak akan memberi dampak signifikan; kita butuh kampanye retensi yang berani.",
+              "highlightTerms": [
+                "move the needle"
+              ]
+            },
+            {
+              "speaker": "Elena",
+              "text": "Could you give me a ballpark figure for the budget before Friday?",
+              "translationId": "Bisakah kamu memberiku angka perkiraan kasar untuk anggarannya sebelum Jumat?",
+              "highlightTerms": [
+                "ballpark figure"
+              ]
+            }
+          ],
+          "newVocab": [
+            {
+              "id": "en-u4-l4-v1",
+              "language": "en",
+              "term": "on the same page",
+              "pronunciation": "on dhe seim peij",
+              "contextClue": "Dipakai Elena untuk menyamakan pemahaman sebelum membahas detail.",
+              "meaningId": "satu pemahaman / sepaham",
+              "exampleSentence": "Let us recap the notes so we are all on the same page.",
+              "exampleTranslationId": "Mari kita rangkum catatannya agar kita semua sepaham.",
+              "unitId": "en-u4",
+              "lessonId": "en-u4-l4"
+            },
+            {
+              "id": "en-u4-l4-v2",
+              "language": "en",
+              "term": "move the needle",
+              "pronunciation": "muv dhe nidel",
+              "contextClue": "Idiom Marcus untuk membedakan aksi berdampak besar dari perubahan sepele.",
+              "meaningId": "memberi dampak signifikan",
+              "exampleSentence": "This redesign should really move the needle on sign-ups.",
+              "exampleTranslationId": "Desain ulang ini seharusnya benar-benar mendongkrak pendaftaran secara signifikan.",
+              "unitId": "en-u4",
+              "lessonId": "en-u4-l4"
+            },
+            {
+              "id": "en-u4-l4-v3",
+              "language": "en",
+              "term": "ballpark figure",
+              "pronunciation": "bolpark figyer",
+              "contextClue": "Permintaan Elena atas kisaran anggaran awal sebelum hitungan rinci selesai.",
+              "meaningId": "angka perkiraan kasar",
+              "exampleSentence": "I do not need exact cents, just a ballpark figure.",
+              "exampleTranslationId": "Saya tidak butuh angka persis hingga sen, cukup perkiraan kasarnya.",
+              "unitId": "en-u4",
+              "lessonId": "en-u4-l4"
+            }
+          ],
+          "challenges": [
+            {
+              "id": "en-u4-l4-c1",
+              "kind": "match",
+              "promptId": "Pasangkan idiom rapat strategi ini dengan maknanya.",
+              "targetVocabId": "en-u4-l4-v1",
+              "matchPairs": [
+                {
+                  "id": "p1",
+                  "left": "on the same page",
+                  "right": "satu pemahaman / sepaham"
+                },
+                {
+                  "id": "p2",
+                  "left": "move the needle",
+                  "right": "memberi dampak signifikan"
+                },
+                {
+                  "id": "p3",
+                  "left": "ballpark figure",
+                  "right": "angka perkiraan kasar"
+                }
+              ],
+              "acceptedAnswers": [
+                "matched"
+              ],
+              "naturalAnswer": "Semua pasangan cocok",
+              "conciseExplanationId": "Tiga idiom bisnis ini lazim terdengar di rapat produk, keuangan, dan manajemen tingkat B2."
+            },
+            {
+              "id": "en-u4-l4-c2",
+              "kind": "listen",
+              "promptId": "Dengarkan audio lalu pilih kalimat yang diucapkan.",
+              "audioText": "Small tweaks will not move the needle; we need a bold retention campaign.",
+              "targetVocabId": "en-u4-l4-v2",
+              "options": [
+                "Small tweaks will not move the needle; we need a bold retention campaign.",
+                "Small teams will not move the table; we need a new recruitment plan.",
+                "Small tweaks will soon move the needle; we need a cheaper ad campaign.",
+                "Small changes will not break the needle; we need a fast launch campaign."
+              ],
+              "acceptedAnswers": [
+                "Small tweaks will not move the needle; we need a bold retention campaign."
+              ],
+              "naturalAnswer": "Small tweaks will not move the needle; we need a bold retention campaign.",
+              "conciseExplanationId": "Metaforanya berasal dari jarum pengukur: kalau jarumnya tidak bergerak, dampaknya terlalu kecil."
+            },
+            {
+              "id": "en-u4-l4-c3",
+              "kind": "spot-mistake",
+              "promptId": "Seorang rekan menulis \"Let us make sure we are in the same page.\" Pilih perbaikan yang idiomatis.",
+              "contextSnippet": "Let us make sure we are in the same page.",
+              "hint": "Preposisi untuk halaman (page) selalu \"on\", bukan \"in\".",
+              "targetVocabId": "en-u4-l4-v1",
+              "options": [
+                "Let us make sure we are on the same page.",
+                "Let us make sure we are at the same page.",
+                "Let us make sure we are to the same page.",
+                "Let us make sure we are by the same page."
+              ],
+              "acceptedAnswers": [
+                "Let us make sure we are on the same page."
+              ],
+              "naturalAnswer": "Let us make sure we are on the same page.",
+              "conciseExplanationId": "Idiom tetapnya adalah \"on the same page\"; mengganti preposisi langsung terdengar kurang alami."
+            },
+            {
+              "id": "en-u4-l4-c4",
+              "kind": "build",
+              "promptId": "Susun kalimat: \"Bisakah kamu memberiku angka perkiraan kasar?\"",
+              "hint": "Akhiri dengan \"a ballpark figure?\"",
+              "targetVocabId": "en-u4-l4-v3",
+              "wordBank": [
+                "Could",
+                "you",
+                "give",
+                "me",
+                "a",
+                "ballpark",
+                "figure?"
+              ],
+              "acceptedAnswers": [
+                "Could you give me a ballpark figure?",
+                "Could you give me a ballpark figure"
+              ],
+              "naturalAnswer": "Could you give me a ballpark figure?",
+              "conciseExplanationId": "\"Ballpark figure\" berasal dari dunia bisbol, bermakna kisaran angka yang berada di area yang tepat."
+            },
+            {
+              "id": "en-u4-l4-c5",
+              "kind": "type",
+              "promptId": "Ketik idiom bahasa Inggris untuk \"memberi dampak signifikan\".",
+              "contextSnippet": "Will this feature really _____ on revenue?",
+              "hint": "3 kata: move the ...",
+              "targetVocabId": "en-u4-l4-v2",
+              "acceptedAnswers": [
+                "move the needle",
+                "Move the needle"
+              ],
+              "naturalAnswer": "move the needle",
+              "conciseExplanationId": "Selalu sertakan \"the\" sebelum \"needle\": \"move the needle\"."
+            }
+          ]
+        },
+        {
+          "id": "en-u4-l5",
+          "unitId": "en-u4",
+          "language": "en",
+          "order": 5,
+          "title": "Diplomasi Krisis & Akuntabilitas",
+          "topicNote": "Menghadapi isu sensitif secara terbuka dan memulihkan kepercayaan tim",
+          "culturalTip": "Mengakui kesalahan dengan \"take ownership of\" dinilai jauh lebih profesional daripada mencari alasan, karena langsung mengarahkan diskusi ke solusi.",
+          "estimatedMinutes": 5,
+          "xpReward": 85,
+          "passageTitle": "Evaluasi setelah peluncuran tertunda",
+          "passageType": "dialog",
+          "lines": [
+            {
+              "speaker": "Daniel",
+              "text": "Let us address the elephant in the room: the launch slipped by two weeks.",
+              "translationId": "Mari kita bahas masalah besar yang semua orang tahu: peluncurannya molor dua minggu.",
+              "highlightTerms": [
+                "elephant in the room"
+              ]
+            },
+            {
+              "speaker": "Priya",
+              "text": "I take ownership of the scheduling gap. I underestimated the QA testing window.",
+              "translationId": "Saya mengambil tanggung jawab penuh atas celah jadwal itu. Saya meremehkan waktu pengujian QA.",
+              "highlightTerms": [
+                "take ownership of"
+              ]
+            },
+            {
+              "speaker": "Daniel",
+              "text": "Thanks for being candid. Let us iron out the remaining blockers before Monday.",
+              "translationId": "Terima kasih sudah terbuka. Mari kita bereskan hambatan yang tersisa sebelum Senin.",
+              "highlightTerms": [
+                "iron out"
+              ]
+            }
+          ],
+          "newVocab": [
+            {
+              "id": "en-u4-l5-v1",
+              "language": "en",
+              "term": "take ownership of",
+              "pronunciation": "teik ounership ov",
+              "contextClue": "Sikap tegas Priya mengakui celah jadwal tanpa menyalahkan orang lain.",
+              "meaningId": "mengambil tanggung jawab penuh atas",
+              "exampleSentence": "Great leaders take ownership of both wins and setbacks.",
+              "exampleTranslationId": "Pemimpin hebat mengambil tanggung jawab penuh atas keberhasilan maupun kegagalan.",
+              "unitId": "en-u4",
+              "lessonId": "en-u4-l5"
+            },
+            {
+              "id": "en-u4-l5-v2",
+              "language": "en",
+              "term": "elephant in the room",
+              "pronunciation": "elefent in dhe rum",
+              "contextClue": "Idiom Daniel untuk isu keterlambatan yang sebenarnya sudah disadari semua peserta rapat.",
+              "meaningId": "masalah besar yang sengaja dihindari",
+              "exampleSentence": "Nobody mentioned the budget cuts, even though it was the elephant in the room.",
+              "exampleTranslationId": "Tidak ada yang menyinggung pemotongan anggaran, padahal itu masalah besar yang jelas terlihat.",
+              "unitId": "en-u4",
+              "lessonId": "en-u4-l5"
+            },
+            {
+              "id": "en-u4-l5-v3",
+              "language": "en",
+              "term": "iron out",
+              "pronunciation": "aiern aut",
+              "contextClue": "Ajakan Daniel untuk membereskan sisa hambatan kecil sebelum rilis.",
+              "meaningId": "membereskan detail yang mengganjal",
+              "exampleSentence": "We only need one more meeting to iron out the contract terms.",
+              "exampleTranslationId": "Kita hanya butuh satu rapat lagi untuk membereskan ketentuan kontrak.",
+              "unitId": "en-u4",
+              "lessonId": "en-u4-l5"
+            }
+          ],
+          "challenges": [
+            {
+              "id": "en-u4-l5-c1",
+              "kind": "match",
+              "promptId": "Pasangkan ungkapan diplomasi krisis ini dengan maknanya.",
+              "targetVocabId": "en-u4-l5-v1",
+              "matchPairs": [
+                {
+                  "id": "p1",
+                  "left": "take ownership of",
+                  "right": "mengambil tanggung jawab penuh atas"
+                },
+                {
+                  "id": "p2",
+                  "left": "elephant in the room",
+                  "right": "masalah besar yang sengaja dihindari"
+                },
+                {
+                  "id": "p3",
+                  "left": "iron out",
+                  "right": "membereskan detail yang mengganjal"
+                }
+              ],
+              "acceptedAnswers": [
+                "matched"
+              ],
+              "naturalAnswer": "Semua pasangan cocok",
+              "conciseExplanationId": "Tiga frasa ini menunjukkan kematangan komunikasi saat menangani situasi sulit."
+            },
+            {
+              "id": "en-u4-l5-c2",
+              "kind": "listen",
+              "promptId": "Dengarkan audio lalu pilih kalimat yang diucapkan.",
+              "audioText": "Let us address the elephant in the room: the launch slipped by two weeks.",
+              "targetVocabId": "en-u4-l5-v2",
+              "options": [
+                "Let us address the elephant in the room: the launch slipped by two weeks.",
+                "Let us ignore the elephant in the room: the lunch skipped for two weeks.",
+                "Let us discuss the element in the plan: the launch shipped in two weeks.",
+                "Let us address the issue in the room: the launch stopped for two weeks."
+              ],
+              "acceptedAnswers": [
+                "Let us address the elephant in the room: the launch slipped by two weeks."
+              ],
+              "naturalAnswer": "Let us address the elephant in the room: the launch slipped by two weeks.",
+              "conciseExplanationId": "Kata kerja \"address\" paling sering dipasangkan dengan \"the elephant in the room\"."
+            },
+            {
+              "id": "en-u4-l5-c3",
+              "kind": "mcq",
+              "promptId": "Kontrak kerja sama sudah 95% sepakat, tinggal membereskan dua pasal kecil. Ungkapan mana yang paling tepat?",
+              "contextSnippet": "Daniel: We just need to _____ a few minor details.",
+              "hint": "Bayangkan menyetrika kain agar lipatan kecilnya licin.",
+              "targetVocabId": "en-u4-l5-v3",
+              "options": [
+                "iron out",
+                "cut corners on",
+                "play it by ear",
+                "push back"
+              ],
+              "acceptedAnswers": [
+                "iron out"
+              ],
+              "naturalAnswer": "iron out",
+              "conciseExplanationId": "\"Iron out\" dipakai khusus untuk menyelesaikan detail atau hambatan kecil agar kesepakatan mulus."
+            },
+            {
+              "id": "en-u4-l5-c4",
+              "kind": "build",
+              "promptId": "Susun kalimat: \"Saya mengambil tanggung jawab penuh atas kesalahan ini.\"",
+              "hint": "Gunakan \"take ownership of\".",
+              "targetVocabId": "en-u4-l5-v1",
+              "wordBank": [
+                "I",
+                "take",
+                "ownership",
+                "of",
+                "this",
+                "mistake."
+              ],
+              "acceptedAnswers": [
+                "I take ownership of this mistake.",
+                "I take ownership of this mistake"
+              ],
+              "naturalAnswer": "I take ownership of this mistake.",
+              "conciseExplanationId": "Pola \"take ownership of + masalah/tugas\" menunjukkan akuntabilitas yang jelas."
+            },
+            {
+              "id": "en-u4-l5-c5",
+              "kind": "type",
+              "promptId": "Ketik phrasal verb bahasa Inggris untuk \"membereskan detail yang mengganjal\".",
+              "contextSnippet": "Let us meet tomorrow to _____ the final logistics.",
+              "hint": "2 kata: iron ...",
+              "targetVocabId": "en-u4-l5-v3",
+              "acceptedAnswers": [
+                "iron out",
+                "Iron out"
+              ],
+              "naturalAnswer": "iron out",
+              "conciseExplanationId": "Perhatikan pelafalan \"iron\" adalah \"aiern\" (huruf r tidak diucapkan keras sebelum o)."
+            }
+          ]
+        },
+        {
+          "id": "en-u4-boss",
+          "unitId": "en-u4",
+          "language": "en",
+          "order": 6,
           "title": "Unit 5 Boss Review: Master B2",
           "topicNote": "Ujian akhir Section 5 Vanguard (B2)",
           "culturalTip": "Selesaikan tantangan ini untuk menuntaskan kurikulum Bahasa Inggris hingga B2!",
@@ -3183,7 +4988,7 @@
           "newVocab": [],
           "challenges": [
             {
-              "id": "en-u4-l4-c1",
+              "id": "en-u4-boss-c1",
               "kind": "boss-review",
               "promptId": "Klien meminta tenggat terlalu cepat yang berisiko menurunkan kualitas. Respons B2 mana yang paling diplomatis?",
               "targetVocabId": "en-v-meet-halfway",
@@ -3201,7 +5006,7 @@
               "sourceLessonTitle": "Negosiasi & Jalan Tengah"
             },
             {
-              "id": "en-u4-l4-c2",
+              "id": "en-u4-boss-c2",
               "kind": "type",
               "promptId": "Lengkapi: \"Dalam jangka panjang, keputusan ini akan terbayar.\" (4 kata).",
               "contextSnippet": "_____, this decision will pay off.",

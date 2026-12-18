@@ -556,6 +556,386 @@
           "unitId": "fr-u0",
           "language": "fr",
           "order": 4,
+          "title": "S'il vous plaît & Pamitan Sopan",
+          "topicNote": "Meminta dengan sopan dan berpamitan sesuai waktu",
+          "culturalTip": "Di Prancis, 'Bonsoir' mulai dipakai sekitar pukul 18.00 menggantikan 'Bonjour'. Selalu tambahkan 's'il vous plaît' saat meminta sesuatu.",
+          "estimatedMinutes": 4,
+          "xpReward": 40,
+          "passageTitle": "Sore menjelang malam di kafe kecil",
+          "passageType": "dialog",
+          "lines": [
+            {
+              "speaker": "Serveur",
+              "text": "Bonsoir Madame ! Vous désirez un café ?",
+              "translationId": "Selamat malam Ibu! Anda ingin memesan kopi?",
+              "highlightTerms": [
+                "Bonsoir"
+              ]
+            },
+            {
+              "speaker": "Sinta",
+              "text": "Bonsoir ! Oui, un thé chaud, s'il vous plaît.",
+              "translationId": "Selamat malam! Ya, satu teh hangat, tolong.",
+              "highlightTerms": [
+                "Bonsoir",
+                "s'il vous plaît"
+              ]
+            },
+            {
+              "speaker": "Serveur",
+              "text": "Voilà votre thé. Merci beaucoup !",
+              "translationId": "Ini teh Anda. Terima kasih banyak!",
+              "highlightTerms": []
+            },
+            {
+              "speaker": "Sinta",
+              "text": "Merci, bonne soirée et à bientôt !",
+              "translationId": "Terima kasih, selamat menikmati malam dan sampai jumpa lagi!",
+              "highlightTerms": [
+                "à bientôt"
+              ]
+            }
+          ],
+          "newVocab": [
+            {
+              "id": "fr-u0-l4-v1",
+              "language": "fr",
+              "level": "A1.1",
+              "term": "S'il vous plaît",
+              "pronunciation": "sil vu ple",
+              "contextClue": "Penutup wajib agar permintaan terdengar sopan.",
+              "meaningId": "Tolong / silakan (sopan)",
+              "exampleSentence": "Un verre d'eau, s'il vous plaît.",
+              "exampleTranslationId": "Segelas air putih, tolong.",
+              "unitId": "fr-u0",
+              "lessonId": "fr-u0-l4"
+            },
+            {
+              "id": "fr-u0-l4-v2",
+              "language": "fr",
+              "level": "A1.1",
+              "term": "Bonsoir",
+              "pronunciation": "bong-swar",
+              "contextClue": "Sapaan formal maupun santai saat hari mulai gelap.",
+              "meaningId": "Selamat sore-malam / selamat malam",
+              "exampleSentence": "Bonsoir Monsieur, comment allez-vous ?",
+              "exampleTranslationId": "Selamat malam Bapak, apa kabar Anda?",
+              "unitId": "fr-u0",
+              "lessonId": "fr-u0-l4"
+            },
+            {
+              "id": "fr-u0-l4-v3",
+              "language": "fr",
+              "level": "A1.1",
+              "term": "À bientôt",
+              "pronunciation": "a byang-to",
+              "contextClue": "Ucapan pamit ramah saat berharap bertemu lagi.",
+              "meaningId": "Sampai jumpa segera",
+              "exampleSentence": "Merci pour votre visite, à bientôt !",
+              "exampleTranslationId": "Terima kasih atas kunjungannya, sampai jumpa segera!",
+              "unitId": "fr-u0",
+              "lessonId": "fr-u0-l4"
+            }
+          ],
+          "challenges": [
+            {
+              "id": "fr-u0-l4-c1",
+              "kind": "match",
+              "promptId": "Pasangkan ungkapan sopan Prancis dengan artinya.",
+              "targetVocabId": "fr-u0-l4-v1",
+              "matchPairs": [
+                {
+                  "id": "p1",
+                  "left": "S'il vous plaît",
+                  "right": "Tolong / silakan (sopan)"
+                },
+                {
+                  "id": "p2",
+                  "left": "Bonsoir",
+                  "right": "Selamat sore-malam / selamat malam"
+                },
+                {
+                  "id": "p3",
+                  "left": "À bientôt",
+                  "right": "Sampai jumpa segera"
+                }
+              ],
+              "acceptedAnswers": [
+                "matched"
+              ],
+              "naturalAnswer": "Semua pasangan cocok",
+              "conciseExplanationId": "Tiga frasa ini melengkapi etika dasar Prancis: menyapa malam (Bonsoir), meminta sopan (S'il vous plaît), dan berpamitan (À bientôt)."
+            },
+            {
+              "id": "fr-u0-l4-c2",
+              "kind": "listen",
+              "promptId": "Dengarkan audio lalu pilih arti kalimat yang paling sesuai.",
+              "audioText": "Bonsoir ! Un thé chaud, s'il vous plaît.",
+              "targetVocabId": "fr-u0-l4-v2",
+              "options": [
+                "Selamat malam! Satu teh hangat, tolong.",
+                "Selamat pagi! Di mana stasiunnya?",
+                "Sampai jumpa besok di kelas.",
+                "Terima kasih banyak, sama-sama."
+              ],
+              "acceptedAnswers": [
+                "Selamat malam! Satu teh hangat, tolong."
+              ],
+              "naturalAnswer": "Selamat malam! Satu teh hangat, tolong.",
+              "conciseExplanationId": "\"Bonsoir\" menyapa di malam hari, lalu \"s'il vous plaît\" memperhalus pesanan teh hangat."
+            },
+            {
+              "id": "fr-u0-l4-c3",
+              "kind": "fill-blank",
+              "promptId": "Lengkapi kalimat pamitan ramah berikut ini.",
+              "contextSnippet": "Merci pour votre aide, _____ ! (Sampai jumpa segera)",
+              "hint": "Diawali kata \"À\" dan berarti segera bertemu lagi.",
+              "targetVocabId": "fr-u0-l4-v3",
+              "options": [
+                "à bientôt",
+                "bonsoir",
+                "de rien",
+                "excusez-moi"
+              ],
+              "acceptedAnswers": [
+                "à bientôt"
+              ],
+              "naturalAnswer": "à bientôt",
+              "conciseExplanationId": "\"À bientôt\" dipakai saat berpamitan dan berharap segera bertemu kembali."
+            },
+            {
+              "id": "fr-u0-l4-c4",
+              "kind": "build",
+              "promptId": "Susun kalimat sopan untuk memesan satu kopi saat malam.",
+              "hint": "Mulai dari sapaan malam, pesanan, lalu kata tolong.",
+              "targetVocabId": "fr-u0-l4-v1",
+              "wordBank": [
+                "s'il",
+                "Un",
+                "plaît.",
+                "café,",
+                "Bonsoir,",
+                "vous"
+              ],
+              "acceptedAnswers": [
+                "Bonsoir, Un café, s'il vous plaît.",
+                "Bonsoir, un café, s'il vous plaît."
+              ],
+              "naturalAnswer": "Bonsoir, Un café, s'il vous plaît.",
+              "conciseExplanationId": "Struktur paling natural di kafe malam: sapaan (Bonsoir), pesanan (un café), lalu penutup sopan (s'il vous plaît)."
+            },
+            {
+              "id": "fr-u0-l4-c5",
+              "kind": "type",
+              "promptId": "Ketik sapaan bahasa Prancis untuk \"Selamat malam\" saat baru datang.",
+              "contextSnippet": "_____ Madame !",
+              "hint": "Pelafalan: bong-swar",
+              "targetVocabId": "fr-u0-l4-v2",
+              "acceptedAnswers": [
+                "Bonsoir",
+                "bonsoir"
+              ],
+              "naturalAnswer": "Bonsoir",
+              "conciseExplanationId": "Tepat! \"Bonsoir\" dipakai untuk menyapa mulai sore menjelang malam."
+            }
+          ]
+        },
+        {
+          "id": "fr-u0-l5",
+          "unitId": "fr-u0",
+          "language": "fr",
+          "order": 5,
+          "title": "Usia, Pardon & Tidak Masalah",
+          "topicNote": "Menyebut usia dengan avoir serta merespons permintaan maaf",
+          "culturalTip": "Untuk menyebut usia dalam bahasa Prancis, gunakan kata kerja 'avoir' (J'ai vingt ans), bukan 'être' (Je suis).",
+          "estimatedMinutes": 4,
+          "xpReward": 40,
+          "passageTitle": "Bertemu teman baru di perpustakaan",
+          "passageType": "dialog",
+          "lines": [
+            {
+              "speaker": "Raka",
+              "text": "Pardon ! C'est ta chaise ?",
+              "translationId": "Maaf! Apakah ini kursimu?",
+              "highlightTerms": [
+                "Pardon"
+              ]
+            },
+            {
+              "speaker": "Léa",
+              "text": "Pas de problème, tu peux la prendre !",
+              "translationId": "Tidak masalah, kamu boleh mengambilnya!",
+              "highlightTerms": [
+                "Pas de problème"
+              ]
+            },
+            {
+              "speaker": "Raka",
+              "text": "Merci ! Moi, c'est Raka. J'ai vingt ans.",
+              "translationId": "Terima kasih! Saya Raka. Usia saya dua puluh tahun.",
+              "highlightTerms": [
+                "J'ai"
+              ]
+            },
+            {
+              "speaker": "Léa",
+              "text": "Enchantée Raka ! Moi, j'ai vingt-deux ans.",
+              "translationId": "Senang berkenalan Raka! Saya berusia dua puluh dua tahun.",
+              "highlightTerms": [
+                "j'ai"
+              ]
+            }
+          ],
+          "newVocab": [
+            {
+              "id": "fr-u0-l5-v1",
+              "language": "fr",
+              "level": "A1.1",
+              "term": "J'ai",
+              "pronunciation": "zhe",
+              "contextClue": "Bentuk \"saya punya\" yang juga wajib dipakai untuk menyebut usia.",
+              "meaningId": "Saya punya / usia saya",
+              "exampleSentence": "J'ai vingt-cinq ans.",
+              "exampleTranslationId": "Usia saya dua puluh lima tahun.",
+              "unitId": "fr-u0",
+              "lessonId": "fr-u0-l5"
+            },
+            {
+              "id": "fr-u0-l5-v2",
+              "language": "fr",
+              "level": "A1.1",
+              "term": "Pardon",
+              "pronunciation": "par-dong",
+              "contextClue": "Permintaan maaf singkat saat menyela atau menyenggol.",
+              "meaningId": "Maaf / permisi",
+              "exampleSentence": "Pardon, je peux passer ?",
+              "exampleTranslationId": "Maaf, boleh saya lewat?",
+              "unitId": "fr-u0",
+              "lessonId": "fr-u0-l5"
+            },
+            {
+              "id": "fr-u0-l5-v3",
+              "language": "fr",
+              "level": "A1.1",
+              "term": "Pas de problème",
+              "pronunciation": "pa de pro-blem",
+              "contextClue": "Respons santai agar lawan bicara merasa tenang.",
+              "meaningId": "Tidak masalah",
+              "exampleSentence": "Pas de problème, prenez votre temps.",
+              "exampleTranslationId": "Tidak masalah, santai saja.",
+              "unitId": "fr-u0",
+              "lessonId": "fr-u0-l5"
+            }
+          ],
+          "challenges": [
+            {
+              "id": "fr-u0-l5-c1",
+              "kind": "match",
+              "promptId": "Pasangkan ungkapan inti berikut dengan artinya.",
+              "targetVocabId": "fr-u0-l5-v1",
+              "matchPairs": [
+                {
+                  "id": "p1",
+                  "left": "J'ai",
+                  "right": "Saya punya / usia saya"
+                },
+                {
+                  "id": "p2",
+                  "left": "Pardon",
+                  "right": "Maaf / permisi"
+                },
+                {
+                  "id": "p3",
+                  "left": "Pas de problème",
+                  "right": "Tidak masalah"
+                }
+              ],
+              "acceptedAnswers": [
+                "matched"
+              ],
+              "naturalAnswer": "Semua pasangan cocok",
+              "conciseExplanationId": "Gunakan \"J'ai\" untuk usia, \"Pardon\" saat menyela/menyenggol, dan \"Pas de problème\" untuk menjawab dengan ramah."
+            },
+            {
+              "id": "fr-u0-l5-c2",
+              "kind": "listen",
+              "promptId": "Dengarkan audio lalu pilih arti yang tepat.",
+              "audioText": "Pardon, je peux passer ? Pas de problème !",
+              "targetVocabId": "fr-u0-l5-v2",
+              "options": [
+                "Maaf, boleh saya lewat? Tidak masalah!",
+                "Halo, nama saya Raka. Sampai jumpa!",
+                "Terima kasih banyak atas kopinya!",
+                "Permisi, apakah museumnya jauh?"
+              ],
+              "acceptedAnswers": [
+                "Maaf, boleh saya lewat? Tidak masalah!"
+              ],
+              "naturalAnswer": "Maaf, boleh saya lewat? Tidak masalah!",
+              "conciseExplanationId": "\"Pardon\" dipakai saat minta jalan, lalu dibalas santai dengan \"Pas de problème\"."
+            },
+            {
+              "id": "fr-u0-l5-c3",
+              "kind": "spot-mistake",
+              "promptId": "Manakah kalimat yang BENAR untuk mengatakan \"Usia saya dua puluh tahun\"?",
+              "contextSnippet": "Hati-hati: bahasa Prancis tidak memakai \"Je suis\" untuk usia.",
+              "hint": "Gunakan kata kerja avoir (punya).",
+              "targetVocabId": "fr-u0-l5-v1",
+              "options": [
+                "J'ai vingt ans.",
+                "Je suis vingt ans.",
+                "Je viens vingt ans.",
+                "Je m'appelle vingt ans."
+              ],
+              "acceptedAnswers": [
+                "J'ai vingt ans."
+              ],
+              "naturalAnswer": "J'ai vingt ans.",
+              "conciseExplanationId": "Dalam bahasa Prancis, usia dinyatakan dengan avoir: \"J'ai vingt ans\" (secara harfiah: saya punya 20 tahun)."
+            },
+            {
+              "id": "fr-u0-l5-c4",
+              "kind": "build",
+              "promptId": "Susun balasan ramah untuk permintaan maaf teman.",
+              "hint": "Mulai dari \"Pas de problème\".",
+              "targetVocabId": "fr-u0-l5-v3",
+              "wordBank": [
+                "problème,",
+                "de",
+                "Pas",
+                "ça",
+                "va",
+                "bien."
+              ],
+              "acceptedAnswers": [
+                "Pas de problème, ça va bien."
+              ],
+              "naturalAnswer": "Pas de problème, ça va bien.",
+              "conciseExplanationId": "\"Pas de problème, ça va bien.\" langsung meyakinkan lawan bicara bahwa semuanya baik-baik saja."
+            },
+            {
+              "id": "fr-u0-l5-c5",
+              "kind": "type",
+              "promptId": "Ketik ungkapan bahasa Prancis untuk \"Tidak masalah\".",
+              "contextSnippet": "Pardon ! - _____ !",
+              "hint": "Pelafalan: pa de pro-blem",
+              "targetVocabId": "fr-u0-l5-v3",
+              "acceptedAnswers": [
+                "Pas de problème",
+                "pas de problème",
+                "Pas de probleme",
+                "pas de probleme"
+              ],
+              "naturalAnswer": "Pas de problème",
+              "conciseExplanationId": "Mantap! \"Pas de problème\" sangat sering dipakai sehari-hari di Prancis."
+            }
+          ]
+        },
+        {
+          "id": "fr-u0-boss",
+          "unitId": "fr-u0",
+          "language": "fr",
+          "order": 6,
           "title": "Boss Review: Unit 1: Bonjour, Nama & Kata Sopan",
           "topicNote": "Ujian gabungan seluruh frasa inti pada unit ini",
           "culturalTip": "Selesaikan Boss Review untuk mengunci ingatan jangka panjang!",
@@ -588,7 +968,7 @@
           "newVocab": [],
           "challenges": [
             {
-              "id": "fr-u0-l4-c1",
+              "id": "fr-u0-boss-c1",
               "kind": "boss-review",
               "promptId": "Dalam situasi nyata, ungkapan mana yang berarti \"Halo / Selamat pagi-siang\"?",
               "targetVocabId": "fr-v-bonjour",
@@ -606,7 +986,7 @@
               "sourceLessonTitle": "Unit 1: Bonjour, Nama & Kata Sopan"
             },
             {
-              "id": "fr-u0-l4-c2",
+              "id": "fr-u0-boss-c2",
               "kind": "spot-mistake",
               "promptId": "Pilih kalimat yang paling tepat dan alami untuk: \"Permisi, di mana stasiunnya?\"",
               "targetVocabId": "fr-v-excusez-moi",
@@ -624,7 +1004,7 @@
               "sourceLessonTitle": "Unit 1: Bonjour, Nama & Kata Sopan"
             },
             {
-              "id": "fr-u0-l4-c3",
+              "id": "fr-u0-boss-c3",
               "kind": "type",
               "promptId": "Ketik ungkapan target untuk: \"Apa kabar? / Baik-baik saja\"",
               "contextSnippet": "_____ (Apa kabar? / Baik-baik saja)",
@@ -1185,6 +1565,381 @@
           "unitId": "fr-u1",
           "language": "fr",
           "order": 4,
+          "title": "Memesan di Kafe Paris",
+          "topicNote": "Memilih makan di tempat atau bawa pulang serta meminta tagihan",
+          "culturalTip": "Di kafe Prancis, pelayan jarang langsung membawa tagihan agar tamu tidak merasa diusir. Anda perlu meminta dengan sopan: \"L'addition, s'il vous plaît\".",
+          "estimatedMinutes": 4,
+          "xpReward": 50,
+          "passageTitle": "Istirahat siang di brasserie",
+          "passageType": "dialog",
+          "lines": [
+            {
+              "speaker": "Barista",
+              "text": "Bonjour ! Un croissant et un café ? Sur place ou à emporter ?",
+              "translationId": "Halo! Satu croissant dan satu kopi? Di tempat atau dibawa pulang?",
+              "highlightTerms": [
+                "Sur place",
+                "à emporter"
+              ]
+            },
+            {
+              "speaker": "Nadia",
+              "text": "Sur place, s'il vous plaît. J'ai trente minutes.",
+              "translationId": "Di tempat, tolong. Saya punya waktu tiga puluh menit.",
+              "highlightTerms": [
+                "Sur place"
+              ]
+            },
+            {
+              "speaker": "Nadia",
+              "text": "Excusez-moi, l'addition, s'il vous plaît.",
+              "translationId": "Permisi, minta tagihannya, tolong.",
+              "highlightTerms": [
+                "l'addition"
+              ]
+            },
+            {
+              "speaker": "Barista",
+              "text": "Bien sûr, ça fait six euros. Merci et bonne journée !",
+              "translationId": "Tentu, totalnya enam euro. Terima kasih dan semoga harimu menyenangkan!",
+              "highlightTerms": []
+            }
+          ],
+          "newVocab": [
+            {
+              "id": "fr-u1-l4-v1",
+              "language": "fr",
+              "level": "A1.2",
+              "term": "L'addition",
+              "pronunciation": "la-di-syong",
+              "contextClue": "Kata wajib di kafe atau restoran saat hendak membayar.",
+              "meaningId": "Tagihan / bon restoran",
+              "exampleSentence": "Excusez-moi, l'addition, s'il vous plaît.",
+              "exampleTranslationId": "Permisi, minta tagihannya, tolong.",
+              "unitId": "fr-u1",
+              "lessonId": "fr-u1-l4"
+            },
+            {
+              "id": "fr-u1-l4-v2",
+              "language": "fr",
+              "level": "A1.2",
+              "term": "Sur place",
+              "pronunciation": "syur plas",
+              "contextClue": "Pilihan saat makan atau minum langsung di kafe.",
+              "meaningId": "Makan atau minum di tempat",
+              "exampleSentence": "Je prends mon café sur place.",
+              "exampleTranslationId": "Saya minum kopi saya di tempat.",
+              "unitId": "fr-u1",
+              "lessonId": "fr-u1-l4"
+            },
+            {
+              "id": "fr-u1-l4-v3",
+              "language": "fr",
+              "level": "A1.2",
+              "term": "À emporter",
+              "pronunciation": "a ang-por-te",
+              "contextClue": "Pilihan saat pesanan dibungkus untuk dibawa pergi.",
+              "meaningId": "Dibawa pulang (take away)",
+              "exampleSentence": "Un sandwich à emporter, s'il vous plaît.",
+              "exampleTranslationId": "Satu roti lapis dibawa pulang, tolong.",
+              "unitId": "fr-u1",
+              "lessonId": "fr-u1-l4"
+            }
+          ],
+          "challenges": [
+            {
+              "id": "fr-u1-l4-c1",
+              "kind": "match",
+              "promptId": "Pasangkan istilah kafe Prancis berikut dengan artinya.",
+              "targetVocabId": "fr-u1-l4-v1",
+              "matchPairs": [
+                {
+                  "id": "p1",
+                  "left": "L'addition",
+                  "right": "Tagihan / bon restoran"
+                },
+                {
+                  "id": "p2",
+                  "left": "Sur place",
+                  "right": "Makan atau minum di tempat"
+                },
+                {
+                  "id": "p3",
+                  "left": "À emporter",
+                  "right": "Dibawa pulang (take away)"
+                }
+              ],
+              "acceptedAnswers": [
+                "matched"
+              ],
+              "naturalAnswer": "Semua pasangan cocok",
+              "conciseExplanationId": "Pelayan kafe hampir selalu menanyakan \"Sur place ou à emporter ?\", lalu Anda menutup dengan \"L'addition\"."
+            },
+            {
+              "id": "fr-u1-l4-c2",
+              "kind": "listen",
+              "promptId": "Dengarkan audio lalu pilih arti yang paling sesuai.",
+              "audioText": "Un sandwich à emporter, s'il vous plaît.",
+              "targetVocabId": "fr-u1-l4-v3",
+              "options": [
+                "Satu roti lapis dibawa pulang, tolong.",
+                "Satu kopi minum di tempat, tolong.",
+                "Permisi, minta tagihannya sekarang.",
+                "Apakah saya bisa bayar tunai?"
+              ],
+              "acceptedAnswers": [
+                "Satu roti lapis dibawa pulang, tolong."
+              ],
+              "naturalAnswer": "Satu roti lapis dibawa pulang, tolong.",
+              "conciseExplanationId": "\"À emporter\" berarti dibungkus untuk dibawa pergi, kebalikan dari \"sur place\"."
+            },
+            {
+              "id": "fr-u1-l4-c3",
+              "kind": "mcq",
+              "promptId": "Anda sudah selesai makan di restoran Paris dan ingin membayar. Kalimat mana yang paling alami?",
+              "contextSnippet": "Pelayan lewat di dekat meja Anda.",
+              "hint": "Gunakan kata untuk tagihan restoran.",
+              "targetVocabId": "fr-u1-l4-v1",
+              "options": [
+                "Excusez-moi, l'addition, s'il vous plaît.",
+                "Bonjour, tout droit, merci.",
+                "Je voudrais à droite, pardon.",
+                "Ce sera tout, bonsoir."
+              ],
+              "acceptedAnswers": [
+                "Excusez-moi, l'addition, s'il vous plaît."
+              ],
+              "naturalAnswer": "Excusez-moi, l'addition, s'il vous plaît.",
+              "conciseExplanationId": "Meminta \"l'addition\" dengan \"Excusez-moi\" dan \"s'il vous plaît\" adalah cara standar di restoran Prancis."
+            },
+            {
+              "id": "fr-u1-l4-c4",
+              "kind": "build",
+              "promptId": "Susun pertanyaan khas barista saat Anda memesan.",
+              "hint": "Tanyakan: di tempat atau dibawa pulang?",
+              "targetVocabId": "fr-u1-l4-v2",
+              "wordBank": [
+                "ou",
+                "place",
+                "à",
+                "Sur",
+                "emporter",
+                "?"
+              ],
+              "acceptedAnswers": [
+                "Sur place ou à emporter ?"
+              ],
+              "naturalAnswer": "Sur place ou à emporter ?",
+              "conciseExplanationId": "\"Sur place ou à emporter ?\" adalah pertanyaan yang hampir pasti Anda dengar di boulangerie dan kafe."
+            },
+            {
+              "id": "fr-u1-l4-c5",
+              "kind": "type",
+              "promptId": "Ketik istilah bahasa Prancis untuk \"Tagihan / bon restoran\".",
+              "contextSnippet": "_____, s'il vous plaît.",
+              "hint": "Pelafalan: la-di-syong",
+              "targetVocabId": "fr-u1-l4-v1",
+              "acceptedAnswers": [
+                "L'addition",
+                "l'addition"
+              ],
+              "naturalAnswer": "L'addition",
+              "conciseExplanationId": "Tepat! \"L'addition\" dibaca \"la-di-syong\" dan dipakai khusus untuk tagihan makanan/minuman."
+            }
+          ]
+        },
+        {
+          "id": "fr-u1-l5",
+          "unitId": "fr-u1",
+          "language": "fr",
+          "order": 5,
+          "title": "Belanja di Pasar & Toko",
+          "topicNote": "Mencari barang, menanggapi harga, dan membayar dengan kartu",
+          "culturalTip": "Di Prancis, pembayaran nirsentuh (sans contact) memakai kartu debit/kredit sangat umum, bahkan untuk belanja di bawah 5 euro.",
+          "estimatedMinutes": 4,
+          "xpReward": 50,
+          "passageTitle": "Membeli jaket di toko kecil",
+          "passageType": "dialog",
+          "lines": [
+            {
+              "speaker": "Vendeur",
+              "text": "Bonjour ! Je peux vous aider ?",
+              "translationId": "Halo! Ada yang bisa saya bantu?",
+              "highlightTerms": []
+            },
+            {
+              "speaker": "Bima",
+              "text": "Bonjour ! Je cherche une veste bleue en taille M.",
+              "translationId": "Halo! Saya sedang mencari jaket biru ukuran M.",
+              "highlightTerms": [
+                "Je cherche"
+              ]
+            },
+            {
+              "speaker": "Bima",
+              "text": "Oh, cent euros ? C'est trop cher pour moi. Celle-ci coûte combien ?",
+              "translationId": "Oh, seratus euro? Itu terlalu mahal bagi saya. Yang ini berapa harganya?",
+              "highlightTerms": [
+                "C'est trop cher"
+              ]
+            },
+            {
+              "speaker": "Vendeur",
+              "text": "Quarante euros ! Vous pouvez payer par carte.",
+              "translationId": "Empat puluh euro! Anda bisa membayar dengan kartu.",
+              "highlightTerms": [
+                "par carte"
+              ]
+            }
+          ],
+          "newVocab": [
+            {
+              "id": "fr-u1-l5-v1",
+              "language": "fr",
+              "level": "A1.2",
+              "term": "Par carte",
+              "pronunciation": "par kart",
+              "contextClue": "Cara pembayaran nontunai di kasir.",
+              "meaningId": "Dengan kartu (debit/kredit)",
+              "exampleSentence": "Je peux payer par carte ?",
+              "exampleTranslationId": "Bolehkah saya membayar dengan kartu?",
+              "unitId": "fr-u1",
+              "lessonId": "fr-u1-l5"
+            },
+            {
+              "id": "fr-u1-l5-v2",
+              "language": "fr",
+              "level": "A1.2",
+              "term": "Je cherche",
+              "pronunciation": "zhe shersh",
+              "contextClue": "Pembuka praktis saat butuh bantuan menemukan barang atau tempat.",
+              "meaningId": "Saya sedang mencari",
+              "exampleSentence": "Je cherche une pharmacie près de la gare.",
+              "exampleTranslationId": "Saya sedang mencari apotek dekat stasiun.",
+              "unitId": "fr-u1",
+              "lessonId": "fr-u1-l5"
+            },
+            {
+              "id": "fr-u1-l5-v3",
+              "language": "fr",
+              "level": "A1.2",
+              "term": "C'est trop cher",
+              "pronunciation": "se tro sher",
+              "contextClue": "Komentar langsung ketika harga melebihi anggaran.",
+              "meaningId": "Ini terlalu mahal",
+              "exampleSentence": "Désolé, c'est trop cher pour mon budget.",
+              "exampleTranslationId": "Maaf, ini terlalu mahal untuk anggaran saya.",
+              "unitId": "fr-u1",
+              "lessonId": "fr-u1-l5"
+            }
+          ],
+          "challenges": [
+            {
+              "id": "fr-u1-l5-c1",
+              "kind": "match",
+              "promptId": "Pasangkan frasa belanja Prancis dengan artinya.",
+              "targetVocabId": "fr-u1-l5-v1",
+              "matchPairs": [
+                {
+                  "id": "p1",
+                  "left": "Par carte",
+                  "right": "Dengan kartu (debit/kredit)"
+                },
+                {
+                  "id": "p2",
+                  "left": "Je cherche",
+                  "right": "Saya sedang mencari"
+                },
+                {
+                  "id": "p3",
+                  "left": "C'est trop cher",
+                  "right": "Ini terlalu mahal"
+                }
+              ],
+              "acceptedAnswers": [
+                "matched"
+              ],
+              "naturalAnswer": "Semua pasangan cocok",
+              "conciseExplanationId": "Tiga frasa ini memudahkan Anda mencari barang, menimbang harga, dan membayar dengan kartu."
+            },
+            {
+              "id": "fr-u1-l5-c2",
+              "kind": "listen",
+              "promptId": "Dengarkan audio lalu pilih arti yang tepat.",
+              "audioText": "Bonjour, je cherche une pharmacie près de la gare.",
+              "targetVocabId": "fr-u1-l5-v2",
+              "options": [
+                "Halo, saya sedang mencari apotek dekat stasiun.",
+                "Halo, saya ingin membayar dengan kartu sekarang.",
+                "Maaf, barang ini terlalu mahal untuk saya.",
+                "Halo, stasiunnya ada di seberang jalan."
+              ],
+              "acceptedAnswers": [
+                "Halo, saya sedang mencari apotek dekat stasiun."
+              ],
+              "naturalAnswer": "Halo, saya sedang mencari apotek dekat stasiun.",
+              "conciseExplanationId": "\"Je cherche...\" tidak hanya untuk belanja, tetapi juga untuk mencari lokasi seperti apotek atau halte."
+            },
+            {
+              "id": "fr-u1-l5-c3",
+              "kind": "micro-story",
+              "promptId": "Di pasar suvenir, penjual menawarkan tas 90 euro. Anda merasa harganya di luar anggaran. Apa yang paling pas diucapkan?",
+              "contextSnippet": "Penjual: \"Quatre-vingt-dix euros, Monsieur.\"",
+              "hint": "Gunakan frasa untuk menyatakan terlalu mahal.",
+              "targetVocabId": "fr-u1-l5-v3",
+              "options": [
+                "Merci, mais c'est trop cher pour moi.",
+                "Oui, tout droit et à droite.",
+                "Sur place, s'il vous plaît.",
+                "J'ai vingt ans, merci beaucoup."
+              ],
+              "acceptedAnswers": [
+                "Merci, mais c'est trop cher pour moi."
+              ],
+              "naturalAnswer": "Merci, mais c'est trop cher pour moi.",
+              "conciseExplanationId": "Menambahkan \"Merci, mais...\" sebelum \"c'est trop cher\" membuat penolakan harga tetap sopan."
+            },
+            {
+              "id": "fr-u1-l5-c4",
+              "kind": "build",
+              "promptId": "Susun pertanyaan untuk menanyakan apakah bisa membayar dengan kartu.",
+              "hint": "Mulai dari \"Je peux payer...\".",
+              "targetVocabId": "fr-u1-l5-v1",
+              "wordBank": [
+                "payer",
+                "carte",
+                "Je",
+                "?",
+                "par",
+                "peux"
+              ],
+              "acceptedAnswers": [
+                "Je peux payer par carte ?"
+              ],
+              "naturalAnswer": "Je peux payer par carte ?",
+              "conciseExplanationId": "\"Je peux payer par carte ?\" adalah kalimat sopan dan ringkas di semua kasir Prancis."
+            },
+            {
+              "id": "fr-u1-l5-c5",
+              "kind": "type",
+              "promptId": "Ketik frasa bahasa Prancis untuk \"Saya sedang mencari\".",
+              "contextSnippet": "_____ un cadeau pour mon ami.",
+              "hint": "Pelafalan: zhe shersh",
+              "targetVocabId": "fr-u1-l5-v2",
+              "acceptedAnswers": [
+                "Je cherche",
+                "je cherche"
+              ],
+              "naturalAnswer": "Je cherche",
+              "conciseExplanationId": "Bagus! \"Je cherche\" langsung diikuti benda yang dicari tanpa perlu kata depan tambahan."
+            }
+          ]
+        },
+        {
+          "id": "fr-u1-boss",
+          "unitId": "fr-u1",
+          "language": "fr",
+          "order": 6,
           "title": "Boss Review: Unit 2: Boulangerie & Transaksi",
           "topicNote": "Ujian gabungan seluruh frasa inti pada unit ini",
           "culturalTip": "Selesaikan Boss Review untuk mengunci ingatan jangka panjang!",
@@ -1207,7 +1962,7 @@
           "newVocab": [],
           "challenges": [
             {
-              "id": "fr-u1-l4-c1",
+              "id": "fr-u1-boss-c1",
               "kind": "boss-review",
               "promptId": "Dalam situasi nyata, ungkapan mana yang berarti \"Saya ingin / mau pesan\"?",
               "targetVocabId": "fr-v-je-voudrais",
@@ -1225,7 +1980,7 @@
               "sourceLessonTitle": "Unit 2: Boulangerie & Transaksi"
             },
             {
-              "id": "fr-u1-l4-c2",
+              "id": "fr-u1-boss-c2",
               "kind": "spot-mistake",
               "promptId": "Pilih kalimat yang paling tepat dan alami untuk: \"Berapa harga buku ini?\"",
               "targetVocabId": "fr-v-combien-coute",
@@ -1243,7 +1998,7 @@
               "sourceLessonTitle": "Unit 2: Boulangerie & Transaksi"
             },
             {
-              "id": "fr-u1-l4-c3",
+              "id": "fr-u1-boss-c3",
               "kind": "type",
               "promptId": "Ketik ungkapan target untuk: \"lurus terus\"",
               "contextSnippet": "_____ (lurus terus)",
@@ -1797,6 +2552,386 @@
           "unitId": "fr-u2",
           "language": "fr",
           "order": 4,
+          "title": "Rencana Akhir Pekan",
+          "topicNote": "Membahas rencana akhir pekan dan kegiatan santai bersama teman",
+          "culturalTip": "Kata 'le week-end' dipakai luas dalam bahasa Prancis sehari-hari, sementara 'faire une balade' adalah cara favorit warga lokal menikmati taman kota.",
+          "estimatedMinutes": 5,
+          "xpReward": 60,
+          "passageTitle": "Obrolan Jumat sore sebelum pulang kerja",
+          "passageType": "dialog",
+          "lines": [
+            {
+              "speaker": "Chloé",
+              "text": "Tu fais quoi ce week-end ? On va au parc ?",
+              "translationId": "Kamu ada rencana apa akhir pekan ini? Kita pergi ke taman?",
+              "highlightTerms": [
+                "ce week-end"
+              ]
+            },
+            {
+              "speaker": "Tomi",
+              "text": "Ça dépend de la météo ! Si il fait beau, oui !",
+              "translationId": "Tergantung cuacanya! Kalau cerah, ya!",
+              "highlightTerms": [
+                "Ça dépend"
+              ]
+            },
+            {
+              "speaker": "Chloé",
+              "text": "Super ! On peut faire une balade au bord de la Seine.",
+              "translationId": "Mantap! Kita bisa jalan-jalan santai di tepi Sungai Seine.",
+              "highlightTerms": [
+                "faire une balade"
+              ]
+            },
+            {
+              "speaker": "Tomi",
+              "text": "Bonne idée ! On se retrouve samedi matin.",
+              "translationId": "Ide bagus! Kita ketemu Sabtu pagi.",
+              "highlightTerms": []
+            }
+          ],
+          "newVocab": [
+            {
+              "id": "fr-u2-l4-v1",
+              "language": "fr",
+              "level": "A2",
+              "term": "Ce week-end",
+              "pronunciation": "se wik-end",
+              "contextClue": "Penanda waktu paling umum untuk mengajak teman berkegiatan.",
+              "meaningId": "Akhir pekan ini",
+              "exampleSentence": "Je reste à la maison ce week-end.",
+              "exampleTranslationId": "Saya di rumah saja akhir pekan ini.",
+              "unitId": "fr-u2",
+              "lessonId": "fr-u2-l4"
+            },
+            {
+              "id": "fr-u2-l4-v2",
+              "language": "fr",
+              "level": "A2",
+              "term": "Faire une balade",
+              "pronunciation": "fer yun ba-lad",
+              "contextClue": "Kegiatan santai berjalan kaki menikmati suasana.",
+              "meaningId": "Jalan-jalan santai",
+              "exampleSentence": "Nous aimons faire une balade le dimanche.",
+              "exampleTranslationId": "Kami suka jalan-jalan santai di hari Minggu.",
+              "unitId": "fr-u2",
+              "lessonId": "fr-u2-l4"
+            },
+            {
+              "id": "fr-u2-l4-v3",
+              "language": "fr",
+              "level": "A2",
+              "term": "Ça dépend",
+              "pronunciation": "sa de-pang",
+              "contextClue": "Jawaban fleksibel ketika keputusan masih melihat kondisi.",
+              "meaningId": "Tergantung situasi",
+              "exampleSentence": "Tu viens dîner ? Ça dépend de mon travail.",
+              "exampleTranslationId": "Kamu ikut makan malam? Tergantung pekerjaanku.",
+              "unitId": "fr-u2",
+              "lessonId": "fr-u2-l4"
+            }
+          ],
+          "challenges": [
+            {
+              "id": "fr-u2-l4-c1",
+              "kind": "match",
+              "promptId": "Pasangkan ungkapan rencana akhir pekan dengan artinya.",
+              "targetVocabId": "fr-u2-l4-v1",
+              "matchPairs": [
+                {
+                  "id": "p1",
+                  "left": "Ce week-end",
+                  "right": "Akhir pekan ini"
+                },
+                {
+                  "id": "p2",
+                  "left": "Faire une balade",
+                  "right": "Jalan-jalan santai"
+                },
+                {
+                  "id": "p3",
+                  "left": "Ça dépend",
+                  "right": "Tergantung situasi"
+                }
+              ],
+              "acceptedAnswers": [
+                "matched"
+              ],
+              "naturalAnswer": "Semua pasangan cocok",
+              "conciseExplanationId": "Tiga frasa ini membuat obrolan tentang jadwal akhir pekan terdengar alami seperti penutur asli."
+            },
+            {
+              "id": "fr-u2-l4-c2",
+              "kind": "listen",
+              "promptId": "Dengarkan audio lalu pilih arti yang paling sesuai.",
+              "audioText": "On peut faire une balade au parc ce week-end.",
+              "targetVocabId": "fr-u2-l4-v2",
+              "options": [
+                "Kita bisa jalan-jalan santai di taman akhir pekan ini.",
+                "Saya bangun pagi setiap hari sebelum bekerja.",
+                "Saya sudah tinggal di kota ini sejak lama.",
+                "Tergantung cuacanya, kita bisa pulang cepat."
+              ],
+              "acceptedAnswers": [
+                "Kita bisa jalan-jalan santai di taman akhir pekan ini."
+              ],
+              "naturalAnswer": "Kita bisa jalan-jalan santai di taman akhir pekan ini.",
+              "conciseExplanationId": "\"On peut faire une balade...\" menggabungkan \"on\" (kita) dengan ajakan jalan-jalan santai."
+            },
+            {
+              "id": "fr-u2-l4-c3",
+              "kind": "fill-blank",
+              "promptId": "Lengkapi respons yang menyatakan \"Tergantung cuacanya\".",
+              "contextSnippet": "_____ de la météo !",
+              "hint": "Frasa singkat yang berarti \"tergantung\".",
+              "targetVocabId": "fr-u2-l4-v3",
+              "options": [
+                "Ça dépend",
+                "D'habitude",
+                "Avec plaisir",
+                "Seulement"
+              ],
+              "acceptedAnswers": [
+                "Ça dépend"
+              ],
+              "naturalAnswer": "Ça dépend",
+              "conciseExplanationId": "\"Ça dépend\" sering diikuti \"de + kata benda\" (misalnya: Ça dépend de la météo)."
+            },
+            {
+              "id": "fr-u2-l4-c4",
+              "kind": "build",
+              "promptId": "Susun kalimat ajakan jalan-jalan santai akhir pekan ini.",
+              "hint": "Mulai dari \"On va faire...\".",
+              "targetVocabId": "fr-u2-l4-v2",
+              "wordBank": [
+                "balade",
+                "une",
+                "ce",
+                "faire",
+                "On",
+                "week-end.",
+                "va"
+              ],
+              "acceptedAnswers": [
+                "On va faire une balade ce week-end."
+              ],
+              "naturalAnswer": "On va faire une balade ce week-end.",
+              "conciseExplanationId": "Struktur \"On va + infinitif\" (futur proche) adalah cara paling natural menyatakan rencana dekat."
+            },
+            {
+              "id": "fr-u2-l4-c5",
+              "kind": "type",
+              "promptId": "Ketik ungkapan bahasa Prancis untuk \"Tergantung situasi\".",
+              "contextSnippet": "Tu viens avec nous ? - _____ !",
+              "hint": "Pelafalan: sa de-pang",
+              "targetVocabId": "fr-u2-l4-v3",
+              "acceptedAnswers": [
+                "Ça dépend",
+                "ça dépend",
+                "Ca depend",
+                "ca depend"
+              ],
+              "naturalAnswer": "Ça dépend",
+              "conciseExplanationId": "Benar! \"Ça dépend\" singkat, alami, dan bisa berdiri sendiri sebagai jawaban."
+            }
+          ]
+        },
+        {
+          "id": "fr-u2-l5",
+          "unitId": "fr-u2",
+          "language": "fr",
+          "order": 5,
+          "title": "Mengubah Jadwal & Terlambat",
+          "topicNote": "Memberi kabar saat terlambat dan menjadwalkan ulang pertemuan",
+          "culturalTip": "Di Prancis, keterlambatan 5 sampai 10 menit untuk janji santai masih dimaklumi, tetapi tetap sopan mengirim pesan 'Désolé, je suis en retard' secepatnya.",
+          "estimatedMinutes": 5,
+          "xpReward": 60,
+          "passageTitle": "Pesan singkat saat kereta tertunda",
+          "passageType": "dialog",
+          "lines": [
+            {
+              "speaker": "Hana",
+              "text": "Désolé, mon métro est bloqué ! Je vais être en retard de vingt minutes.",
+              "translationId": "Maaf, metro saya tertahan! Saya akan terlambat dua puluh menit.",
+              "highlightTerms": [
+                "Désolé",
+                "être en retard"
+              ]
+            },
+            {
+              "speaker": "Lucas",
+              "text": "Ne t'inquiète pas ! Tu veux qu'on déjeune quand même ?",
+              "translationId": "Jangan khawatir! Kamu mau kita tetap makan siang?",
+              "highlightTerms": []
+            },
+            {
+              "speaker": "Hana",
+              "text": "Mon rendez-vous commence à quatorze heures. On remet ça à demain ?",
+              "translationId": "Janji saya mulai pukul dua siang. Kita jadwalkan ulang besok?",
+              "highlightTerms": [
+                "On remet ça"
+              ]
+            },
+            {
+              "speaker": "Lucas",
+              "text": "Avec plaisir ! À demain alors.",
+              "translationId": "Dengan senang hati! Sampai besok kalau begitu.",
+              "highlightTerms": []
+            }
+          ],
+          "newVocab": [
+            {
+              "id": "fr-u2-l5-v1",
+              "language": "fr",
+              "level": "A2",
+              "term": "Être en retard",
+              "pronunciation": "etr ang re-tar",
+              "contextClue": "Ungkapan standar untuk menyatakan keterlambatan.",
+              "meaningId": "Terlambat",
+              "exampleSentence": "Je suis en retard à cause du trafic.",
+              "exampleTranslationId": "Saya terlambat karena macet.",
+              "unitId": "fr-u2",
+              "lessonId": "fr-u2-l5"
+            },
+            {
+              "id": "fr-u2-l5-v2",
+              "language": "fr",
+              "level": "A2",
+              "term": "Désolé",
+              "pronunciation": "de-zo-le",
+              "contextClue": "Permintaan maaf yang lebih personal daripada Pardon.",
+              "meaningId": "Maaf (menyesal)",
+              "exampleSentence": "Désolé pour ce changement de programme.",
+              "exampleTranslationId": "Maaf atas perubahan jadwal ini.",
+              "unitId": "fr-u2",
+              "lessonId": "fr-u2-l5"
+            },
+            {
+              "id": "fr-u2-l5-v3",
+              "language": "fr",
+              "level": "A2",
+              "term": "On remet ça",
+              "pronunciation": "ong re-me sa",
+              "contextClue": "Cara akrab dan positif untuk menjadwalkan ulang pertemuan.",
+              "meaningId": "Kita jadwalkan ulang lain kali",
+              "exampleSentence": "Il pleut trop, on remet ça à samedi ?",
+              "exampleTranslationId": "Hujannya terlalu deras, kita jadwalkan ulang ke Sabtu?",
+              "unitId": "fr-u2",
+              "lessonId": "fr-u2-l5"
+            }
+          ],
+          "challenges": [
+            {
+              "id": "fr-u2-l5-c1",
+              "kind": "match",
+              "promptId": "Pasangkan ungkapan jadwal dan keterlambatan berikut.",
+              "targetVocabId": "fr-u2-l5-v1",
+              "matchPairs": [
+                {
+                  "id": "p1",
+                  "left": "Être en retard",
+                  "right": "Terlambat"
+                },
+                {
+                  "id": "p2",
+                  "left": "Désolé",
+                  "right": "Maaf (menyesal)"
+                },
+                {
+                  "id": "p3",
+                  "left": "On remet ça",
+                  "right": "Kita jadwalkan ulang lain kali"
+                }
+              ],
+              "acceptedAnswers": [
+                "matched"
+              ],
+              "naturalAnswer": "Semua pasangan cocok",
+              "conciseExplanationId": "Gunakan \"Désolé\" untuk meminta maaf, \"être en retard\" untuk kabar terlambat, dan \"On remet ça\" untuk menjadwalkan ulang."
+            },
+            {
+              "id": "fr-u2-l5-c2",
+              "kind": "listen",
+              "promptId": "Dengarkan audio lalu pilih arti yang tepat.",
+              "audioText": "Désolé, je suis en retard de dix minutes.",
+              "targetVocabId": "fr-u2-l5-v2",
+              "options": [
+                "Maaf, saya terlambat sepuluh menit.",
+                "Terima kasih, kita bertemu sepuluh menit lagi.",
+                "Saya sudah menunggu sejak sepuluh menit lalu.",
+                "Ayo kita jadwalkan ulang ke hari Senin."
+              ],
+              "acceptedAnswers": [
+                "Maaf, saya terlambat sepuluh menit."
+              ],
+              "naturalAnswer": "Maaf, saya terlambat sepuluh menit.",
+              "conciseExplanationId": "Pola \"être en retard de + durasi\" dipakai untuk menyebut berapa lama kita terlambat."
+            },
+            {
+              "id": "fr-u2-l5-c3",
+              "kind": "spot-mistake",
+              "promptId": "Manakah kalimat yang BENAR untuk menyatakan \"Saya terlambat\"?",
+              "contextSnippet": "Perhatikan kata kerja yang dipakai bersama \"en retard\".",
+              "hint": "Gunakan kata kerja être (je suis), bukan avoir.",
+              "targetVocabId": "fr-u2-l5-v1",
+              "options": [
+                "Je suis en retard.",
+                "J'ai en retard.",
+                "Je fais en retard.",
+                "Je viens en retard."
+              ],
+              "acceptedAnswers": [
+                "Je suis en retard."
+              ],
+              "naturalAnswer": "Je suis en retard.",
+              "conciseExplanationId": "Keterlambatan memakai kata kerja \"être\": \"Je suis en retard\" (Saya terlambat)."
+            },
+            {
+              "id": "fr-u2-l5-c4",
+              "kind": "build",
+              "promptId": "Susun ajakan untuk menjadwalkan ulang pertemuan ke besok.",
+              "hint": "Mulai dari \"On remet ça...\".",
+              "targetVocabId": "fr-u2-l5-v3",
+              "wordBank": [
+                "demain",
+                "ça",
+                "On",
+                "à",
+                "remet",
+                "?"
+              ],
+              "acceptedAnswers": [
+                "On remet ça à demain ?"
+              ],
+              "naturalAnswer": "On remet ça à demain ?",
+              "conciseExplanationId": "\"On remet ça à demain ?\" terdengar hangat dan menunjukkan Anda tetap antusias bertemu."
+            },
+            {
+              "id": "fr-u2-l5-c5",
+              "kind": "type",
+              "promptId": "Ketik kata bahasa Prancis untuk \"Maaf (menyesal)\".",
+              "contextSnippet": "_____ pour mon retard !",
+              "hint": "Pelafalan: de-zo-le",
+              "targetVocabId": "fr-u2-l5-v2",
+              "acceptedAnswers": [
+                "Désolé",
+                "désolé",
+                "Désolée",
+                "désolée",
+                "Desole",
+                "desole"
+              ],
+              "naturalAnswer": "Désolé",
+              "conciseExplanationId": "Bagus! Penutur perempuan biasanya menulis \"Désolée\" dengan tambahan huruf e (pelafalan sama)."
+            }
+          ]
+        },
+        {
+          "id": "fr-u2-boss",
+          "unitId": "fr-u2",
+          "language": "fr",
+          "order": 6,
           "title": "Boss Review: Unit 3: Rutinitas & Janji Bertemu",
           "topicNote": "Ujian gabungan seluruh frasa inti pada unit ini",
           "culturalTip": "Selesaikan Boss Review untuk mengunci ingatan jangka panjang!",
@@ -1819,7 +2954,7 @@
           "newVocab": [],
           "challenges": [
             {
-              "id": "fr-u2-l4-c1",
+              "id": "fr-u2-boss-c1",
               "kind": "boss-review",
               "promptId": "Dalam situasi nyata, ungkapan mana yang berarti \"Biasanya\"?",
               "targetVocabId": "fr-v-d-habitude",
@@ -1837,7 +2972,7 @@
               "sourceLessonTitle": "Unit 3: Rutinitas & Janji Bertemu"
             },
             {
-              "id": "fr-u2-l4-c2",
+              "id": "fr-u2-boss-c2",
               "kind": "spot-mistake",
               "promptId": "Pilih kalimat yang paling tepat dan alami untuk: \"Kamu mau pergi ke bioskop?\"",
               "targetVocabId": "fr-v-ca-te-dit",
@@ -1855,7 +2990,7 @@
               "sourceLessonTitle": "Unit 3: Rutinitas & Janji Bertemu"
             },
             {
-              "id": "fr-u2-l4-c3",
+              "id": "fr-u2-boss-c3",
               "kind": "type",
               "promptId": "Ketik ungkapan target untuk: \"sejak lama\"",
               "contextSnippet": "_____ (sejak lama)",
@@ -2415,6 +3550,386 @@
           "unitId": "fr-u3",
           "language": "fr",
           "order": 4,
+          "title": "Memberi Masukan di Rapat",
+          "topicNote": "Mengajukan saran diplomatis dan menentukan prioritas kerja",
+          "culturalTip": "Di kantor Prancis, 'Il vaudrait mieux...' (sebaiknya...) jauh lebih diplomatis dan diterima dalam rapat dibandingkan perintah langsung 'Il faut...'.",
+          "estimatedMinutes": 5,
+          "xpReward": 70,
+          "passageTitle": "Evaluasi proyek mingguan tim produk",
+          "passageType": "dialog",
+          "lines": [
+            {
+              "speaker": "Claire",
+              "text": "Nous avons beaucoup de demandes clients cette semaine.",
+              "translationId": "Kita menerima banyak permintaan klien minggu ini.",
+              "highlightTerms": []
+            },
+            {
+              "speaker": "Reza",
+              "text": "À mon avis, il vaudrait mieux traiter les bugs critiques en priorité.",
+              "translationId": "Menurut saya, sebaiknya kita menangani bug kritis sebagai prioritas utama.",
+              "highlightTerms": [
+                "il vaudrait mieux",
+                "en priorité"
+              ]
+            },
+            {
+              "speaker": "Claire",
+              "text": "Je suis d'accord. Et comment on organise le suivi ?",
+              "translationId": "Saya setuju. Lalu bagaimana kita mengatur pemantauannya?",
+              "highlightTerms": []
+            },
+            {
+              "speaker": "Reza",
+              "text": "On peut mettre en place un tableau partagé dès demain.",
+              "translationId": "Kita bisa menerapkan papan tugas bersama mulai besok.",
+              "highlightTerms": [
+                "mettre en place"
+              ]
+            }
+          ],
+          "newVocab": [
+            {
+              "id": "fr-u3-l4-v1",
+              "language": "fr",
+              "level": "B1",
+              "term": "Il vaudrait mieux",
+              "pronunciation": "il vo-dre myeu",
+              "contextClue": "Saran sopan berpola kondisional untuk rapat dan diskusi.",
+              "meaningId": "Sebaiknya / akan lebih baik jika",
+              "exampleSentence": "Il vaudrait mieux confirmer cette date par e-mail.",
+              "exampleTranslationId": "Sebaiknya kita konfirmasi tanggal ini lewat email.",
+              "unitId": "fr-u3",
+              "lessonId": "fr-u3-l4"
+            },
+            {
+              "id": "fr-u3-l4-v2",
+              "language": "fr",
+              "level": "B1",
+              "term": "Mettre en place",
+              "pronunciation": "metr ang plas",
+              "contextClue": "Kata kerja bisnis populer untuk menyiapkan proses atau sistem.",
+              "meaningId": "Menerapkan / menyiapkan sistem",
+              "exampleSentence": "Nous allons mettre en place une nouvelle procédure.",
+              "exampleTranslationId": "Kami akan menerapkan prosedur baru.",
+              "unitId": "fr-u3",
+              "lessonId": "fr-u3-l4"
+            },
+            {
+              "id": "fr-u3-l4-v3",
+              "language": "fr",
+              "level": "B1",
+              "term": "En priorité",
+              "pronunciation": "ang pri-yo-ri-te",
+              "contextClue": "Menandai tugas yang harus dikerjakan paling awal.",
+              "meaningId": "Sebagai prioritas utama",
+              "exampleSentence": "Il faut répondre à ce dossier en priorité.",
+              "exampleTranslationId": "Kita perlu menanggapi berkas ini sebagai prioritas utama.",
+              "unitId": "fr-u3",
+              "lessonId": "fr-u3-l4"
+            }
+          ],
+          "challenges": [
+            {
+              "id": "fr-u3-l4-c1",
+              "kind": "match",
+              "promptId": "Pasangkan frasa rapat profesional berikut dengan artinya.",
+              "targetVocabId": "fr-u3-l4-v1",
+              "matchPairs": [
+                {
+                  "id": "p1",
+                  "left": "Il vaudrait mieux",
+                  "right": "Sebaiknya / akan lebih baik jika"
+                },
+                {
+                  "id": "p2",
+                  "left": "Mettre en place",
+                  "right": "Menerapkan / menyiapkan sistem"
+                },
+                {
+                  "id": "p3",
+                  "left": "En priorité",
+                  "right": "Sebagai prioritas utama"
+                }
+              ],
+              "acceptedAnswers": [
+                "matched"
+              ],
+              "naturalAnswer": "Semua pasangan cocok",
+              "conciseExplanationId": "Kombinasi \"il vaudrait mieux\", \"mettre en place\", dan \"en priorité\" sangat berguna untuk memimpin diskusi kerja."
+            },
+            {
+              "id": "fr-u3-l4-c2",
+              "kind": "listen",
+              "promptId": "Dengarkan audio lalu pilih arti kalimat yang paling sesuai.",
+              "audioText": "Nous allons mettre en place une nouvelle procédure.",
+              "targetVocabId": "fr-u3-l4-v2",
+              "options": [
+                "Kami akan menerapkan prosedur baru.",
+                "Kami sudah menyelesaikan rapat minggu ini.",
+                "Sebaiknya kita menunda proyek ini dulu.",
+                "Saya akan memberi kabar lewat telepon."
+              ],
+              "acceptedAnswers": [
+                "Kami akan menerapkan prosedur baru."
+              ],
+              "naturalAnswer": "Kami akan menerapkan prosedur baru.",
+              "conciseExplanationId": "\"Mettre en place\" dipakai luas di dunia kerja untuk implementasi sistem, aturan, atau alur kerja."
+            },
+            {
+              "id": "fr-u3-l4-c3",
+              "kind": "mcq",
+              "promptId": "Anda ingin menyarankan agar tim mengirim laporan sebelum sore tanpa terdengar memerintah. Pembuka mana yang paling tepat?",
+              "contextSnippet": "_____ envoyer le rapport avant seize heures.",
+              "hint": "Gunakan ungkapan saran kondisional B1.",
+              "targetVocabId": "fr-u3-l4-v1",
+              "options": [
+                "Il vaudrait mieux",
+                "En priorité",
+                "De rien",
+                "Sur place"
+              ],
+              "acceptedAnswers": [
+                "Il vaudrait mieux"
+              ],
+              "naturalAnswer": "Il vaudrait mieux",
+              "conciseExplanationId": "\"Il vaudrait mieux + infinitif\" menyampaikan saran secara objektif dan sopan di lingkungan kerja."
+            },
+            {
+              "id": "fr-u3-l4-c4",
+              "kind": "build",
+              "promptId": "Susun kalimat saran untuk menangani berkas ini sebagai prioritas utama.",
+              "hint": "Mulai dari \"Il vaudrait mieux...\".",
+              "targetVocabId": "fr-u3-l4-v3",
+              "wordBank": [
+                "en",
+                "ce",
+                "mieux",
+                "priorité.",
+                "Il",
+                "traiter",
+                "dossier",
+                "vaudrait"
+              ],
+              "acceptedAnswers": [
+                "Il vaudrait mieux traiter ce dossier en priorité."
+              ],
+              "naturalAnswer": "Il vaudrait mieux traiter ce dossier en priorité.",
+              "conciseExplanationId": "Kalimat ini lugas, profesional, dan langsung menunjukkan fokus kerja yang jelas."
+            },
+            {
+              "id": "fr-u3-l4-c5",
+              "kind": "type",
+              "promptId": "Ketik frasa bahasa Prancis untuk \"Menerapkan / menyiapkan sistem\".",
+              "contextSnippet": "Nous devons _____ un nouveau plan.",
+              "hint": "Pelafalan: metr ang plas",
+              "targetVocabId": "fr-u3-l4-v2",
+              "acceptedAnswers": [
+                "mettre en place",
+                "Mettre en place"
+              ],
+              "naturalAnswer": "mettre en place",
+              "conciseExplanationId": "Tepat! \"Mettre en place\" adalah kolokasi wajib untuk konteks proyek dan organisasi."
+            }
+          ]
+        },
+        {
+          "id": "fr-u3-l5",
+          "unitId": "fr-u3",
+          "language": "fr",
+          "order": 5,
+          "title": "Menceritakan Pengalaman Kerja",
+          "topicNote": "Menjelaskan hambatan proyek, solusi, dan dampak pembelajaran",
+          "culturalTip": "Dalam wawancara kerja berbahasa Prancis, struktur 'Malgré... j'ai pu trouver une solution, et ça m'a permis de...' sangat disukai perekrut.",
+          "estimatedMinutes": 5,
+          "xpReward": 70,
+          "passageTitle": "Refleksi proyek peluncuran aplikasi",
+          "passageType": "paragraf",
+          "lines": [
+            {
+              "speaker": "Narator",
+              "text": "Le mois dernier, notre équipe a dû lancer le site en deux semaines.",
+              "translationId": "Bulan lalu, tim kami harus meluncurkan situs dalam dua minggu.",
+              "highlightTerms": []
+            },
+            {
+              "speaker": "Narator",
+              "text": "Malgré le délai très court, nous sommes restés calmes et organisés.",
+              "translationId": "Meskipun tenggatnya sangat singkat, kami tetap tenang dan teratur.",
+              "highlightTerms": [
+                "Malgré"
+              ]
+            },
+            {
+              "speaker": "Narator",
+              "text": "Ensemble, nous avons réussi à trouver une solution simple et efficace.",
+              "translationId": "Bersama-sama, kami berhasil menemukan solusi yang sederhana dan efektif.",
+              "highlightTerms": [
+                "trouver une solution"
+              ]
+            },
+            {
+              "speaker": "Narator",
+              "text": "Cette expérience a été intense, mais ça m'a permis de gagner en confiance.",
+              "translationId": "Pengalaman ini cukup padat, tetapi hal itu memungkinkan saya menjadi lebih percaya diri.",
+              "highlightTerms": [
+                "ça m'a permis de"
+              ]
+            }
+          ],
+          "newVocab": [
+            {
+              "id": "fr-u3-l5-v1",
+              "language": "fr",
+              "level": "B1",
+              "term": "Malgré",
+              "pronunciation": "mal-gre",
+              "contextClue": "Kata penghubung kontras yang langsung diikuti kata benda.",
+              "meaningId": "Meskipun / walaupun",
+              "exampleSentence": "Malgré la fatigue, il a terminé sa présentation.",
+              "exampleTranslationId": "Meskipun lelah, ia menyelesaikan presentasinya.",
+              "unitId": "fr-u3",
+              "lessonId": "fr-u3-l5"
+            },
+            {
+              "id": "fr-u3-l5-v2",
+              "language": "fr",
+              "level": "B1",
+              "term": "Trouver une solution",
+              "pronunciation": "tru-ve yun so-lyu-syong",
+              "contextClue": "Frasa inti untuk menceritakan pemecahan masalah.",
+              "meaningId": "Menemukan solusi",
+              "exampleSentence": "Nous devons trouver une solution rapidement.",
+              "exampleTranslationId": "Kita harus menemukan solusi dengan cepat.",
+              "unitId": "fr-u3",
+              "lessonId": "fr-u3-l5"
+            },
+            {
+              "id": "fr-u3-l5-v3",
+              "language": "fr",
+              "level": "B1",
+              "term": "Ça m'a permis de",
+              "pronunciation": "sa ma per-mi de",
+              "contextClue": "Penutup refleksi untuk menjelaskan manfaat sebuah pengalaman.",
+              "meaningId": "Hal itu memungkinkan saya untuk",
+              "exampleSentence": "Ce stage, ça m'a permis de mieux comprendre le métier.",
+              "exampleTranslationId": "Magang ini memungkinkan saya lebih memahami profesinya.",
+              "unitId": "fr-u3",
+              "lessonId": "fr-u3-l5"
+            }
+          ],
+          "challenges": [
+            {
+              "id": "fr-u3-l5-c1",
+              "kind": "match",
+              "promptId": "Pasangkan ungkapan narasi pengalaman B1 berikut dengan artinya.",
+              "targetVocabId": "fr-u3-l5-v1",
+              "matchPairs": [
+                {
+                  "id": "p1",
+                  "left": "Malgré",
+                  "right": "Meskipun / walaupun"
+                },
+                {
+                  "id": "p2",
+                  "left": "Trouver une solution",
+                  "right": "Menemukan solusi"
+                },
+                {
+                  "id": "p3",
+                  "left": "Ça m'a permis de",
+                  "right": "Hal itu memungkinkan saya untuk"
+                }
+              ],
+              "acceptedAnswers": [
+                "matched"
+              ],
+              "naturalAnswer": "Semua pasangan cocok",
+              "conciseExplanationId": "Tiga frasa ini membentuk alur cerita wawancara yang kuat: hambatan (Malgré), aksi (trouver une solution), dan hasil (ça m'a permis de)."
+            },
+            {
+              "id": "fr-u3-l5-c2",
+              "kind": "listen",
+              "promptId": "Dengarkan audio lalu pilih arti yang paling tepat.",
+              "audioText": "Malgré la fatigue, il a terminé sa présentation.",
+              "targetVocabId": "fr-u3-l5-v1",
+              "options": [
+                "Meskipun lelah, ia menyelesaikan presentasinya.",
+                "Karena lelah, ia membatalkan presentasinya.",
+                "Ia baru menyadari kesalahan presentasinya.",
+                "Ia meminta timnya membuat presentasi baru."
+              ],
+              "acceptedAnswers": [
+                "Meskipun lelah, ia menyelesaikan presentasinya."
+              ],
+              "naturalAnswer": "Meskipun lelah, ia menyelesaikan presentasinya.",
+              "conciseExplanationId": "\"Malgré\" selalu diikuti kata benda (la fatigue), bukan \"malgré que\"."
+            },
+            {
+              "id": "fr-u3-l5-c3",
+              "kind": "micro-story",
+              "promptId": "Saat wawancara kerja, pewawancara bertanya apa pelajaran terbesar dari proyek terakhir Anda. Kalimat mana yang paling tepat?",
+              "contextSnippet": "Pewawancara: \"Qu'avez-vous appris de ce projet ?\"",
+              "hint": "Gunakan frasa untuk menjelaskan hal yang dimungkinkan oleh pengalaman tersebut.",
+              "targetVocabId": "fr-u3-l5-v3",
+              "options": [
+                "Ça m'a permis de mieux travailler en équipe.",
+                "C'est trop cher pour notre budget.",
+                "On remet ça à la semaine prochaine.",
+                "Excusez-moi, où est la gare ?"
+              ],
+              "acceptedAnswers": [
+                "Ça m'a permis de mieux travailler en équipe."
+              ],
+              "naturalAnswer": "Ça m'a permis de mieux travailler en équipe.",
+              "conciseExplanationId": "\"Ça m'a permis de + infinitif\" langsung menyoroti pertumbuhan kemampuan Anda secara profesional."
+            },
+            {
+              "id": "fr-u3-l5-c4",
+              "kind": "build",
+              "promptId": "Susun kalimat bahwa kita berhasil menemukan solusi meskipun ada hambatan.",
+              "hint": "Mulai dari \"Malgré le problème...\".",
+              "targetVocabId": "fr-u3-l5-v2",
+              "wordBank": [
+                "trouver",
+                "problème,",
+                "une",
+                "Malgré",
+                "solution.",
+                "on",
+                "le",
+                "a",
+                "pu"
+              ],
+              "acceptedAnswers": [
+                "Malgré le problème, on a pu trouver une solution."
+              ],
+              "naturalAnswer": "Malgré le problème, on a pu trouver une solution.",
+              "conciseExplanationId": "Perhatikan urutan alami B1: frasa kontras \"Malgré le problème\" di awal, diikuti hasil positif."
+            },
+            {
+              "id": "fr-u3-l5-c5",
+              "kind": "type",
+              "promptId": "Ketik kata depan bahasa Prancis untuk \"Meskipun / walaupun\" (diikuti kata benda).",
+              "contextSnippet": "_____ les difficultés, le projet a réussi.",
+              "hint": "Pelafalan: mal-gre",
+              "targetVocabId": "fr-u3-l5-v1",
+              "acceptedAnswers": [
+                "Malgré",
+                "malgré",
+                "Malgre",
+                "malgre"
+              ],
+              "naturalAnswer": "Malgré",
+              "conciseExplanationId": "Mantap! Ingat, \"Malgré\" langsung bertemu kata benda seperti \"Malgré la pluie\" atau \"Malgré les difficultés\"."
+            }
+          ]
+        },
+        {
+          "id": "fr-u3-boss",
+          "unitId": "fr-u3",
+          "language": "fr",
+          "order": 6,
           "title": "Boss Review: Unit 4: Opini, Diskusi & Dunia Kerja",
           "topicNote": "Ujian gabungan seluruh frasa inti pada unit ini",
           "culturalTip": "Selesaikan Boss Review untuk mengunci ingatan jangka panjang!",
@@ -2437,7 +3952,7 @@
           "newVocab": [],
           "challenges": [
             {
-              "id": "fr-u3-l4-c1",
+              "id": "fr-u3-boss-c1",
               "kind": "boss-review",
               "promptId": "Dalam situasi nyata, ungkapan mana yang berarti \"Menurut pendapat saya\"?",
               "targetVocabId": "fr-v-a-mon-avis",
@@ -2455,7 +3970,7 @@
               "sourceLessonTitle": "Unit 4: Opini, Diskusi & Dunia Kerja"
             },
             {
-              "id": "fr-u3-l4-c2",
+              "id": "fr-u3-boss-c2",
               "kind": "spot-mistake",
               "promptId": "Pilih kalimat yang paling tepat dan alami untuk: \"Mari kita koordinasi sebelum Jumat.\"",
               "targetVocabId": "fr-v-faire-le-point",
@@ -2473,7 +3988,7 @@
               "sourceLessonTitle": "Unit 4: Opini, Diskusi & Dunia Kerja"
             },
             {
-              "id": "fr-u3-l4-c3",
+              "id": "fr-u3-boss-c3",
               "kind": "type",
               "promptId": "Ketik ungkapan target untuk: \"untungnya\"",
               "contextSnippet": "_____ (untungnya)",
@@ -3034,6 +4549,380 @@
           "unitId": "fr-u4",
           "language": "fr",
           "order": 4,
+          "title": "Mengkritisi & Meluruskan Argumen",
+          "topicNote": "Menyampaikan nuansa, membatasi klaim, dan mempertanyakan asumsi",
+          "culturalTip": "Dalam budaya debat Prancis, kata 'nuancer' (memberi nuansa) sangat dihargai karena menunjukkan pemikiran kritis tanpa menyerang lawan bicara secara personal.",
+          "estimatedMinutes": 5,
+          "xpReward": 80,
+          "passageTitle": "Diskusi panel soal kerja jarak jauh",
+          "passageType": "dialog",
+          "lines": [
+            {
+              "speaker": "Hélène",
+              "text": "Certains affirment que le télétravail réduit la créativité des équipes.",
+              "translationId": "Sebagian orang menyatakan bahwa kerja jarak jauh mengurangi kreativitas tim.",
+              "highlightTerms": []
+            },
+            {
+              "speaker": "Darma",
+              "text": "Je voudrais nuancer ce constat : tout dépend du mode de collaboration.",
+              "translationId": "Saya ingin memberi nuansa pada pernyataan itu: semuanya tergantung pola kolaborasinya.",
+              "highlightTerms": [
+                "nuancer"
+              ]
+            },
+            {
+              "speaker": "Hélène",
+              "text": "Effectivement, cela nous oblige à remettre en question nos anciennes habitudes.",
+              "translationId": "Memang benar, hal itu mendorong kita mempertanyakan kembali kebiasaan lama kita.",
+              "highlightTerms": [
+                "remettre en question"
+              ]
+            },
+            {
+              "speaker": "Darma",
+              "text": "Quoi qu'il en soit, la confiance reste la clé de la performance.",
+              "translationId": "Bagaimanapun juga, kepercayaan tetap menjadi kunci kinerja.",
+              "highlightTerms": [
+                "Quoi qu'il en soit"
+              ]
+            }
+          ],
+          "newVocab": [
+            {
+              "id": "fr-u4-l4-v1",
+              "language": "fr",
+              "level": "B2",
+              "term": "Nuancer",
+              "pronunciation": "nyu-ang-se",
+              "contextClue": "Kata kerja khas debat B2 untuk menunjukkan sisi lain secara berimbang.",
+              "meaningId": "Memberi nuansa / melunakkan klaim",
+              "exampleSentence": "Il convient de nuancer cette conclusion.",
+              "exampleTranslationId": "Kesimpulan ini perlu diberi nuansa agar lebih berimbang.",
+              "unitId": "fr-u4",
+              "lessonId": "fr-u4-l4"
+            },
+            {
+              "id": "fr-u4-l4-v2",
+              "language": "fr",
+              "level": "B2",
+              "term": "Quoi qu'il en soit",
+              "pronunciation": "kwa kil ang swa",
+              "contextClue": "Transisi elegan untuk kembali ke inti persoalan.",
+              "meaningId": "Bagaimanapun juga / terlepas dari itu",
+              "exampleSentence": "Quoi qu'il en soit, nous devons respecter le calendrier.",
+              "exampleTranslationId": "Bagaimanapun juga, kita harus mematuhi jadwal.",
+              "unitId": "fr-u4",
+              "lessonId": "fr-u4-l4"
+            },
+            {
+              "id": "fr-u4-l4-v3",
+              "language": "fr",
+              "level": "B2",
+              "term": "Remettre en question",
+              "pronunciation": "re-metr ang kes-tyong",
+              "contextClue": "Ungkapan kritis untuk meninjau ulang asumsi atau keputusan.",
+              "meaningId": "Mempertanyakan kembali",
+              "exampleSentence": "Cette étude remet en question notre stratégie initiale.",
+              "exampleTranslationId": "Studi ini mempertanyakan kembali strategi awal kita.",
+              "unitId": "fr-u4",
+              "lessonId": "fr-u4-l4"
+            }
+          ],
+          "challenges": [
+            {
+              "id": "fr-u4-l4-c1",
+              "kind": "match",
+              "promptId": "Pasangkan ungkapan debat B2 berikut dengan maknanya.",
+              "targetVocabId": "fr-u4-l4-v1",
+              "matchPairs": [
+                {
+                  "id": "p1",
+                  "left": "Nuancer",
+                  "right": "Memberi nuansa / melunakkan klaim"
+                },
+                {
+                  "id": "p2",
+                  "left": "Quoi qu'il en soit",
+                  "right": "Bagaimanapun juga / terlepas dari itu"
+                },
+                {
+                  "id": "p3",
+                  "left": "Remettre en question",
+                  "right": "Mempertanyakan kembali"
+                }
+              ],
+              "acceptedAnswers": [
+                "matched"
+              ],
+              "naturalAnswer": "Semua pasangan cocok",
+              "conciseExplanationId": "Tiga ekspresi ini menandai kemampuan argumentasi B2 yang terukur, kritis, dan tetap elegan."
+            },
+            {
+              "id": "fr-u4-l4-c2",
+              "kind": "listen",
+              "promptId": "Dengarkan audio lalu pilih arti yang paling sesuai.",
+              "audioText": "Cette étude remet en question notre stratégie initiale.",
+              "targetVocabId": "fr-u4-l4-v3",
+              "options": [
+                "Studi ini mempertanyakan kembali strategi awal kita.",
+                "Studi ini mendukung penuh keputusan awal kita.",
+                "Kita perlu memulai proyek ini dari nol lagi.",
+                "Bagaimanapun juga, jadwal kita tidak berubah."
+              ],
+              "acceptedAnswers": [
+                "Studi ini mempertanyakan kembali strategi awal kita."
+              ],
+              "naturalAnswer": "Studi ini mempertanyakan kembali strategi awal kita.",
+              "conciseExplanationId": "\"Remettre en question\" digunakan untuk menguji ulang asumsi, kebijakan, atau strategi yang sudah ada."
+            },
+            {
+              "id": "fr-u4-l4-c3",
+              "kind": "fill-blank",
+              "promptId": "Lengkapi kalimat transisi untuk menegaskan inti kesepakatan.",
+              "contextSnippet": "_____, la qualité du produit reste notre priorité.",
+              "hint": "Ungkapan B2 yang berarti \"bagaimanapun juga\".",
+              "targetVocabId": "fr-u4-l4-v2",
+              "options": [
+                "Quoi qu'il en soit",
+                "En revanche",
+                "À bientôt",
+                "Sur place"
+              ],
+              "acceptedAnswers": [
+                "Quoi qu'il en soit"
+              ],
+              "naturalAnswer": "Quoi qu'il en soit",
+              "conciseExplanationId": "\"Quoi qu'il en soit\" memakai bentuk subjonctif tetap (soit) dan sangat efektif mengarahkan diskusi kembali ke poin utama."
+            },
+            {
+              "id": "fr-u4-l4-c4",
+              "kind": "build",
+              "promptId": "Susun kalimat sopan untuk memberi nuansa pada argumen tersebut.",
+              "hint": "Mulai dari \"Je voudrais...\".",
+              "targetVocabId": "fr-u4-l4-v1",
+              "wordBank": [
+                "propos.",
+                "nuancer",
+                "ce",
+                "voudrais",
+                "Je"
+              ],
+              "acceptedAnswers": [
+                "Je voudrais nuancer ce propos."
+              ],
+              "naturalAnswer": "Je voudrais nuancer ce propos.",
+              "conciseExplanationId": "\"Je voudrais nuancer ce propos.\" membuka ruang koreksi halus tanpa mematahkan lawan bicara."
+            },
+            {
+              "id": "fr-u4-l4-c5",
+              "kind": "type",
+              "promptId": "Ketik ungkapan bahasa Prancis untuk \"Mempertanyakan kembali\".",
+              "contextSnippet": "Il faut parfois _____ nos certitudes.",
+              "hint": "Pelafalan: re-metr ang kes-tyong",
+              "targetVocabId": "fr-u4-l4-v3",
+              "acceptedAnswers": [
+                "remettre en question",
+                "Remettre en question"
+              ],
+              "naturalAnswer": "remettre en question",
+              "conciseExplanationId": "Luar biasa! \"Remettre en question\" adalah salah satu frasa inti dalam esai dan debat B2."
+            }
+          ]
+        },
+        {
+          "id": "fr-u4-l5",
+          "unitId": "fr-u4",
+          "language": "fr",
+          "order": 5,
+          "title": "Retorika & Pengambilan Keputusan",
+          "topicNote": "Menetapkan syarat, mengoptimalkan peluang, dan mengambil keputusan tegas",
+          "culturalTip": "Perhatikan bahwa 'à condition que' selalu diikuti kata kerja bentuk subjonctif (misalnya: 'à condition que tout soit prêt'), penanda jelas kemahiran B2.",
+          "estimatedMinutes": 5,
+          "xpReward": 80,
+          "passageTitle": "Catatan penutup komite arah strategis",
+          "passageType": "paragraf",
+          "lines": [
+            {
+              "speaker": "Narator",
+              "text": "Après deux heures de négociation, le comité devait enfin trancher.",
+              "translationId": "Setelah dua jam negosiasi, komite akhirnya harus memutuskan secara tegas.",
+              "highlightTerms": [
+                "trancher"
+              ]
+            },
+            {
+              "speaker": "Narator",
+              "text": "Le nouveau partenariat peut nous aider à tirer parti de ce marché en plein essor.",
+              "translationId": "Kemitraan baru ini dapat membantu kita memanfaatkan pasar yang sedang berkembang pesat ini.",
+              "highlightTerms": [
+                "tirer parti de"
+              ]
+            },
+            {
+              "speaker": "Narator",
+              "text": "Nous acceptons l'accord, à condition que le budget soit validé cette semaine.",
+              "translationId": "Kami menyetujui kesepakatan itu, dengan syarat bahwa anggarannya disahkan minggu ini.",
+              "highlightTerms": [
+                "à condition que"
+              ]
+            },
+            {
+              "speaker": "Narator",
+              "text": "Cette décision claire permet à toute la direction de regarder vers l’avenir.",
+              "translationId": "Keputusan yang jelas ini memungkinkan seluruh pimpinan menatap ke depan.",
+              "highlightTerms": []
+            }
+          ],
+          "newVocab": [
+            {
+              "id": "fr-u4-l5-v1",
+              "language": "fr",
+              "level": "B2",
+              "term": "À condition que",
+              "pronunciation": "a kong-di-syong ke",
+              "contextClue": "Penghubung syarat resmi dalam negosiasi (diikuti subjonctif).",
+              "meaningId": "Dengan syarat bahwa",
+              "exampleSentence": "J'accepte, à condition que le délai soit réaliste.",
+              "exampleTranslationId": "Saya setuju, dengan syarat tenggatnya realistis.",
+              "unitId": "fr-u4",
+              "lessonId": "fr-u4-l5"
+            },
+            {
+              "id": "fr-u4-l5-v2",
+              "language": "fr",
+              "level": "B2",
+              "term": "Tirer parti de",
+              "pronunciation": "ti-re par-ti de",
+              "contextClue": "Ungkapan bernuansa positif untuk mengoptimalkan sumber daya atau situasi.",
+              "meaningId": "Memanfaatkan secara optimal",
+              "exampleSentence": "Nous devons tirer parti de notre expérience internationale.",
+              "exampleTranslationId": "Kita harus memanfaatkan pengalaman internasional kita secara optimal.",
+              "unitId": "fr-u4",
+              "lessonId": "fr-u4-l5"
+            },
+            {
+              "id": "fr-u4-l5-v3",
+              "language": "fr",
+              "level": "B2",
+              "term": "Trancher",
+              "pronunciation": "trang-she",
+              "contextClue": "Kata kerja tegas saat mengakhiri keraguan dan memilih satu opsi.",
+              "meaningId": "Memutuskan secara tegas",
+              "exampleSentence": "Le directeur a dû trancher entre deux propositions.",
+              "exampleTranslationId": "Direktur harus memutuskan secara tegas di antara dua usulan.",
+              "unitId": "fr-u4",
+              "lessonId": "fr-u4-l5"
+            }
+          ],
+          "challenges": [
+            {
+              "id": "fr-u4-l5-c1",
+              "kind": "match",
+              "promptId": "Pasangkan kosakata pengambilan keputusan B2 berikut dengan artinya.",
+              "targetVocabId": "fr-u4-l5-v1",
+              "matchPairs": [
+                {
+                  "id": "p1",
+                  "left": "À condition que",
+                  "right": "Dengan syarat bahwa"
+                },
+                {
+                  "id": "p2",
+                  "left": "Tirer parti de",
+                  "right": "Memanfaatkan secara optimal"
+                },
+                {
+                  "id": "p3",
+                  "left": "Trancher",
+                  "right": "Memutuskan secara tegas"
+                }
+              ],
+              "acceptedAnswers": [
+                "matched"
+              ],
+              "naturalAnswer": "Semua pasangan cocok",
+              "conciseExplanationId": "Tiga frasa ini membantu Anda menutup negosiasi dengan syarat jelas, strategi optimal, dan keputusan tegas."
+            },
+            {
+              "id": "fr-u4-l5-c2",
+              "kind": "listen",
+              "promptId": "Dengarkan audio lalu pilih arti kalimat yang paling tepat.",
+              "audioText": "Le directeur a dû trancher entre deux propositions.",
+              "targetVocabId": "fr-u4-l5-v3",
+              "options": [
+                "Direktur harus memutuskan secara tegas di antara dua usulan.",
+                "Direktur menunda rapat sampai minggu depan.",
+                "Direktur mempertanyakan kembali dua usulan tersebut.",
+                "Direktur menolak kedua usulan tanpa syarat."
+              ],
+              "acceptedAnswers": [
+                "Direktur harus memutuskan secara tegas di antara dua usulan."
+              ],
+              "naturalAnswer": "Direktur harus memutuskan secara tegas di antara dua usulan.",
+              "conciseExplanationId": "\"Trancher\" secara harfiah berarti memotong, dan dalam diskusi berarti mengakhiri perdebatan dengan keputusan final."
+            },
+            {
+              "id": "fr-u4-l5-c3",
+              "kind": "spot-mistake",
+              "promptId": "Pilih kalimat dengan struktur tata bahasa B2 yang BENAR untuk \"à condition que\".",
+              "contextSnippet": "Ingat: \"à condition que\" selalu memicu bentuk subjonctif.",
+              "hint": "Bentuk subjonctif dari \"être\" untuk subjek \"ce\" adalah \"soit\".",
+              "targetVocabId": "fr-u4-l5-v1",
+              "options": [
+                "J'accepte, à condition que ce soit clair.",
+                "J'accepte, à condition que c'est clair.",
+                "J'accepte, à condition que ce sera clair.",
+                "J'accepte, à condition que c'était clair."
+              ],
+              "acceptedAnswers": [
+                "J'accepte, à condition que ce soit clair."
+              ],
+              "naturalAnswer": "J'accepte, à condition que ce soit clair.",
+              "conciseExplanationId": "\"À condition que\" wajib diikuti subjonctif (\"soit\"), bukan indikatif (\"est\" atau \"sera\")."
+            },
+            {
+              "id": "fr-u4-l5-c4",
+              "kind": "build",
+              "promptId": "Susun kalimat untuk memanfaatkan peluang ini secara optimal.",
+              "hint": "Mulai dari \"Il faut tirer...\".",
+              "targetVocabId": "fr-u4-l5-v2",
+              "wordBank": [
+                "cette",
+                "parti",
+                "Il",
+                "opportunité.",
+                "tirer",
+                "de",
+                "faut"
+              ],
+              "acceptedAnswers": [
+                "Il faut tirer parti de cette opportunité."
+              ],
+              "naturalAnswer": "Il faut tirer parti de cette opportunité.",
+              "conciseExplanationId": "\"Tirer parti de...\" jauh lebih elegan daripada sekadar \"utiliser\" dalam konteks strategi B2."
+            },
+            {
+              "id": "fr-u4-l5-c5",
+              "kind": "type",
+              "promptId": "Ketik kata kerja bahasa Prancis untuk \"Memutuskan secara tegas\".",
+              "contextSnippet": "Il est temps de _____ sur ce sujet.",
+              "hint": "Pelafalan: trang-she",
+              "targetVocabId": "fr-u4-l5-v3",
+              "acceptedAnswers": [
+                "trancher",
+                "Trancher"
+              ],
+              "naturalAnswer": "trancher",
+              "conciseExplanationId": "Sempurna! \"Trancher\" sangat ringkas dan berwibawa dalam bahasa rapat maupun media Prancis."
+            }
+          ]
+        },
+        {
+          "id": "fr-u4-boss",
+          "unitId": "fr-u4",
+          "language": "fr",
+          "order": 6,
           "title": "Boss Review: Unit 5: Negosiasi, Argumen & Idiom Mahir",
           "topicNote": "Ujian gabungan seluruh frasa inti pada unit ini",
           "culturalTip": "Selesaikan Boss Review untuk mengunci ingatan jangka panjang!",
@@ -3056,7 +4945,7 @@
           "newVocab": [],
           "challenges": [
             {
-              "id": "fr-u4-l4-c1",
+              "id": "fr-u4-boss-c1",
               "kind": "boss-review",
               "promptId": "Dalam situasi nyata, ungkapan mana yang berarti \"Di satu sisi ... di sisi lain\"?",
               "targetVocabId": "fr-v-dune-part",
@@ -3074,7 +4963,7 @@
               "sourceLessonTitle": "Unit 5: Negosiasi, Argumen & Idiom Mahir"
             },
             {
-              "id": "fr-u4-l4-c2",
+              "id": "fr-u4-boss-c2",
               "kind": "spot-mistake",
               "promptId": "Pilih kalimat yang paling tepat dan alami untuk: \"Sangat penting menemukan titik temu.\"",
               "targetVocabId": "fr-v-terrain-entente",
@@ -3092,7 +4981,7 @@
               "sourceLessonTitle": "Unit 5: Negosiasi, Argumen & Idiom Mahir"
             },
             {
-              "id": "fr-u4-l4-c3",
+              "id": "fr-u4-boss-c3",
               "kind": "type",
               "promptId": "Ketik ungkapan target untuk: \"mulai lagi dari nol\"",
               "contextSnippet": "_____ (mulai lagi dari nol)",
