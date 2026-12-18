@@ -2,6 +2,7 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { getAllVocabForLanguage, getVocabMap, LANGUAGE_PACKS } from '../data';
 import { getOptionArtwork } from '../lib/artwork';
 import { evaluateAnswer } from '../lib/evaluate';
+import { getTutorMediaPhotoUrl } from '../lib/figmaAssets';
 import {
   playCorrectChime,
   playTapPop,
@@ -27,6 +28,7 @@ import {
   CloseMarkIcon,
   HeartIcon,
   MicIcon,
+  PlayTriangleIcon,
   RepeatCycleIcon,
   SpeakerIcon
 } from './Icons';
@@ -737,6 +739,43 @@ export function SessionRunner({
               melihat petunjuk konteks sebelum membuka artinya.
             </p>
 
+            {/* Figma Lesson Media Card with Tutor Photo + Crisp Blue Audio Bar */}
+            <div className="figma-media-card">
+              <img
+                src={getTutorMediaPhotoUrl(lesson.order)}
+                alt={`Tutor membacakan dialog ${lesson.passageTitle}`}
+                width={640}
+                height={360}
+                fetchPriority="high"
+                className="figma-media-photo"
+              />
+              <div className="figma-media-bar">
+                <button
+                  type="button"
+                  className="figma-media-play-btn"
+                  aria-label={isSpeaking ? 'Audio sedang diputar' : 'Putar seluruh dialog'}
+                  onClick={playWholePassage}
+                >
+                  <PlayTriangleIcon size={20} />
+                </button>
+                <div className="figma-media-track" aria-hidden="true">
+                  <span
+                    className={`figma-media-thumb${isSpeaking ? ' is-playing' : ''}`}
+                  />
+                </div>
+                <button
+                  type="button"
+                  className="figma-media-speed-btn"
+                  onClick={() => {
+                    playTapPop();
+                    setSpeechRate((r) => (r < 0.85 ? 0.96 : 0.72));
+                  }}
+                >
+                  {speechRate < 0.85 ? '0.72x' : '1.0x'}
+                </button>
+              </div>
+            </div>
+
             <div className="dialogue-list">
               {lesson.lines.map((line, index) => {
                 const isSecondSpeaker = index % 2 === 1 && lesson.passageType === 'dialog';
@@ -987,25 +1026,39 @@ export function SessionRunner({
               </div>
             )}
 
-            {/* TYPE B: LISTENING DRILL (Audio-first Duolingo/Busuu style) */}
+            {/* TYPE B: LISTENING DRILL (Figma Tutor Media Card + Blue Audio Bar) */}
             {currentChallenge.kind === 'listen' && currentChallenge.audioText && (
               <>
-                <div className="listen-player-box">
-                  <button
-                    type="button"
-                    className="listen-big-btn"
-                    onClick={() => playAudio(currentChallenge.audioText!, 0.96)}
-                  >
-                    <SpeakerIcon size={26} />
-                    <span>{isSpeaking ? 'Memutar audio...' : 'Putar Suara (Normal)'}</span>
-                  </button>
-                  <button
-                    type="button"
-                    className="btn-secondary"
-                    onClick={() => playAudio(currentChallenge.audioText!, 0.68)}
-                  >
-                    Putar Lambat (0.68x)
-                  </button>
+                <div className="figma-media-card is-compact">
+                  <img
+                    src={getTutorMediaPhotoUrl((lesson?.order ?? 1) + 1)}
+                    alt="Tutor membacakan kalimat latihan dengar"
+                    width={640}
+                    height={320}
+                    className="figma-media-photo"
+                  />
+                  <div className="figma-media-bar">
+                    <button
+                      type="button"
+                      className="figma-media-play-btn"
+                      aria-label="Putar suara kecepatan normal"
+                      onClick={() => playAudio(currentChallenge.audioText!, 0.96)}
+                    >
+                      <PlayTriangleIcon size={20} />
+                    </button>
+                    <div className="figma-media-track" aria-hidden="true">
+                      <span
+                        className={`figma-media-thumb${isSpeaking ? ' is-playing' : ''}`}
+                      />
+                    </div>
+                    <button
+                      type="button"
+                      className="figma-media-speed-btn"
+                      onClick={() => playAudio(currentChallenge.audioText!, 0.68)}
+                    >
+                      Lambat 0.68x
+                    </button>
+                  </div>
                 </div>
 
                 {currentChallenge.options && (

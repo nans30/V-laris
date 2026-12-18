@@ -1,12 +1,11 @@
 import { useMemo, useState } from 'react';
 import { LANGUAGE_LIST, LANGUAGE_PACKS } from '../data';
-import { getLessonArtwork } from '../lib/artwork';
+import { getChapterTestPhotoUrl, getLessonPhotoUrl } from '../lib/figmaAssets';
 import { playTapPop } from '../lib/soundFx';
 import { computeLevel } from '../lib/storage';
 import type { CefrLevel, LanguageCode, Lesson, UserState } from '../types/curriculum';
 import { GuidebookModal } from './GuidebookModal';
 import { BookmarkIcon, CheckMarkIcon, RepeatCycleIcon } from './Icons';
-import { TopicArtwork } from './Illustrations';
 
 interface LearningPathProps {
   userState: UserState;
@@ -244,7 +243,15 @@ export function LearningPath({
                       }`}
                     >
                       <div className="figma-lesson-thumb-inner">
-                        <TopicArtwork id={getLessonArtwork(lesson.id)} size={40} />
+                        <img
+                          src={getLessonPhotoUrl(lesson.id)}
+                          alt=""
+                          width={56}
+                          height={56}
+                          fetchPriority={idx === 0 ? 'high' : undefined}
+                          loading={idx === 0 ? undefined : 'lazy'}
+                          className="figma-thumb-photo"
+                        />
                       </div>
                       {isCompleted && (
                         <span className="figma-thumb-check" aria-hidden="true">
@@ -297,7 +304,14 @@ export function LearningPath({
               <div className="figma-lesson-card-left">
                 <div className="figma-test-thumb">
                   <div className="figma-lesson-thumb-inner">
-                    <TopicArtwork id="book" size={38} />
+                    <img
+                      src={getChapterTestPhotoUrl(activeUnit.order)}
+                      alt=""
+                      width={56}
+                      height={56}
+                      loading="lazy"
+                      className="figma-thumb-photo"
+                    />
                   </div>
                 </div>
                 <div className="figma-lesson-text">

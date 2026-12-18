@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react';
 import { getAllLessonsForLanguage, LANGUAGE_PACKS } from '../data';
-import { getLessonArtwork } from '../lib/artwork';
+import { getVocabPhotoUrl } from '../lib/figmaAssets';
 import { playTapPop } from '../lib/soundFx';
 import { speakText } from '../lib/speech';
 import type { LanguageCode, SrsRecord } from '../types/curriculum';
@@ -11,7 +11,6 @@ import {
   CircleXIcon,
   SpeakerIcon
 } from './Icons';
-import { TopicArtwork } from './Illustrations';
 
 interface GlossaryViewProps {
   language: LanguageCode;
@@ -209,13 +208,20 @@ export function GlossaryView({
             </section>
           ) : (
             <div className="figma-vocab-list">
-              {filteredItems.map(({ vocab, lessonId, status }) => (
+              {filteredItems.map(({ vocab, status }, idx) => (
                 <article
                   key={vocab.id}
                   className={`figma-vocab-card${status === 'due' ? ' is-highlighted' : ''}`}
                 >
                   <div className="figma-vocab-thumb">
-                    <TopicArtwork id={getLessonArtwork(lessonId)} size={34} />
+                    <img
+                      src={getVocabPhotoUrl(idx)}
+                      alt=""
+                      width={52}
+                      height={52}
+                      loading="lazy"
+                      className="figma-thumb-photo"
+                    />
                   </div>
                   <div className="figma-vocab-body">
                     <div className="figma-vocab-top">
