@@ -2948,3 +2948,155 @@
   font-size: 0.88rem;
   line-height: 1.45;
 }
+
+/* === Adaptive Placement Test & Onboarding Banner === */
+.figma-dropdown-divider {
+  height: 1px;
+  margin: 4px 6px;
+  background-color: var(--border-hairline);
+}
+
+.figma-dropdown-item.is-accent {
+  color: var(--brand-tint-ink);
+  font-weight: 600;
+}
+
+.figma-dropdown-badge.is-accent {
+  background-color: var(--brand);
+  color: var(--brand-on);
+}
+
+.figma-placement-banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 16px;
+  margin-bottom: 20px;
+  border-radius: var(--radius-sm);
+  background-color: var(--brand-tint);
+  color: var(--brand-tint-ink);
+}
+
+.figma-placement-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  flex: 1;
+  min-width: 200px;
+}
+
+.figma-placement-copy strong {
+  font-size: 0.94rem;
+  font-weight: 600;
+}
+
+.figma-placement-copy span {
+  font-size: 0.82rem;
+  color: var(--ink-muted);
+}
+
+.placement-info-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.placement-info-item {
+  padding: 12px 14px;
+  border-radius: var(--radius-sm);
+  background-color: var(--bg-subtle);
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.placement-info-item strong {
+  font-size: 0.92rem;
+  font-weight: 600;
+}
+
+.placement-info-item span {
+  font-size: 0.84rem;
+  color: var(--ink-muted);
+}
+
+.placement-cefr-badge {
+  width: 84px;
+  height: 84px;
+  border-radius: var(--radius-md);
+  background-color: var(--brand);
+  color: var(--brand-on);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  box-shadow: var(--shadow-subtle);
+}
+
+.placement-cefr-badge span {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  opacity: 0.9;
+}
+
+.placement-cefr-badge strong {
+  font-size: 1.55rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.placement-trail-grid {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(92px, 1fr));
+  gap: 8px;
+}
+
+.placement-trail-pill {
+  padding: 10px 8px;
+  border-radius: var(--radius-sm);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  font-size: 0.78rem;
+  text-align: center;
+}
+
+.placement-trail-pill.is-pass {
+  background-color: var(--success-tint);
+  color: var(--success-tint-ink);
+}
+
+.placement-trail-pill.is-miss {
+  background-color: var(--bg-subtle);
+  color: var(--ink-muted);
+}
+
+.placement-trail-pill strong {
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+.placement-unlock-option {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: var(--radius-sm);
+  background-color: var(--bg-subtle);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.88rem;
+  cursor: pointer;
+}
+
+.placement-unlock-option input[type='checkbox'] {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--brand);
+  flex-shrink: 0;
+}

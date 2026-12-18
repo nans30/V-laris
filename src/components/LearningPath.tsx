@@ -20,6 +20,7 @@ interface LearningPathProps {
   onSelectLanguage: (code: LanguageCode) => void;
   onChangePreferredLevel: (level: CefrLevel) => void;
   onStartLesson: (lesson: Lesson) => void;
+  onOpenPlacement: () => void;
   onOpenReview: () => void;
   onOpenSettings: () => void;
   onSpeechError: (msg: string) => void;
@@ -39,6 +40,7 @@ export function LearningPath({
   onSelectLanguage,
   onChangePreferredLevel,
   onStartLesson,
+  onOpenPlacement,
   onOpenReview,
   onOpenSettings,
   onSpeechError
@@ -206,6 +208,19 @@ export function LearningPath({
                     </button>
                   );
                 })}
+                <div className="figma-dropdown-divider" role="separator" />
+                <button
+                  type="button"
+                  className="figma-dropdown-item is-accent"
+                  onClick={() => {
+                    playTapPop();
+                    setLevelMenuOpen(false);
+                    onOpenPlacement();
+                  }}
+                >
+                  <span className="figma-dropdown-badge is-accent">Tes</span>
+                  <span>Tes Penempatan (2 mnt)</span>
+                </button>
               </div>
             )}
           </div>
@@ -246,6 +261,26 @@ export function LearningPath({
           </div>
         </div>
       </header>
+
+      {/* Clean Placement Test Onboarding Banner (shown before first completed lesson in this language) */}
+      {completedInLang === 0 && (
+        <div className="figma-placement-banner" role="region" aria-label="Tes Penempatan 2 menit">
+          <div className="figma-placement-copy">
+            <strong>Sudah punya dasar {pack.nameId}?</strong>
+            <span>Ikuti Tes Penempatan 2 menit untuk langsung ke level CEFR yang pas.</span>
+          </div>
+          <button
+            type="button"
+            className="btn-primary"
+            onClick={() => {
+              playTapPop();
+              onOpenPlacement();
+            }}
+          >
+            Mulai Tes
+          </button>
+        </div>
+      )}
 
       {/* Clean SRS Due Card (replaces Figma promo card with real learning utility) */}
       {dueReviewCount > 0 && (

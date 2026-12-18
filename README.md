@@ -15,6 +15,7 @@ Aplikasi web belajar bahasa multi-bahasa (PWA) untuk Bahasa Inggris, Jerman, Pra
    - **Sisipan Ulangan Memori (SRS):** Kata yang pernah keliru otomatis muncul kembali di sesi berikutnya dan di tab **Ulangi** dengan interval bertahap (1, 3, 7, 14, 30 hari).
 4. **Tahap 4: Latihan Bicara (Speak This Sentence):** Waveform suara animasi + Web Speech Recognition untuk menyorot kata yang cocok saat diucapkan, dilengkapi opsi lewati tanpa mikrofon.
 5. **Umpan Balik Ringkas & Panduan Unit:** Penjelasan kesalahan 1-2 kalimat beserta versi alami penutur asli, serta modal **Panduan Unit** (pola inti, catatan budaya, **Jebakan Umum**, dan frasa kunci ber-audio) di setiap unit.
+6. **Tes Penempatan Adaptif (2 Menit):** Kuis diagnostik 5 soal adaptif (`A1.1` sampai `B2`) yang tersedia di banner awal dan dropdown level CEFR, dilengkapi tombol *Belum tahu (Lewati)*, pelacakan lintasan level, bonus `+30 XP`, dan opsi lompat langsung ke bab rekomendasi.
 
 ## Cakupan Kurikulum CEFR v3 (5 Section, 20 Unit, 120 Pelajaran, 300 Ungkapan, 555 Latihan)
 

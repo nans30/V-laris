@@ -317,3 +317,43 @@ export function updatePreferredLevel(
     }
   };
 }
+
+export function applyPlacementCompletion(
+  state: UserState,
+  language: LanguageCode,
+  recommendedLevel: CefrLevel,
+  earnedXp: number,
+  unlockLessonIds: string[]
+): UserState {
+  const today = getTodayKey();
+  const yesterday = getYesterdayKey();
+  const prevLang = state.languages[language];
+  const completedSet = new Set(prevLang.completedLessonIds);
+  for (const id of unlockLessonIds) {
+    completedSet.add(id);
+  }
+
+  let nextStreak = state.streakDays;
+  if (state.lastActiveDate !== today) {
+    nextStreak = state.lastActiveDate === yesterday ? state.streakDays + 1 : 1;
+  }
+
+  const nextTodayXp = state.todayDate === today ? state.todayXp + earnedXp : earnedXp;
+
+  return {
+    ...state,
+    todayDate: today,
+    todayXp: nextTodayXp,
+    streakDays: nextStreak,
+    lastActiveDate: today,
+    languages: {
+      ...state.languages,
+      [language]: {
+        ...prevLang,
+        xp: prevLang.xp + earnedXp,
+        preferredLevel: recommendedLevel,
+        completedLessonIds: Array.from(completedSet)
+      }
+    }
+  };
+}

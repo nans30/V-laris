@@ -3,9 +3,12 @@ import { AppShell, type NavTab } from './components/AppShell';
 import { GlossaryView } from './components/GlossaryView';
 import { GoalModal } from './components/GoalModal';
 import { LearningPath } from './components/LearningPath';
+import { PlacementTest } from './components/PlacementTest';
 import { ReviewQueue } from './components/ReviewQueue';
 import { SessionRunner } from './components/SessionRunner';
+import { getLessonIdsBelowLevel } from './lib/placement';
 import {
+  applyPlacementCompletion,
   applySessionCompletion,
   clearUserState,
   getDueSrsRecords,
@@ -31,6 +34,7 @@ export function App() {
     mode: 'lesson' | 'srs';
     lesson: Lesson | null;
   } | null>(null);
+  const [placementOpen, setPlacementOpen] = useState(false);
   const [settingsOpen, setSettingsOpen] = useState(false);
 
   const [installEvent, setInstallEvent] = useState<BeforeInstallPromptEvent | null>(null);
@@ -109,11 +113,47 @@ export function App() {
     );
   }
 
+  function handlePlacementFinish(result: {
+    recommendedLevel: CefrLevel;
+    recommendedUnitId: string;
+    unlockBelowLevel: boolean;
+    earnedXp: number;
+  }) {
+    const unlockIds = result.unlockBelowLevel
+      ? getLessonIdsBelowLevel(userState.activeLanguage, result.recommendedLevel)
+      : [];
+    commitState((prev) =>
+      applyPlacementCompletion(
+        prev,
+        prev.activeLanguage,
+        result.recommendedLevel,
+        result.earnedXp,
+        unlockIds
+      )
+    );
+    setPlacementOpen(false);
+    setActiveTab('learn');
+    window.setTimeout(() => {
+      const el = document.getElementById(`chapter-${result.recommendedUnitId}`);
+      el?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }, 80);
+  }
+
   async function handleInstallPwa() {
     if (!installEvent) return;
     await installEvent.prompt();
     await installEvent.userChoice;
     setInstallEvent(null);
+  }
+
+  if (placementOpen) {
+    return (
+      <PlacementTest
+        language={userState.activeLanguage}
+        onFinish={handlePlacementFinish}
+        onExit={() => setPlacementOpen(false)}
+      />
+    );
   }
 
   if (activeSession) {
@@ -174,6 +214,7 @@ export function App() {
           onSelectLanguage={handleSelectLanguage}
           onChangePreferredLevel={handleChangePreferredLevel}
           onStartLesson={(lesson) => setActiveSession({ mode: 'lesson', lesson })}
+          onOpenPlacement={() => setPlacementOpen(true)}
           onOpenReview={() => setActiveTab('review')}
           onOpenSettings={() => setSettingsOpen(true)}
           onSpeechError={setSpeechToast}
