@@ -7,7 +7,13 @@ const LESSON_PHOTO_MAP: Record<string, string> = {
   'u1-l3': '/assets/figma/lesson-travel-2.png',
   'u2-l1': '/assets/figma/lesson-travel-4.png',
   'u2-l2': '/assets/figma/lesson-travel-3.png',
-  'u2-l3': '/assets/figma/lesson-friend-5.png'
+  'u2-l3': '/assets/figma/lesson-friend-5.png',
+  'u3-l1': '/assets/figma/lesson-travel-1.png',
+  'u3-l2': '/assets/figma/lesson-friend-1.png',
+  'u3-l3': '/assets/figma/lesson-travel-5.png',
+  'u4-l1': '/assets/figma/lesson-travel-2.png',
+  'u4-l2': '/assets/figma/lesson-friend-3.png',
+  'u4-l3': '/assets/figma/lesson-travel-4.png'
 };
 
 const VOCAB_PHOTOS = [

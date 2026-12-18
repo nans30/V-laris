@@ -57,7 +57,9 @@ export interface LoadStateResult {
 }
 
 function normalizeLevel(raw: unknown): CefrLevel {
-  if (raw === 'A1.1' || raw === 'A1.2' || raw === 'A2') return raw;
+  if (raw === 'A1.1' || raw === 'A1.2' || raw === 'A2' || raw === 'B1' || raw === 'B2') {
+    return raw;
+  }
   return 'A1.1';
 }
 

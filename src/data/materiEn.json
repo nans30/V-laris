@@ -1,0 +1,3224 @@
+{
+  "code": "en",
+  "nameId": "Bahasa Inggris",
+  "nativeName": "English",
+  "speechLocale": "en-US",
+  "diacritics": [],
+  "tagline": "Dari sapaan pertama hingga diskusi percaya diri ala penutur asli.",
+  "units": [
+    {
+      "id": "en-u0",
+      "language": "en",
+      "level": "A1.1",
+      "section": {
+        "id": "rookie",
+        "order": 1,
+        "title": "Section 1: Rookie",
+        "subtitleId": "Fondasi pemula: sapaan, perkenalan, dan kata sopan sehari-hari.",
+        "cefrRange": "A1 Awal"
+      },
+      "order": 1,
+      "title": "Unit 1: Sapaan Pertama & Kata Sopan",
+      "description": "Mulai dari nol: menyapa, memperkenalkan nama, mengucapkan terima kasih, dan menanyakan kabar.",
+      "guidebook": {
+        "grammarFocus": "Gunakan \"I am\" (disingkat \"I'm\") untuk menyebut nama, asal, atau perasaanmu. Untuk bertanya kepada orang lain, cukup balik urutannya menjadi \"Are you...?\".",
+        "culturalNote": "Penutur bahasa Inggris sering menyapa \"How are you?\" sebagai sapaan ramah, bukan pertanyaan medis mendalam. Jawaban singkat seperti \"I am good, thanks!\" sudah paling alami.",
+        "commonTraps": [
+          {
+            "wrong": "I am from Jakarta, nice to meet you. -> Sorry, is this seat free?",
+            "right": "Excuse me, is this seat free?",
+            "noteId": "Pakai 'Excuse me' untuk permisi atau menyapa orang asing, bukan 'Sorry' (yang dipakai saat berbuat salah)."
+          },
+          {
+            "wrong": "My name Budi.",
+            "right": "My name is Budi.",
+            "noteId": "Bahasa Inggris wajib menyertakan kata kerja bantu 'is' setelah 'My name'."
+          }
+        ],
+        "keyPhrases": [
+          {
+            "phrase": "Hello, my name is...",
+            "meaningId": "Halo, nama saya..."
+          },
+          {
+            "phrase": "Nice to meet you",
+            "meaningId": "Senang berkenalan denganmu"
+          },
+          {
+            "phrase": "Excuse me, thank you",
+            "meaningId": "Permisi, terima kasih"
+          },
+          {
+            "phrase": "How are you doing?",
+            "meaningId": "Apa kabarmu?"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "id": "en-u0-l1",
+          "unitId": "en-u0",
+          "language": "en",
+          "order": 1,
+          "title": "Halo & Nama Saya",
+          "topicNote": "Menyapa dan mengenalkan diri dalam 10 detik",
+          "culturalTip": "Di situasi santai maupun kerja, \"Hi\" dan \"Hello\" sama-sama sopan. Tambahkan \"Nice to meet you\" saat baru pertama kali bertemu.",
+          "estimatedMinutes": 4,
+          "xpReward": 40,
+          "passageTitle": "Pertemuan pertama di kelas bahasa",
+          "passageType": "dialog",
+          "lines": [
+            {
+              "speaker": "Emma",
+              "text": "Hello! My name is Emma.",
+              "translationId": "Halo! Nama saya Emma.",
+              "highlightTerms": [
+                "My name is"
+              ]
+            },
+            {
+              "speaker": "Budi",
+              "text": "Hi Emma! I am Budi. Nice to meet you.",
+              "translationId": "Hai Emma! Saya Budi. Senang berkenalan denganmu.",
+              "highlightTerms": [
+                "I am",
+                "Nice to meet you"
+              ]
+            },
+            {
+              "speaker": "Emma",
+              "text": "Nice to meet you too, Budi!",
+              "translationId": "Senang berkenalan denganmu juga, Budi!",
+              "highlightTerms": []
+            }
+          ],
+          "newVocab": [
+            {
+              "id": "en-v-my-name-is",
+              "language": "en",
+              "term": "My name is",
+              "pronunciation": "mai neim iz",
+              "contextClue": "Diucapkan Emma tepat sebelum menyebut namanya sendiri.",
+              "meaningId": "Nama saya adalah",
+              "exampleSentence": "Hello, my name is Rina.",
+              "exampleTranslationId": "Halo, nama saya Rina.",
+              "unitId": "en-u0",
+              "lessonId": "en-u0-l1"
+            },
+            {
+              "id": "en-v-i-am",
+              "language": "en",
+              "term": "I am",
+              "pronunciation": "ai em",
+              "contextClue": "Cara lebih singkat dari \"My name is\" saat memperkenalkan diri.",
+              "meaningId": "Saya adalah / Saya",
+              "exampleSentence": "Hi, I am Andi from Jakarta.",
+              "exampleTranslationId": "Hai, saya Andi dari Jakarta.",
+              "unitId": "en-u0",
+              "lessonId": "en-u0-l1"
+            },
+            {
+              "id": "en-v-nice-to-meet",
+              "language": "en",
+              "term": "Nice to meet you",
+              "pronunciation": "nais tu mit yu",
+              "contextClue": "Ucapan ramah setelah seseorang menyebutkan namanya untuk pertama kali.",
+              "meaningId": "Senang berkenalan denganmu",
+              "exampleSentence": "Nice to meet you, Emma!",
+              "exampleTranslationId": "Senang berkenalan denganmu, Emma!",
+              "unitId": "en-u0",
+              "lessonId": "en-u0-l1"
+            }
+          ],
+          "challenges": [
+            {
+              "id": "en-u0-l1-c1",
+              "kind": "mcq",
+              "promptId": "Jika seseorang baru memperkenalkan diri, apa arti balasan \"Nice to meet you\"?",
+              "contextSnippet": "Budi: Hi Emma! I am Budi. Nice to meet you.",
+              "hint": "Ingat kata 'meet' artinya bertemu.",
+              "targetVocabId": "en-v-nice-to-meet",
+              "options": [
+                "Senang berkenalan denganmu",
+                "Senang melihatmu lagi",
+                "Sampai jumpa besok",
+                "Terima kasih sudah datang"
+              ],
+              "acceptedAnswers": [
+                "Senang berkenalan denganmu"
+              ],
+              "naturalAnswer": "Senang berkenalan denganmu",
+              "conciseExplanationId": "\"Nice to meet you\" dipakai khusus saat baru pertama kali bertemu; kalau sudah pernah bertemu, pakainya \"Nice to see you again\"."
+            },
+            {
+              "id": "en-u0-l1-c2",
+              "kind": "match",
+              "promptId": "Pasangkan ungkapan bahasa Inggris dengan artinya.",
+              "targetVocabId": "en-v-my-name-is",
+              "matchPairs": [
+                {
+                  "id": "p1",
+                  "left": "My name is",
+                  "right": "Nama saya adalah"
+                },
+                {
+                  "id": "p2",
+                  "left": "I am",
+                  "right": "Saya adalah"
+                },
+                {
+                  "id": "p3",
+                  "left": "Nice to meet you",
+                  "right": "Senang berkenalan denganmu"
+                }
+              ],
+              "acceptedAnswers": [
+                "My name is=Nama saya adalah;I am=Saya adalah;Nice to meet you=Senang berkenalan denganmu"
+              ],
+              "naturalAnswer": "Semua pasangan cocok",
+              "conciseExplanationId": "Tiga frasa ini adalah paket inti untuk perkenalan 10 detik pertama."
+            },
+            {
+              "id": "en-u0-l1-c3",
+              "kind": "build",
+              "promptId": "Susun perkenalan sederhana: \"Halo, nama saya Budi.\"",
+              "hint": "Jangan lupa kata kerja 'is' setelah 'my name'.",
+              "targetVocabId": "en-v-my-name-is",
+              "wordBank": [
+                "Hello,",
+                "my",
+                "name",
+                "is",
+                "Budi.",
+                "are",
+                "you"
+              ],
+              "acceptedAnswers": [
+                "Hello, my name is Budi.",
+                "Hello my name is Budi"
+              ],
+              "naturalAnswer": "Hello, my name is Budi.",
+              "conciseExplanationId": "Gunakan \"is\" setelah \"my name\" karena subjeknya tunggal."
+            },
+            {
+              "id": "en-u0-l1-c4",
+              "kind": "listen",
+              "promptId": "Dengarkan audio lalu pilih kalimat yang diucapkan.",
+              "audioText": "Hi Emma! I am Budi. Nice to meet you.",
+              "targetVocabId": "en-v-i-am",
+              "options": [
+                "Hi Emma! I am Budi. Nice to meet you.",
+                "Hi Emma! My name is Rudi. Nice to see you.",
+                "Hello Anna! I am Budi. See you soon."
+              ],
+              "acceptedAnswers": [
+                "Hi Emma! I am Budi. Nice to meet you."
+              ],
+              "naturalAnswer": "Hi Emma! I am Budi. Nice to meet you.",
+              "conciseExplanationId": "Perhatikan bunyi 'I am' (ai em) dan 'meet' (mit)."
+            },
+            {
+              "id": "en-u0-l1-c5",
+              "kind": "type",
+              "promptId": "Lengkapi perkenalan singkat: \"Saya Rina.\" (ketik 2 kata bahasa Inggris).",
+              "contextSnippet": "Hi! _____ Rina.",
+              "hint": "Bisa ditulis lengkap atau disingkat dengan apostrof.",
+              "targetVocabId": "en-v-i-am",
+              "acceptedAnswers": [
+                "I am",
+                "i am",
+                "I'm",
+                "i'm"
+              ],
+              "naturalAnswer": "I am",
+              "conciseExplanationId": "Baik \"I am\" maupun bentuk singkatnya \"I'm\" sama-sama alami saat memperkenalkan diri."
+            }
+          ]
+        },
+        {
+          "id": "en-u0-l2",
+          "unitId": "en-u0",
+          "language": "en",
+          "order": 2,
+          "title": "Kata Ajaib & Sopan Santun",
+          "topicNote": "Permisi, tolong, terima kasih, dan sama-sama",
+          "culturalTip": "Menambahkan \"please\" di akhir permintaan dan \"Excuse me\" sebelum menyapa orang asing membuat bahasa Inggrismu langsung terdengar ramah.",
+          "estimatedMinutes": 4,
+          "xpReward": 40,
+          "passageTitle": "Menjatuhkan pena di perpustakaan",
+          "passageType": "dialog",
+          "lines": [
+            {
+              "speaker": "Sari",
+              "text": "Excuse me, you dropped your pen.",
+              "translationId": "Permisi, pena Anda terjatuh.",
+              "highlightTerms": [
+                "Excuse me"
+              ]
+            },
+            {
+              "speaker": "Noah",
+              "text": "Oh, thank you so much!",
+              "translationId": "Oh, terima kasih banyak!",
+              "highlightTerms": [
+                "thank you so much"
+              ]
+            },
+            {
+              "speaker": "Sari",
+              "text": "You are welcome!",
+              "translationId": "Sama-sama!",
+              "highlightTerms": [
+                "You are welcome"
+              ]
+            }
+          ],
+          "newVocab": [
+            {
+              "id": "en-v-excuse-me",
+              "language": "en",
+              "term": "Excuse me",
+              "pronunciation": "eks-kyuz mi",
+              "contextClue": "Diucapkan Sari untuk menarik perhatian Noah dengan sopan.",
+              "meaningId": "Permisi / maaf mengganggu",
+              "exampleSentence": "Excuse me, is this seat free?",
+              "exampleTranslationId": "Permisi, apakah kursi ini kosong?",
+              "unitId": "en-u0",
+              "lessonId": "en-u0-l2"
+            },
+            {
+              "id": "en-v-thank-you-much",
+              "language": "en",
+              "term": "thank you so much",
+              "pronunciation": "thengk yu sou mach",
+              "contextClue": "Balasan hangat Noah setelah dibantu mengambilkan pena.",
+              "meaningId": "terima kasih banyak",
+              "exampleSentence": "Thank you so much for your help!",
+              "exampleTranslationId": "Terima kasih banyak atas bantuanmu!",
+              "unitId": "en-u0",
+              "lessonId": "en-u0-l2"
+            },
+            {
+              "id": "en-v-welcome",
+              "language": "en",
+              "term": "You are welcome",
+              "pronunciation": "yu ar wel-kam",
+              "contextClue": "Jawaban standar setelah seseorang mengucapkan terima kasih.",
+              "meaningId": "Sama-sama",
+              "exampleSentence": "You are welcome, anytime!",
+              "exampleTranslationId": "Sama-sama, kapan saja!",
+              "unitId": "en-u0",
+              "lessonId": "en-u0-l2"
+            }
+          ],
+          "challenges": [
+            {
+              "id": "en-u0-l2-c1",
+              "kind": "mcq",
+              "promptId": "Kapan kamu memakai ungkapan \"Excuse me\"?",
+              "contextSnippet": "Sari: Excuse me, you dropped your pen.",
+              "hint": "Bedakan antara permisi sopan vs meminta maaf karena salah.",
+              "targetVocabId": "en-v-excuse-me",
+              "options": [
+                "Saat permisi menyapa atau meminta izin lewat dengan sopan",
+                "Saat meminta maaf karena datang terlambat ke rapat",
+                "Saat membalas ucapan terima kasih",
+                "Saat berpamitan pulang"
+              ],
+              "acceptedAnswers": [
+                "Saat permisi menyapa atau meminta izin lewat dengan sopan"
+              ],
+              "naturalAnswer": "Saat permisi menyapa atau meminta izin lewat dengan sopan",
+              "conciseExplanationId": "Gunakan \"Excuse me\" sebelum bertanya ke orang asing, bukan \"Sorry\"."
+            },
+            {
+              "id": "en-u0-l2-c2",
+              "kind": "fill-blank",
+              "promptId": "Pilih kata yang tepat untuk melengkapi kalimat sopan ini.",
+              "contextSnippet": "_____, is this seat free?",
+              "targetVocabId": "en-v-excuse-me",
+              "options": [
+                "Excuse me",
+                "Welcome",
+                "Thank you",
+                "Nice to meet you"
+              ],
+              "acceptedAnswers": [
+                "Excuse me"
+              ],
+              "naturalAnswer": "Excuse me",
+              "conciseExplanationId": "\"Excuse me\" adalah pembuka paling alami sebelum bertanya kepada orang yang belum kita kenal."
+            },
+            {
+              "id": "en-u0-l2-c3",
+              "kind": "build",
+              "promptId": "Susun balasan sopan: \"Terima kasih banyak!\"",
+              "targetVocabId": "en-v-thank-you-much",
+              "wordBank": [
+                "Thank",
+                "you",
+                "so",
+                "much!",
+                "very",
+                "welcome"
+              ],
+              "acceptedAnswers": [
+                "Thank you so much!",
+                "Thank you so much"
+              ],
+              "naturalAnswer": "Thank you so much!",
+              "conciseExplanationId": "Gunakan \"so much\" (bukan \"very much\" di posisi ini) agar ucapan terima kasih terasa hangat dan alami."
+            },
+            {
+              "id": "en-u0-l2-c4",
+              "kind": "spot-mistake",
+              "promptId": "Temukan perbaikan yang tepat untuk balasan berikut: Noah bilang 'Thank you!', lalu Sari menjawab 'Your welcome!'",
+              "contextSnippet": "Sari: Your welcome!",
+              "hint": "Perhatikan beda 'Your' (milikmu) dan 'You're / You are' (kamu adalah).",
+              "targetVocabId": "en-v-welcome",
+              "options": [
+                "You are welcome! (atau You're welcome!)",
+                "You welcome!",
+                "Welcome you!",
+                "My welcome!"
+              ],
+              "acceptedAnswers": [
+                "You are welcome! (atau You're welcome!)"
+              ],
+              "naturalAnswer": "You are welcome! (atau You're welcome!)",
+              "conciseExplanationId": "Kesalahan ejaan paling umum: \"You're\" adalah singkatan \"You are\", bukan \"Your\"."
+            },
+            {
+              "id": "en-u0-l2-c5",
+              "kind": "type",
+              "promptId": "Ketik balasan \"Sama-sama\" dalam bahasa Inggris (3 kata).",
+              "contextSnippet": "Noah: Thank you! / Sari: _____!",
+              "targetVocabId": "en-v-welcome",
+              "acceptedAnswers": [
+                "You are welcome",
+                "You're welcome",
+                "you are welcome",
+                "you're welcome"
+              ],
+              "naturalAnswer": "You are welcome",
+              "conciseExplanationId": "Dalam percakapan cepat, \"You are welcome\" sering disingkat menjadi \"You're welcome\"."
+            }
+          ]
+        },
+        {
+          "id": "en-u0-l3",
+          "unitId": "en-u0",
+          "language": "en",
+          "order": 3,
+          "title": "Kabar & Asal Kota",
+          "topicNote": "Menanyakan kabar dan menyebut dari mana kamu berasal",
+          "culturalTip": "Tambahkan \"and you?\" setelah menjawab kabarmu supaya obrolan terus mengalir alami.",
+          "estimatedMinutes": 4,
+          "xpReward": 45,
+          "passageTitle": "Obrolan ringan di lobi",
+          "passageType": "dialog",
+          "lines": [
+            {
+              "speaker": "Liam",
+              "text": "Good morning! How are you today?",
+              "translationId": "Selamat pagi! Apa kabarmu hari ini?",
+              "highlightTerms": [
+                "How are you"
+              ]
+            },
+            {
+              "speaker": "Dewi",
+              "text": "I am great, thanks! Where are you from?",
+              "translationId": "Saya baik sekali, terima kasih! Kamu berasal dari mana?",
+              "highlightTerms": [
+                "Where are you from"
+              ]
+            },
+            {
+              "speaker": "Liam",
+              "text": "I am from London. I speak a little Indonesian.",
+              "translationId": "Saya dari London. Saya bisa sedikit bahasa Indonesia.",
+              "highlightTerms": [
+                "I am from",
+                "a little"
+              ]
+            }
+          ],
+          "newVocab": [
+            {
+              "id": "en-v-how-are-you",
+              "language": "en",
+              "term": "How are you",
+              "pronunciation": "hau ar yu",
+              "contextClue": "Pertanyaan hangat Liam setelah mengucapkan selamat pagi.",
+              "meaningId": "Apa kabar?",
+              "exampleSentence": "Hi Maya, how are you today?",
+              "exampleTranslationId": "Hai Maya, apa kabarmu hari ini?",
+              "unitId": "en-u0",
+              "lessonId": "en-u0-l3"
+            },
+            {
+              "id": "en-v-where-from",
+              "language": "en",
+              "term": "Where are you from",
+              "pronunciation": "wer ar yu from",
+              "contextClue": "Ditanyakan Dewi sehingga Liam menjawab \"London\".",
+              "meaningId": "Kamu berasal dari mana?",
+              "exampleSentence": "Where are you from originally?",
+              "exampleTranslationId": "Kamu aslinya berasal dari mana?",
+              "unitId": "en-u0",
+              "lessonId": "en-u0-l3"
+            },
+            {
+              "id": "en-v-a-little",
+              "language": "en",
+              "term": "a little",
+              "pronunciation": "e li-tel",
+              "contextClue": "Menjelaskan kemampuan bahasa yang masih tahap awal.",
+              "meaningId": "sedikit",
+              "exampleSentence": "I speak a little English.",
+              "exampleTranslationId": "Saya bisa sedikit bahasa Inggris.",
+              "unitId": "en-u0",
+              "lessonId": "en-u0-l3"
+            }
+          ],
+          "challenges": [
+            {
+              "id": "en-u0-l3-c1",
+              "kind": "mcq",
+              "promptId": "Jika seseorang bertanya \"Where are you from?\", jawaban mana yang tepat?",
+              "contextSnippet": "Dewi: Where are you from?",
+              "targetVocabId": "en-v-where-from",
+              "options": [
+                "I am from Indonesia (Saya berasal dari Indonesia)",
+                "I am going to Indonesia (Saya akan pergi ke Indonesia)",
+                "I am great, thanks! (Saya baik sekali, terima kasih!)",
+                "You are welcome (Sama-sama)"
+              ],
+              "acceptedAnswers": [
+                "I am from Indonesia (Saya berasal dari Indonesia)"
+              ],
+              "naturalAnswer": "I am from Indonesia (Saya berasal dari Indonesia)",
+              "conciseExplanationId": "Gunakan pola \"I am from + nama kota/negara\" untuk menjawab asalmu."
+            },
+            {
+              "id": "en-u0-l3-c2",
+              "kind": "match",
+              "promptId": "Pasangkan pertanyaan dengan jawaban yang paling nyambung.",
+              "targetVocabId": "en-v-how-are-you",
+              "matchPairs": [
+                {
+                  "id": "p1",
+                  "left": "How are you today?",
+                  "right": "I am great, thanks!"
+                },
+                {
+                  "id": "p2",
+                  "left": "Where are you from?",
+                  "right": "I am from London."
+                },
+                {
+                  "id": "p3",
+                  "left": "Do you speak Indonesian?",
+                  "right": "Yes, a little."
+                }
+              ],
+              "acceptedAnswers": [
+                "How are you today?=I am great, thanks!;Where are you from?=I am from London.;Do you speak Indonesian?=Yes, a little."
+              ],
+              "naturalAnswer": "Semua pasangan cocok",
+              "conciseExplanationId": "Menghafal pasangan tanya-jawab seperti ini bikin refleks bicaramu jauh lebih cepat."
+            },
+            {
+              "id": "en-u0-l3-c3",
+              "kind": "build",
+              "promptId": "Susun kalimat: \"Saya bisa sedikit bahasa Inggris.\"",
+              "targetVocabId": "en-v-a-little",
+              "wordBank": [
+                "I",
+                "speak",
+                "a",
+                "little",
+                "English.",
+                "from",
+                "am"
+              ],
+              "acceptedAnswers": [
+                "I speak a little English.",
+                "I speak a little English"
+              ],
+              "naturalAnswer": "I speak a little English.",
+              "conciseExplanationId": "Frasa \"a little\" ditaruh tepat sebelum nama bahasa."
+            },
+            {
+              "id": "en-u0-l3-c4",
+              "kind": "listen",
+              "promptId": "Dengarkan audio lalu pilih jawaban yang sesuai.",
+              "audioText": "I am from London. I speak a little Indonesian.",
+              "targetVocabId": "en-v-a-little",
+              "options": [
+                "Liam berasal dari London dan bisa sedikit bahasa Indonesia",
+                "Liam tinggal di Indonesia sejak kecil",
+                "Liam tidak bisa berbahasa Indonesia sama sekali"
+              ],
+              "acceptedAnswers": [
+                "Liam berasal dari London dan bisa sedikit bahasa Indonesia"
+              ],
+              "naturalAnswer": "Liam berasal dari London dan bisa sedikit bahasa Indonesia",
+              "conciseExplanationId": "\"A little\" menunjukkan kemampuan dasar yang sudah mulai dikuasai."
+            },
+            {
+              "id": "en-u0-l3-c5",
+              "kind": "type",
+              "promptId": "Ketik pertanyaan \"Apa kabar?\" dalam bahasa Inggris (3 kata).",
+              "contextSnippet": "Good morning! _____ today?",
+              "targetVocabId": "en-v-how-are-you",
+              "acceptedAnswers": [
+                "How are you",
+                "how are you"
+              ],
+              "naturalAnswer": "How are you",
+              "conciseExplanationId": "Ingat urutan kata tanya bahasa Inggris: \"How + are + you\"."
+            }
+          ]
+        },
+        {
+          "id": "en-u0-l4",
+          "unitId": "en-u0",
+          "language": "en",
+          "order": 4,
+          "title": "Unit 1 Boss Review: Obrolan Pertama",
+          "topicNote": "Ujian santai menggabungkan semua frasa Unit 1",
+          "culturalTip": "Di akhir setiap unit, selesaikan Boss Review untuk mengunci ingatan jangka panjangmu!",
+          "estimatedMinutes": 5,
+          "xpReward": 75,
+          "isBossReview": true,
+          "passageTitle": "Kenalan baru di kafe kampus",
+          "passageType": "dialog",
+          "lines": [
+            {
+              "speaker": "Clara",
+              "text": "Excuse me, is this seat free?",
+              "translationId": "Permisi, apakah kursi ini kosong?",
+              "highlightTerms": [
+                "Excuse me"
+              ]
+            },
+            {
+              "speaker": "Reno",
+              "text": "Yes, of course! Hi, I am Reno. Nice to meet you.",
+              "translationId": "Ya, tentu! Hai, saya Reno. Senang berkenalan denganmu.",
+              "highlightTerms": [
+                "I am",
+                "Nice to meet you"
+              ]
+            },
+            {
+              "speaker": "Clara",
+              "text": "Thank you so much! My name is Clara. Where are you from?",
+              "translationId": "Terima kasih banyak! Nama saya Clara. Kamu dari mana?",
+              "highlightTerms": [
+                "Thank you so much",
+                "Where are you from"
+              ]
+            },
+            {
+              "speaker": "Reno",
+              "text": "You are welcome! I am from Indonesia. I speak a little English.",
+              "translationId": "Sama-sama! Saya dari Indonesia. Saya bisa sedikit bahasa Inggris.",
+              "highlightTerms": [
+                "You are welcome",
+                "a little"
+              ]
+            }
+          ],
+          "newVocab": [],
+          "challenges": [
+            {
+              "id": "en-u0-l4-c1",
+              "kind": "boss-review",
+              "promptId": "Kamu mau duduk di kursi kosong sebelah orang asing. Kalimat pembuka mana yang paling sopan?",
+              "targetVocabId": "en-v-excuse-me",
+              "options": [
+                "Excuse me, is this seat free?",
+                "Sorry, give me this seat.",
+                "You are welcome, I sit here.",
+                "Where are you from?"
+              ],
+              "acceptedAnswers": [
+                "Excuse me, is this seat free?"
+              ],
+              "naturalAnswer": "Excuse me, is this seat free?",
+              "conciseExplanationId": "Awali dengan \"Excuse me\" untuk menarik perhatian dengan sopan.",
+              "isReviewCard": true,
+              "sourceLessonTitle": "Kata Ajaib & Sopan Santun"
+            },
+            {
+              "id": "en-u0-l4-c2",
+              "kind": "spot-mistake",
+              "promptId": "Perbaiki kalimat perkenalan ini: \"Hello, my name Reno. I from Indonesia.\"",
+              "hint": "Ada 2 kata kerja bantu ('is' dan 'am') yang hilang.",
+              "targetVocabId": "en-v-my-name-is",
+              "options": [
+                "Hello, my name is Reno. I am from Indonesia.",
+                "Hello, my name are Reno. I is from Indonesia.",
+                "Hello, my name is Reno. I from Indonesia."
+              ],
+              "acceptedAnswers": [
+                "Hello, my name is Reno. I am from Indonesia."
+              ],
+              "naturalAnswer": "Hello, my name is Reno. I am from Indonesia.",
+              "conciseExplanationId": "Pasangan wajib: 'my name' + 'is', dan 'I' + 'am'.",
+              "isReviewCard": true,
+              "sourceLessonTitle": "Halo & Nama Saya"
+            },
+            {
+              "id": "en-u0-l4-c3",
+              "kind": "build",
+              "promptId": "Susun percakapan lengkap: \"Terima kasih banyak! Sama-sama!\"",
+              "targetVocabId": "en-v-thank-you-much",
+              "wordBank": [
+                "Thank",
+                "you",
+                "so",
+                "much!",
+                "You",
+                "are",
+                "welcome!"
+              ],
+              "acceptedAnswers": [
+                "Thank you so much! You are welcome!"
+              ],
+              "naturalAnswer": "Thank you so much! You are welcome!",
+              "conciseExplanationId": "Kombinasi ucapan terima kasih dan balasan paling standar di bahasa Inggris.",
+              "isReviewCard": true,
+              "sourceLessonTitle": "Kata Ajaib & Sopan Santun"
+            },
+            {
+              "id": "en-u0-l4-c4",
+              "kind": "type",
+              "promptId": "Terjemahkan ke bahasa Inggris: \"Kamu berasal dari mana?\"",
+              "hint": "4 kata, diawali 'Where...'",
+              "targetVocabId": "en-v-where-from",
+              "acceptedAnswers": [
+                "Where are you from?",
+                "Where are you from",
+                "where are you from?",
+                "where are you from"
+              ],
+              "naturalAnswer": "Where are you from?",
+              "conciseExplanationId": "Mantap! Kamu sudah menguasai fondasi Section 1 Rookie.",
+              "isReviewCard": true,
+              "sourceLessonTitle": "Kabar & Asal Kota"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en-u1",
+      "language": "en",
+      "level": "A1.2",
+      "section": {
+        "id": "explorer",
+        "order": 2,
+        "title": "Section 2: Explorer",
+        "subtitleId": "Bertahan di situasi nyata: pesan kopi, kenalan baru, dan tanya arah kota.",
+        "cefrRange": "A1+"
+      },
+      "order": 2,
+      "title": "Unit 2: Kafe, Kenalan & Arah Kota",
+      "description": "Memesan minuman dengan sopan, berbincang dengan rekan baru, dan meminta petunjuk jalan.",
+      "guidebook": {
+        "grammarFocus": "Untuk meminta sesuatu secara sopan di kafe atau toko, gunakan \"Could I have...?\" alih-alih \"I want...\".",
+        "culturalNote": "Di kedai kopi negara berbahasa Inggris, barista hampir selalu bertanya \"For here or to go?\" (minum di tempat atau dibawa pulang).",
+        "commonTraps": [
+          {
+            "wrong": "I want one iced latte.",
+            "right": "Could I have an iced latte, please?",
+            "noteId": "'I want...' terdengar agak menuntut di kafe; pakai 'Could I have...' atau 'I'd like...'."
+          },
+          {
+            "wrong": "Go straight and turn left (kaku).",
+            "right": "Head straight and take a left.",
+            "noteId": "Keduanya benar, tapi 'head straight' dan 'take a left' jauh lebih sering dipakai penutur asli."
+          }
+        ],
+        "keyPhrases": [
+          {
+            "phrase": "Could I have an iced latte?",
+            "meaningId": "Boleh saya pesan satu es latte?"
+          },
+          {
+            "phrase": "To go, please",
+            "meaningId": "Dibawa pulang, ya"
+          },
+          {
+            "phrase": "Within walking distance",
+            "meaningId": "Bisa ditempuh dengan jalan kaki"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "id": "en-u1-l1",
+          "unitId": "en-u1",
+          "language": "en",
+          "order": 1,
+          "title": "Pagi di Kedai Kopi",
+          "topicNote": "Memesan minuman dengan sopan",
+          "culturalTip": "Di Inggris, \"to go\" juga sering disebut \"takeaway\". Keduanya langsung dipahami di mana pun.",
+          "estimatedMinutes": 4,
+          "xpReward": 45,
+          "passageTitle": "Di depan kasir kedai kopi",
+          "passageType": "dialog",
+          "lines": [
+            {
+              "speaker": "Barista",
+              "text": "Good morning! What can I get for you today?",
+              "translationId": "Selamat pagi! Ada yang bisa saya buatkan hari ini?",
+              "highlightTerms": [
+                "get for you"
+              ]
+            },
+            {
+              "speaker": "Raka",
+              "text": "Hi! Could I have an iced latte, please?",
+              "translationId": "Hai! Boleh saya pesan satu es latte?",
+              "highlightTerms": [
+                "Could I have"
+              ]
+            },
+            {
+              "speaker": "Barista",
+              "text": "Sure. Is that for here or to go?",
+              "translationId": "Tentu. Diminum di sini atau dibawa pulang?",
+              "highlightTerms": [
+                "to go"
+              ]
+            },
+            {
+              "speaker": "Raka",
+              "text": "To go, please. Thank you!",
+              "translationId": "Dibawa pulang, ya. Terima kasih!",
+              "highlightTerms": []
+            }
+          ],
+          "newVocab": [
+            {
+              "id": "en-v-could-i-have",
+              "language": "en",
+              "term": "Could I have",
+              "pronunciation": "kud ai haev",
+              "contextClue": "Diucapkan pelanggan saat memesan kopi agar terdengar sopan.",
+              "meaningId": "Boleh saya minta / pesan",
+              "exampleSentence": "Could I have a glass of water, please?",
+              "exampleTranslationId": "Boleh saya minta segelas air putih?",
+              "unitId": "en-u1",
+              "lessonId": "en-u1-l1"
+            },
+            {
+              "id": "en-v-to-go",
+              "language": "en",
+              "term": "to go",
+              "pronunciation": "tu gou",
+              "contextClue": "Lawan dari \"for here\" saat barista menanyakan tempat minum.",
+              "meaningId": "dibawa pulang (bungkus)",
+              "exampleSentence": "Two croissants to go, please.",
+              "exampleTranslationId": "Dua kroisan untuk dibawa pulang, ya.",
+              "unitId": "en-u1",
+              "lessonId": "en-u1-l1"
+            },
+            {
+              "id": "en-v-get-for-you",
+              "language": "en",
+              "term": "get for you",
+              "pronunciation": "get for yu",
+              "contextClue": "Kalimat pembuka pelayan saat siap mencatat pesanan.",
+              "meaningId": "siapkan / buatkan untuk Anda",
+              "exampleSentence": "What can I get for you this morning?",
+              "exampleTranslationId": "Apa yang bisa saya siapkan untuk Anda pagi ini?",
+              "unitId": "en-u1",
+              "lessonId": "en-u1-l1"
+            }
+          ],
+          "challenges": [
+            {
+              "id": "en-u1-l1-c1",
+              "kind": "mcq",
+              "promptId": "Dari dialog tadi, apa maksud pertanyaan barista \"Is that for here or to go?\"",
+              "contextSnippet": "Barista: Sure. Is that for here or to go?",
+              "targetVocabId": "en-v-to-go",
+              "options": [
+                "Diminum di sini atau dibawa pulang?",
+                "Pakai gula atau tanpa gula?",
+                "Bayar tunai atau pakai kartu?",
+                "Ukuran kecil atau ukuran besar?"
+              ],
+              "acceptedAnswers": [
+                "Diminum di sini atau dibawa pulang?"
+              ],
+              "naturalAnswer": "Diminum di sini atau dibawa pulang?",
+              "conciseExplanationId": "\"For here\" berarti makan/minum di tempat, sedangkan \"to go\" berarti dibungkus atau dibawa pulang."
+            },
+            {
+              "id": "en-u1-l1-c2",
+              "kind": "fill-blank",
+              "promptId": "Lengkapi pesanan sopan berikut.",
+              "contextSnippet": "Hi! _____ a glass of water, please?",
+              "hint": "Gunakan pola sopan untuk memesan, bukan 'I want'.",
+              "targetVocabId": "en-v-could-i-have",
+              "options": [
+                "Could I have",
+                "I want",
+                "Give me",
+                "Do you have"
+              ],
+              "acceptedAnswers": [
+                "Could I have"
+              ],
+              "naturalAnswer": "Could I have",
+              "conciseExplanationId": "\"Could I have...\" adalah standar kesopanan di kafe maupun restoran."
+            },
+            {
+              "id": "en-u1-l1-c3",
+              "kind": "build",
+              "promptId": "Susun kalimat sopan untuk memesan: \"Boleh saya pesan satu teh hangat?\"",
+              "targetVocabId": "en-v-could-i-have",
+              "wordBank": [
+                "Could",
+                "I",
+                "have",
+                "a",
+                "hot",
+                "tea,",
+                "please?",
+                "want"
+              ],
+              "acceptedAnswers": [
+                "Could I have a hot tea, please?",
+                "Could I have a hot tea please"
+              ],
+              "naturalAnswer": "Could I have a hot tea, please?",
+              "conciseExplanationId": "Penutur asli lebih memilih \"Could I have...\" daripada \"I want...\" saat memesan."
+            },
+            {
+              "id": "en-u1-l1-c4",
+              "kind": "listen",
+              "promptId": "Dengarkan pertanyaan barista lalu pilih maksudnya.",
+              "audioText": "Good morning! What can I get for you today?",
+              "targetVocabId": "en-v-get-for-you",
+              "options": [
+                "Menanyakan apa yang ingin kamu pesan hari ini",
+                "Menanyakan apakah kamu mau membayar dengan kartu",
+                "Memberi tahu bahwa kopi sedang habis"
+              ],
+              "acceptedAnswers": [
+                "Menanyakan apa yang ingin kamu pesan hari ini"
+              ],
+              "naturalAnswer": "Menanyakan apa yang ingin kamu pesan hari ini",
+              "conciseExplanationId": "\"What can I get for you?\" adalah sapaan kasir paling umum di kedai kopi."
+            },
+            {
+              "id": "en-u1-l1-c5",
+              "kind": "type",
+              "promptId": "Lengkapi jawaban agar artinya \"Dibawa pulang, ya.\" (ketik 2 kata bahasa Inggris).",
+              "contextSnippet": "Raka: _____, please.",
+              "targetVocabId": "en-v-to-go",
+              "acceptedAnswers": [
+                "to go",
+                "To go"
+              ],
+              "naturalAnswer": "To go",
+              "conciseExplanationId": "Gunakan frasa pendek \"To go, please\" untuk menjawab bahwa pesanan akan dibawa pulang."
+            }
+          ]
+        },
+        {
+          "id": "en-u1-l2",
+          "unitId": "en-u1",
+          "language": "en",
+          "order": 2,
+          "title": "Kenalan dengan Rekan Baru",
+          "topicNote": "Menanyakan adaptasi dan kesibukan harian",
+          "culturalTip": "Ungkapan \"Pretty well\" jauh lebih sering dipakai penutur asli daripada \"I am fine, thank you, and you?\" yang terasa kaku.",
+          "estimatedMinutes": 4,
+          "xpReward": 50,
+          "passageTitle": "Obrolan singkat di ruang bersama",
+          "passageType": "dialog",
+          "lines": [
+            {
+              "speaker": "Maya",
+              "text": "Hey, I do not think we have met. I am Maya.",
+              "translationId": "Hei, sepertinya kita belum kenalan. Saya Maya.",
+              "highlightTerms": [
+                "we have met"
+              ]
+            },
+            {
+              "speaker": "Liam",
+              "text": "Nice to meet you, Maya. I just moved here last week.",
+              "translationId": "Senang berkenalan denganmu, Maya. Saya baru pindah ke sini minggu lalu.",
+              "highlightTerms": [
+                "just moved here"
+              ]
+            },
+            {
+              "speaker": "Maya",
+              "text": "Welcome! How are you settling in so far?",
+              "translationId": "Selamat datang! Bagaimana adaptasimu sejauh ini?",
+              "highlightTerms": [
+                "settling in"
+              ]
+            },
+            {
+              "speaker": "Liam",
+              "text": "Pretty well, thanks. Everyone has been really kind.",
+              "translationId": "Cukup baik, terima kasih. Semua orang sangat ramah.",
+              "highlightTerms": [
+                "Pretty well"
+              ]
+            }
+          ],
+          "newVocab": [
+            {
+              "id": "en-v-just-moved",
+              "language": "en",
+              "term": "just moved here",
+              "pronunciation": "jast muvd hir",
+              "contextClue": "Menjelaskan seseorang yang baru saja menetap di kota atau tempat baru.",
+              "meaningId": "baru pindah ke sini",
+              "exampleSentence": "My neighbor just moved here from Bandung.",
+              "exampleTranslationId": "Tetangga saya baru pindah ke sini dari Bandung.",
+              "unitId": "en-u1",
+              "lessonId": "en-u1-l2"
+            },
+            {
+              "id": "en-v-settling-in",
+              "language": "en",
+              "term": "settling in",
+              "pronunciation": "set-ling in",
+              "contextClue": "Ditanyakan Maya untuk mengecek apakah Liam sudah nyaman di tempat barunya.",
+              "meaningId": "beradaptasi / mulai merasa nyaman",
+              "exampleSentence": "Are you settling in well at the new office?",
+              "exampleTranslationId": "Apakah kamu sudah mulai nyaman di kantor baru?",
+              "unitId": "en-u1",
+              "lessonId": "en-u1-l2"
+            },
+            {
+              "id": "en-v-pretty-well",
+              "language": "en",
+              "term": "Pretty well",
+              "pronunciation": "pri-ti wel",
+              "contextClue": "Jawaban singkat dan santai untuk pertanyaan \"How are you...?\".",
+              "meaningId": "Cukup baik",
+              "exampleSentence": "The project is going pretty well so far.",
+              "exampleTranslationId": "Proyeknya berjalan cukup baik sejauh ini.",
+              "unitId": "en-u1",
+              "lessonId": "en-u1-l2"
+            }
+          ],
+          "challenges": [
+            {
+              "id": "en-u1-l2-c1",
+              "kind": "mcq",
+              "promptId": "Apa arti \"settling in\" pada pertanyaan \"How are you settling in so far?\"",
+              "contextSnippet": "Maya: Welcome! How are you settling in so far?",
+              "targetVocabId": "en-v-settling-in",
+              "options": [
+                "Mulai beradaptasi dan merasa nyaman",
+                "Membayar tagihan bulanan",
+                "Mencari kendaraan umum",
+                "Mengirim surat resmi"
+              ],
+              "acceptedAnswers": [
+                "Mulai beradaptasi dan merasa nyaman"
+              ],
+              "naturalAnswer": "Mulai beradaptasi dan merasa nyaman",
+              "conciseExplanationId": "\"Settling in\" dipakai secara alami untuk menanyakan apakah seseorang sudah betah di tempat barunya."
+            },
+            {
+              "id": "en-u1-l2-c2",
+              "kind": "match",
+              "promptId": "Pasangkan frasa dengan artinya yang tepat.",
+              "targetVocabId": "en-v-pretty-well",
+              "matchPairs": [
+                {
+                  "id": "p1",
+                  "left": "just moved here",
+                  "right": "baru pindah ke sini"
+                },
+                {
+                  "id": "p2",
+                  "left": "settling in",
+                  "right": "mulai beradaptasi"
+                },
+                {
+                  "id": "p3",
+                  "left": "Pretty well",
+                  "right": "Cukup baik"
+                }
+              ],
+              "acceptedAnswers": [
+                "just moved here=baru pindah ke sini;settling in=mulai beradaptasi;Pretty well=Cukup baik"
+              ],
+              "naturalAnswer": "Semua pasangan cocok",
+              "conciseExplanationId": "Ketiga frasa ini sering muncul saat obrolan pertama dengan rekan kerja atau tetangga baru."
+            },
+            {
+              "id": "en-u1-l2-c3",
+              "kind": "build",
+              "promptId": "Susun kalimat: \"Saya baru pindah ke sini minggu lalu.\"",
+              "targetVocabId": "en-v-just-moved",
+              "wordBank": [
+                "I",
+                "just",
+                "moved",
+                "here",
+                "last",
+                "week.",
+                "living"
+              ],
+              "acceptedAnswers": [
+                "I just moved here last week.",
+                "I just moved here last week"
+              ],
+              "naturalAnswer": "I just moved here last week.",
+              "conciseExplanationId": "Kata \"just\" sebelum kata kerja lampau (\"moved\") menekankan bahwa kejadian itu baru saja berlangsung."
+            },
+            {
+              "id": "en-u1-l2-c4",
+              "kind": "spot-mistake",
+              "promptId": "Temukan perbaikan kalimat ini: \"I just move here last week.\"",
+              "hint": "Karena ada 'last week' (minggu lalu), kata kerja 'move' harus bentuk lampau.",
+              "targetVocabId": "en-v-just-moved",
+              "options": [
+                "I just moved here last week.",
+                "I just moving here last week.",
+                "I am just move here last week."
+              ],
+              "acceptedAnswers": [
+                "I just moved here last week."
+              ],
+              "naturalAnswer": "I just moved here last week.",
+              "conciseExplanationId": "Tambahkan '-d' pada 'move' menjadi 'moved' untuk kejadian di masa lalu."
+            },
+            {
+              "id": "en-u1-l2-c5",
+              "kind": "type",
+              "promptId": "Jawab santai \"Cukup baik, terima kasih.\" dengan frasa dari dialog (2 kata).",
+              "contextSnippet": "Liam: _____, thanks.",
+              "targetVocabId": "en-v-pretty-well",
+              "acceptedAnswers": [
+                "Pretty well",
+                "pretty well",
+                "Pretty well, thanks",
+                "Pretty well, thanks."
+              ],
+              "naturalAnswer": "Pretty well",
+              "conciseExplanationId": "Di sini \"pretty\" bukan berarti cantik, melainkan \"cukup\" atau \"lumayan\"."
+            }
+          ]
+        },
+        {
+          "id": "en-u1-l3",
+          "unitId": "en-u1",
+          "language": "en",
+          "order": 3,
+          "title": "Mencari Jalan di Kota",
+          "topicNote": "Meminta arah tanpa canggung",
+          "culturalTip": "Penutur asli sering memakai \"head straight\" dan \"take a left\" daripada \"go straight\" dan \"turn left\".",
+          "estimatedMinutes": 4,
+          "xpReward": 55,
+          "passageTitle": "Catatan singkat menuju stasiun",
+          "passageType": "paragraf",
+          "lines": [
+            {
+              "speaker": "Narasi",
+              "text": "Excuse me, is the train station within walking distance from here?",
+              "translationId": "Permisi, apakah stasiun kereta bisa ditempuh dengan jalan kaki dari sini?",
+              "highlightTerms": [
+                "within walking distance"
+              ]
+            },
+            {
+              "speaker": "Warga",
+              "text": "Yes, just head straight down this road and take a left at the corner.",
+              "translationId": "Ya, jalan lurus saja menyusuri jalan ini lalu belok kiri di tikungan.",
+              "highlightTerms": [
+                "head straight",
+                "take a left"
+              ]
+            },
+            {
+              "speaker": "Warga",
+              "text": "You cannot miss it. It is right next to the city library.",
+              "translationId": "Kamu pasti langsung melihatnya. Lokasinya persis di sebelah perpustakaan kota.",
+              "highlightTerms": [
+                "cannot miss it"
+              ]
+            }
+          ],
+          "newVocab": [
+            {
+              "id": "en-v-walking-distance",
+              "language": "en",
+              "term": "within walking distance",
+              "pronunciation": "wi-din wo-king dis-tens",
+              "contextClue": "Menanyakan apakah lokasi cukup dekat tanpa perlu naik kendaraan.",
+              "meaningId": "bisa ditempuh dengan jalan kaki",
+              "exampleSentence": "Our hotel is within walking distance of the beach.",
+              "exampleTranslationId": "Hotel kami bisa ditempuh dengan jalan kaki ke pantai.",
+              "unitId": "en-u1",
+              "lessonId": "en-u1-l3"
+            },
+            {
+              "id": "en-v-head-straight",
+              "language": "en",
+              "term": "head straight",
+              "pronunciation": "hed streit",
+              "contextClue": "Petunjuk arah pertama sebelum belok kiri di tikungan.",
+              "meaningId": "jalan lurus terus",
+              "exampleSentence": "Head straight for two blocks, then stop.",
+              "exampleTranslationId": "Jalan lurus sejauh dua blok, lalu berhenti.",
+              "unitId": "en-u1",
+              "lessonId": "en-u1-l3"
+            },
+            {
+              "id": "en-v-cannot-miss-it",
+              "language": "en",
+              "term": "cannot miss it",
+              "pronunciation": "kaen-not mis it",
+              "contextClue": "Meyakinkan penanya bahwa gedung stasiun sangat mudah dikenali.",
+              "meaningId": "pasti langsung terlihat / tidak mungkin terlewat",
+              "exampleSentence": "The cafe has a bright green door, you cannot miss it.",
+              "exampleTranslationId": "Kafenya berpintu hijau terang, kamu pasti langsung melihatnya.",
+              "unitId": "en-u1",
+              "lessonId": "en-u1-l3"
+            }
+          ],
+          "challenges": [
+            {
+              "id": "en-u1-l3-c1",
+              "kind": "mcq",
+              "promptId": "Mengapa warga berkata \"You cannot miss it\"?",
+              "contextSnippet": "You cannot miss it. It is right next to the city library.",
+              "targetVocabId": "en-v-cannot-miss-it",
+              "options": [
+                "Karena tempatnya sangat mencolok dan mudah ditemukan",
+                "Karena keretanya akan segera berangkat",
+                "Karena jalannya sedang ditutup",
+                "Karena perpustakaannya sudah tutup"
+              ],
+              "acceptedAnswers": [
+                "Karena tempatnya sangat mencolok dan mudah ditemukan"
+              ],
+              "naturalAnswer": "Karena tempatnya sangat mencolok dan mudah ditemukan",
+              "conciseExplanationId": "\"You cannot miss it\" berarti lokasi tujuan sangat jelas sehingga tidak mungkin terlewat."
+            },
+            {
+              "id": "en-u1-l3-c2",
+              "kind": "fill-blank",
+              "promptId": "Lengkapi petunjuk arah ini dengan frasa alami.",
+              "contextSnippet": "Just _____ down this road and take a left.",
+              "targetVocabId": "en-v-head-straight",
+              "options": [
+                "head straight",
+                "walk left",
+                "miss it",
+                "take straight"
+              ],
+              "acceptedAnswers": [
+                "head straight"
+              ],
+              "naturalAnswer": "head straight",
+              "conciseExplanationId": "\"Head straight\" adalah padanan alami dari \"go straight\"."
+            },
+            {
+              "id": "en-u1-l3-c3",
+              "kind": "build",
+              "promptId": "Susun petunjuk arah: \"Jalan lurus saja menyusuri jalan ini.\"",
+              "targetVocabId": "en-v-head-straight",
+              "wordBank": [
+                "Just",
+                "head",
+                "straight",
+                "down",
+                "this",
+                "road.",
+                "turn"
+              ],
+              "acceptedAnswers": [
+                "Just head straight down this road.",
+                "Just head straight down this road"
+              ],
+              "naturalAnswer": "Just head straight down this road.",
+              "conciseExplanationId": "Kata kerja \"head\" terdengar lebih santai dan alami saat memberi arah."
+            },
+            {
+              "id": "en-u1-l3-c4",
+              "kind": "listen",
+              "promptId": "Dengarkan audio lalu tentukan lokasi stasiun kereta.",
+              "audioText": "You cannot miss it. It is right next to the city library.",
+              "targetVocabId": "en-v-cannot-miss-it",
+              "options": [
+                "Persis di sebelah perpustakaan kota",
+                "Di seberang kedai kopi",
+                "Jauh dari pusat kota"
+              ],
+              "acceptedAnswers": [
+                "Persis di sebelah perpustakaan kota"
+              ],
+              "naturalAnswer": "Persis di sebelah perpustakaan kota",
+              "conciseExplanationId": "\"Right next to\" berarti persis di sebelah."
+            },
+            {
+              "id": "en-u1-l3-c5",
+              "kind": "type",
+              "promptId": "Ketik frasa bahasa Inggris untuk \"bisa ditempuh dengan jalan kaki\" (3 kata).",
+              "contextSnippet": "Is the market _____ from here?",
+              "targetVocabId": "en-v-walking-distance",
+              "acceptedAnswers": [
+                "within walking distance"
+              ],
+              "naturalAnswer": "within walking distance",
+              "conciseExplanationId": "Gunakan \"within walking distance\" untuk jarak yang cukup dekat untuk berjalan kaki."
+            }
+          ]
+        },
+        {
+          "id": "en-u1-l4",
+          "unitId": "en-u1",
+          "language": "en",
+          "order": 4,
+          "title": "Unit 2 Boss Review: Sehari di Kota Baru",
+          "topicNote": "Tantangan gabungan kafe, perkenalan, dan arah kota",
+          "estimatedMinutes": 5,
+          "xpReward": 80,
+          "isBossReview": true,
+          "passageTitle": "Pagi pertama di kota baru",
+          "passageType": "dialog",
+          "lines": [
+            {
+              "speaker": "Barista",
+              "text": "Morning! What can I get for you? For here or to go?",
+              "translationId": "Pagi! Mau pesan apa? Minum di sini atau dibawa pulang?",
+              "highlightTerms": [
+                "get for you",
+                "to go"
+              ]
+            },
+            {
+              "speaker": "Dito",
+              "text": "Could I have an iced coffee to go, please? I just moved here.",
+              "translationId": "Boleh pesan satu es kopi dibawa pulang? Saya baru pindah ke sini.",
+              "highlightTerms": [
+                "Could I have",
+                "just moved here"
+              ]
+            },
+            {
+              "speaker": "Barista",
+              "text": "Welcome! How are you settling in? By the way, the park is within walking distance.",
+              "translationId": "Selamat datang! Bagaimana adaptasimu? Ngomong-ngomong, tamannya bisa jalan kaki dari sini.",
+              "highlightTerms": [
+                "settling in",
+                "within walking distance"
+              ]
+            }
+          ],
+          "newVocab": [],
+          "challenges": [
+            {
+              "id": "en-u1-l4-c1",
+              "kind": "boss-review",
+              "promptId": "Barista bertanya 'For here or to go?'. Kamu ingin membungkus kopimu. Jawaban paling alami?",
+              "targetVocabId": "en-v-to-go",
+              "options": [
+                "To go, please.",
+                "I go now, please.",
+                "For here, wrap it.",
+                "Take a left, please."
+              ],
+              "acceptedAnswers": [
+                "To go, please."
+              ],
+              "naturalAnswer": "To go, please.",
+              "conciseExplanationId": "Singkat, sopan, dan langsung dipahami.",
+              "isReviewCard": true,
+              "sourceLessonTitle": "Pagi di Kedai Kopi"
+            },
+            {
+              "id": "en-u1-l4-c2",
+              "kind": "spot-mistake",
+              "promptId": "Mana cara memesan yang paling sopan di kafe?",
+              "targetVocabId": "en-v-could-i-have",
+              "options": [
+                "Could I have an iced latte, please?",
+                "I want an iced latte now.",
+                "Give me one iced latte."
+              ],
+              "acceptedAnswers": [
+                "Could I have an iced latte, please?"
+              ],
+              "naturalAnswer": "Could I have an iced latte, please?",
+              "conciseExplanationId": "\"Could I have...\" + \"please\" adalah kombinasi emas saat memesan.",
+              "isReviewCard": true,
+              "sourceLessonTitle": "Pagi di Kedai Kopi"
+            },
+            {
+              "id": "en-u1-l4-c3",
+              "kind": "type",
+              "promptId": "Lengkapi pertanyaan ke rekan yang baru pindah: \"Bagaimana adaptasimu sejauh ini?\" (2 kata).",
+              "contextSnippet": "How are you _____ so far?",
+              "targetVocabId": "en-v-settling-in",
+              "acceptedAnswers": [
+                "settling in"
+              ],
+              "naturalAnswer": "settling in",
+              "conciseExplanationId": "Keren! Kamu sudah siap naik ke Section 3 Traveler (A2).",
+              "isReviewCard": true,
+              "sourceLessonTitle": "Kenalan dengan Rekan Baru"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en-u2",
+      "language": "en",
+      "level": "A2",
+      "section": {
+        "id": "traveler",
+        "order": 3,
+        "title": "Section 3: Traveler",
+        "subtitleId": "Komunikasi lebih luwes: atur jadwal, rencana akhir pekan, dan beri masukan.",
+        "cefrRange": "A2"
+      },
+      "order": 3,
+      "title": "Unit 3: Rencana & Komunikasi Kerja",
+      "description": "Mengatur jadwal pertemuan, mengajak teman akhir pekan, dan menyampaikan pendapat secara ringkas.",
+      "guidebook": {
+        "grammarFocus": "Gunakan phrasal verbs alami (\"push back\", \"came up\", \"shows up\") agar bahasamu mengalir layaknya penutur asli.",
+        "culturalNote": "Saat menunda rapat, cukup katakan \"Something urgent came up\" tanpa perlu menjelaskan detail pribadi yang terlalu panjang.",
+        "commonTraps": [
+          {
+            "wrong": "Friday work for me.",
+            "right": "Friday works for me.",
+            "noteId": "Subjek tunggal (Friday / Two thirty) wajib memakai 'works' dengan akhiran -s."
+          },
+          {
+            "wrong": "Let us play by ear.",
+            "right": "Let us play it by ear.",
+            "noteId": "Jangan hilangkan kata 'it' dalam idiom 'play it by ear'."
+          }
+        ],
+        "keyPhrases": [
+          {
+            "phrase": "Two thirty works for me",
+            "meaningId": "Jam setengah tiga cocok buat saya"
+          },
+          {
+            "phrase": "Let us play it by ear",
+            "meaningId": "Kita lihat situasinya nanti saja"
+          },
+          {
+            "phrase": "Overall, it feels smoother",
+            "meaningId": "Secara keseluruhan terasa lebih lancar"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "id": "en-u2-l1",
+          "unitId": "en-u2",
+          "language": "en",
+          "order": 1,
+          "title": "Menggeser Jadwal Rapat",
+          "topicNote": "Menawar waktu baru secara profesional",
+          "culturalTip": "\"[Waktu] works for me\" adalah cara ringkas dan ramah untuk menyetujui jadwal rapat.",
+          "estimatedMinutes": 4,
+          "xpReward": 55,
+          "passageTitle": "Pesan singkat sebelum rapat siang",
+          "passageType": "dialog",
+          "lines": [
+            {
+              "speaker": "Dina",
+              "text": "Hi Sam, something urgent came up. Could we push our call back by thirty minutes?",
+              "translationId": "Hai Sam, ada hal mendesak yang muncul. Bisakah kita mundurkan rapat kita 30 menit?",
+              "highlightTerms": [
+                "came up",
+                "push our call back"
+              ]
+            },
+            {
+              "speaker": "Sam",
+              "text": "No problem at all. Two thirty works for me.",
+              "translationId": "Tidak masalah sama sekali. Jam setengah tiga cocok buat saya.",
+              "highlightTerms": [
+                "works for me"
+              ]
+            },
+            {
+              "speaker": "Dina",
+              "text": "Thanks for being flexible. I will send the updated link shortly.",
+              "translationId": "Terima kasih sudah fleksibel. Saya kirim tautan terbarunya sebentar lagi.",
+              "highlightTerms": []
+            }
+          ],
+          "newVocab": [
+            {
+              "id": "en-v-came-up",
+              "language": "en",
+              "term": "came up",
+              "pronunciation": "keim ap",
+              "contextClue": "Alasan sopan saat ada urusan tak terduga muncul tiba-tiba.",
+              "meaningId": "muncul tiba-tiba (urusan mendadak)",
+              "exampleSentence": "Sorry I am late, an issue came up at the gate.",
+              "exampleTranslationId": "Maaf saya terlambat, ada kendala muncul tiba-tiba di gerbang.",
+              "unitId": "en-u2",
+              "lessonId": "en-u2-l1"
+            },
+            {
+              "id": "en-v-push-back",
+              "language": "en",
+              "term": "push back",
+              "pronunciation": "pus baek",
+              "contextClue": "Mengubah jadwal dari jam 2 menjadi jam 2:30.",
+              "meaningId": "memundurkan jadwal",
+              "exampleSentence": "Let us push the deadline back to Friday.",
+              "exampleTranslationId": "Mari kita mundurkan tenggat waktunya ke hari Jumat.",
+              "unitId": "en-u2",
+              "lessonId": "en-u2-l1"
+            },
+            {
+              "id": "en-v-works-for-me",
+              "language": "en",
+              "term": "works for me",
+              "pronunciation": "werks for mi",
+              "contextClue": "Cara ringkas menyetujui usulan jadwal dari rekan.",
+              "meaningId": "cocok buat saya / saya bisa",
+              "exampleSentence": "Tuesday morning works for me.",
+              "exampleTranslationId": "Selasa pagi cocok buat saya.",
+              "unitId": "en-u2",
+              "lessonId": "en-u2-l1"
+            }
+          ],
+          "challenges": [
+            {
+              "id": "en-u2-l1-c1",
+              "kind": "mcq",
+              "promptId": "Jika rekan berkata \"Two thirty works for me\", apa maksudnya?",
+              "contextSnippet": "Sam: No problem at all. Two thirty works for me.",
+              "targetVocabId": "en-v-works-for-me",
+              "options": [
+                "Dia setuju dan bisa ikut rapat jam 2:30",
+                "Dia baru selesai bekerja jam 2:30",
+                "Dia meminta rapat dibatalkan",
+                "Dia hanya bisa rapat selama 30 menit"
+              ],
+              "acceptedAnswers": [
+                "Dia setuju dan bisa ikut rapat jam 2:30"
+              ],
+              "naturalAnswer": "Dia setuju dan bisa ikut rapat jam 2:30",
+              "conciseExplanationId": "\"[Waktu] works for me\" jauh lebih alami daripada \"I agree with two thirty\" saat mengatur jadwal."
+            },
+            {
+              "id": "en-u2-l1-c2",
+              "kind": "fill-blank",
+              "promptId": "Lengkapi kalimat untuk memundurkan tenggat waktu ke hari Jumat.",
+              "contextSnippet": "Let us _____ the deadline _____ to Friday.",
+              "targetVocabId": "en-v-push-back",
+              "options": [
+                "push ... back",
+                "came ... up",
+                "work ... for",
+                "head ... straight"
+              ],
+              "acceptedAnswers": [
+                "push ... back"
+              ],
+              "naturalAnswer": "push ... back",
+              "conciseExplanationId": "\"Push [sesuatu] back\" berarti menggeser jadwal menjadi lebih lambat."
+            },
+            {
+              "id": "en-u2-l1-c3",
+              "kind": "build",
+              "promptId": "Susun kalimat: \"Hari Jumat cocok buat saya.\"",
+              "targetVocabId": "en-v-works-for-me",
+              "wordBank": [
+                "Friday",
+                "works",
+                "for",
+                "me.",
+                "working",
+                "good"
+              ],
+              "acceptedAnswers": [
+                "Friday works for me.",
+                "Friday works for me"
+              ],
+              "naturalAnswer": "Friday works for me.",
+              "conciseExplanationId": "Subjek tunggal seperti \"Friday\" selalu diikuti kata kerja \"works\" dengan huruf s."
+            },
+            {
+              "id": "en-u2-l1-c4",
+              "kind": "spot-mistake",
+              "promptId": "Perbaiki kesalahan tata bahasa berikut: \"Tuesday morning work for me.\"",
+              "hint": "Perhatikan subjek tunggal 'Tuesday morning'.",
+              "targetVocabId": "en-v-works-for-me",
+              "options": [
+                "Tuesday morning works for me.",
+                "Tuesday morning working for me.",
+                "Tuesday morning worked for me."
+              ],
+              "acceptedAnswers": [
+                "Tuesday morning works for me."
+              ],
+              "naturalAnswer": "Tuesday morning works for me.",
+              "conciseExplanationId": "Untuk subjek tunggal dalam present simple, tambahkan '-s' pada 'work' -> 'works'."
+            },
+            {
+              "id": "en-u2-l1-c5",
+              "kind": "type",
+              "promptId": "Lengkapi kalimat: \"Ada urusan mendesak yang muncul tiba-tiba.\" (2 kata).",
+              "contextSnippet": "Sorry, something urgent _____.",
+              "targetVocabId": "en-v-came-up",
+              "acceptedAnswers": [
+                "came up"
+              ],
+              "naturalAnswer": "came up",
+              "conciseExplanationId": "Frasa \"something came up\" dipakai saat memberi tahu ada hal mendadak tanpa perlu menjelaskan detail panjang."
+            }
+          ]
+        },
+        {
+          "id": "en-u2-l2",
+          "unitId": "en-u2",
+          "language": "en",
+          "order": 2,
+          "title": "Rencana Akhir Pekan",
+          "topicNote": "Mengajak teman dan memberi saran alternatif",
+          "culturalTip": "Idiom \"play it by ear\" awalnya berasal dari dunia musik (bermain tanpa partitur), kini berarti bersikap fleksibel sesuai keadaan.",
+          "estimatedMinutes": 4,
+          "xpReward": 55,
+          "passageTitle": "Merencanakan perjalanan singkat",
+          "passageType": "dialog",
+          "lines": [
+            {
+              "speaker": "Nadia",
+              "text": "Are you up for a short hike on Saturday morning?",
+              "translationId": "Kamu mau ikut jalan mendaki singkat Sabtu pagi nanti?",
+              "highlightTerms": [
+                "up for"
+              ]
+            },
+            {
+              "speaker": "Tom",
+              "text": "Sounds tempting, though the forecast says it might pour.",
+              "translationId": "Terdengar menarik, meski prakiraan cuaca bilang mungkin hujan deras.",
+              "highlightTerms": [
+                "might pour"
+              ]
+            },
+            {
+              "speaker": "Nadia",
+              "text": "Fair point. Let us play it by ear and check the sky Friday night.",
+              "translationId": "Masuk akal juga. Kita lihat situasinya nanti dan cek cuaca Jumat malam.",
+              "highlightTerms": [
+                "play it by ear"
+              ]
+            }
+          ],
+          "newVocab": [
+            {
+              "id": "en-v-up-for",
+              "language": "en",
+              "term": "up for",
+              "pronunciation": "ap for",
+              "contextClue": "Dipakai Nadia untuk mengajak Tom melakukan aktivitas santai.",
+              "meaningId": "berminat / mau ikut",
+              "exampleSentence": "Are you up for ramen after work?",
+              "exampleTranslationId": "Kamu mau makan ramen sepulang kerja?",
+              "unitId": "en-u2",
+              "lessonId": "en-u2-l2"
+            },
+            {
+              "id": "en-v-might-pour",
+              "language": "en",
+              "term": "might pour",
+              "pronunciation": "mait por",
+              "contextClue": "Alasan Tom ragu mendaki karena ramalan cuaca buruk.",
+              "meaningId": "mungkin turun hujan deras",
+              "exampleSentence": "Bring an umbrella, it might pour this afternoon.",
+              "exampleTranslationId": "Bawa payung, mungkin akan hujan deras sore ini.",
+              "unitId": "en-u2",
+              "lessonId": "en-u2-l2"
+            },
+            {
+              "id": "en-v-play-by-ear",
+              "language": "en",
+              "term": "play it by ear",
+              "pronunciation": "plei it bai ir",
+              "contextClue": "Keputusan untuk tidak mengunci rencana dulu dan melihat situasi nanti.",
+              "meaningId": "lihat situasi nanti (fleksibel)",
+              "exampleSentence": "We do not have a strict plan, we will just play it by ear.",
+              "exampleTranslationId": "Kami tidak punya jadwal ketat, kita lihat situasi nanti saja.",
+              "unitId": "en-u2",
+              "lessonId": "en-u2-l2"
+            }
+          ],
+          "challenges": [
+            {
+              "id": "en-u2-l2-c1",
+              "kind": "mcq",
+              "promptId": "Apa arti \"play it by ear\" dalam konteks merencanakan akhir pekan?",
+              "contextSnippet": "Let us play it by ear and check the sky Friday night.",
+              "targetVocabId": "en-v-play-by-ear",
+              "options": [
+                "Memutuskan sambil melihat kondisi nanti tanpa jadwal kaku",
+                "Mendengarkan musik selama perjalanan",
+                "Membatalkan rencana secara permanen",
+                "Mengundang lebih banyak orang"
+              ],
+              "acceptedAnswers": [
+                "Memutuskan sambil melihat kondisi nanti tanpa jadwal kaku"
+              ],
+              "naturalAnswer": "Memutuskan sambil melihat kondisi nanti tanpa jadwal kaku",
+              "conciseExplanationId": "Idiom \"play it by ear\" sangat populer untuk mengatakan kita putuskan nanti menyesuaikan keadaan."
+            },
+            {
+              "id": "en-u2-l2-c2",
+              "kind": "match",
+              "promptId": "Pasangkan ungkapan dengan maknanya.",
+              "targetVocabId": "en-v-up-for",
+              "matchPairs": [
+                {
+                  "id": "p1",
+                  "left": "up for",
+                  "right": "berminat / mau ikut"
+                },
+                {
+                  "id": "p2",
+                  "left": "might pour",
+                  "right": "mungkin hujan deras"
+                },
+                {
+                  "id": "p3",
+                  "left": "play it by ear",
+                  "right": "lihat situasi nanti"
+                }
+              ],
+              "acceptedAnswers": [
+                "up for=berminat / mau ikut;might pour=mungkin hujan deras;play it by ear=lihat situasi nanti"
+              ],
+              "naturalAnswer": "Semua pasangan cocok",
+              "conciseExplanationId": "Tiga ekspresi ini sering muncul saat merencanakan acara bareng teman."
+            },
+            {
+              "id": "en-u2-l2-c3",
+              "kind": "build",
+              "promptId": "Susun ajakan santai: \"Kamu mau ikut minum kopi nanti?\"",
+              "targetVocabId": "en-v-up-for",
+              "wordBank": [
+                "Are",
+                "you",
+                "up",
+                "for",
+                "coffee",
+                "later?",
+                "wanting"
+              ],
+              "acceptedAnswers": [
+                "Are you up for coffee later?",
+                "Are you up for coffee later"
+              ],
+              "naturalAnswer": "Are you up for coffee later?",
+              "conciseExplanationId": "Pola \"Are you up for + kata benda/aktivitas?\" terdengar akrab dan alami."
+            },
+            {
+              "id": "en-u2-l2-c4",
+              "kind": "listen",
+              "promptId": "Dengarkan audio lalu pilih alasan Tom ragu mendaki.",
+              "audioText": "Sounds tempting, though the forecast says it might pour.",
+              "targetVocabId": "en-v-might-pour",
+              "options": [
+                "Prakiraan cuaca bilang mungkin hujan deras",
+                "Tom sudah punya janji lain",
+                "Sepatu mendaki Tom rusak"
+              ],
+              "acceptedAnswers": [
+                "Prakiraan cuaca bilang mungkin hujan deras"
+              ],
+              "naturalAnswer": "Prakiraan cuaca bilang mungkin hujan deras",
+              "conciseExplanationId": "\"Pour\" berarti hujan turun dengan sangat deras (seperti dituang)."
+            },
+            {
+              "id": "en-u2-l2-c5",
+              "kind": "type",
+              "promptId": "Ketik idiom bahasa Inggris (4 kata) yang berarti \"lihat situasi nanti\".",
+              "contextSnippet": "Let us _____ and decide tomorrow.",
+              "targetVocabId": "en-v-play-by-ear",
+              "acceptedAnswers": [
+                "play it by ear"
+              ],
+              "naturalAnswer": "play it by ear",
+              "conciseExplanationId": "Pastikan menyertakan kata \"it\": \"play it by ear\", bukan \"play by ear\"."
+            }
+          ]
+        },
+        {
+          "id": "en-u2-l3",
+          "unitId": "en-u2",
+          "language": "en",
+          "order": 3,
+          "title": "Menyampaikan Masukan Halus",
+          "topicNote": "Menyusun pendapat singkat dalam diskusi",
+          "culturalTip": "Memulai masukan dengan \"Overall, ...\" lalu menyebut \"One minor thing...\" membuat kritik terasa konstruktif.",
+          "estimatedMinutes": 4,
+          "xpReward": 60,
+          "passageTitle": "Catatan ulasan desain produk",
+          "passageType": "paragraf",
+          "lines": [
+            {
+              "speaker": "Ulasan",
+              "text": "Overall, the new checkout flow feels much smoother than before.",
+              "translationId": "Secara keseluruhan, alur pembayaran baru terasa jauh lebih lancar dari sebelumnya.",
+              "highlightTerms": [
+                "Overall"
+              ]
+            },
+            {
+              "speaker": "Ulasan",
+              "text": "One minor thing: the shipping fee only shows up at the very end.",
+              "translationId": "Satu hal kecil: ongkos kirim baru muncul di bagian paling akhir.",
+              "highlightTerms": [
+                "shows up"
+              ]
+            },
+            {
+              "speaker": "Ulasan",
+              "text": "If we display it earlier, buyers will know what to expect right away.",
+              "translationId": "Jika kita menampilkannya lebih awal, pembeli akan langsung tahu gambarannya.",
+              "highlightTerms": [
+                "right away"
+              ]
+            }
+          ],
+          "newVocab": [
+            {
+              "id": "en-v-overall",
+              "language": "en",
+              "term": "Overall",
+              "pronunciation": "ou-ver-ol",
+              "contextClue": "Kata pembuka untuk merangkum kesan umum sebelum menyebut detail.",
+              "meaningId": "Secara keseluruhan",
+              "exampleSentence": "Overall, the trip was worth the long drive.",
+              "exampleTranslationId": "Secara keseluruhan, perjalanan itu sepadan dengan menyetir jauh.",
+              "unitId": "en-u2",
+              "lessonId": "en-u2-l3"
+            },
+            {
+              "id": "en-v-shows-up",
+              "language": "en",
+              "term": "shows up",
+              "pronunciation": "syous ap",
+              "contextClue": "Menjelaskan kapan informasi biaya muncul di layar.",
+              "meaningId": "muncul / tampil",
+              "exampleSentence": "The receipt shows up in your inbox within a minute.",
+              "exampleTranslationId": "Struknya muncul di kotak masuk dalam semenit.",
+              "unitId": "en-u2",
+              "lessonId": "en-u2-l3"
+            },
+            {
+              "id": "en-v-right-away",
+              "language": "en",
+              "term": "right away",
+              "pronunciation": "rait e-wei",
+              "contextClue": "Menunjukkan kecepatan pemahaman pembeli tanpa menunggu lama.",
+              "meaningId": "langsung / segera",
+              "exampleSentence": "I will look into this right away.",
+              "exampleTranslationId": "Saya akan segera memeriksa hal ini.",
+              "unitId": "en-u2",
+              "lessonId": "en-u2-l3"
+            }
+          ],
+          "challenges": [
+            {
+              "id": "en-u2-l3-c1",
+              "kind": "mcq",
+              "promptId": "Apa fungsi kata \"Overall\" di awal ulasan tadi?",
+              "contextSnippet": "Overall, the new checkout flow feels much smoother.",
+              "targetVocabId": "en-v-overall",
+              "options": [
+                "Merangkum penilaian secara keseluruhan",
+                "Menolak seluruh perubahan",
+                "Menunjukkan hal yang terlalu mahal",
+                "Meminta perpanjangan waktu"
+              ],
+              "acceptedAnswers": [
+                "Merangkum penilaian secara keseluruhan"
+              ],
+              "naturalAnswer": "Merangkum penilaian secara keseluruhan",
+              "conciseExplanationId": "\"Overall\" dipakai di awal kalimat untuk memberi gambaran besar sebelum masuk ke catatan rinci."
+            },
+            {
+              "id": "en-u2-l3-c2",
+              "kind": "micro-story",
+              "promptId": "Baca ulasan di atas: Apa satu hal kecil yang disarankan untuk diperbaiki?",
+              "targetVocabId": "en-v-shows-up",
+              "options": [
+                "Menampilkan ongkos kirim lebih awal agar pembeli langsung tahu",
+                "Menghapus ongkos kirim sepenuhnya",
+                "Mengubah warna tombol pembayaran"
+              ],
+              "acceptedAnswers": [
+                "Menampilkan ongkos kirim lebih awal agar pembeli langsung tahu"
+              ],
+              "naturalAnswer": "Menampilkan ongkos kirim lebih awal agar pembeli langsung tahu",
+              "conciseExplanationId": "Di teks tertulis: 'the shipping fee only shows up at the very end. If we display it earlier, buyers will know what to expect right away.'"
+            },
+            {
+              "id": "en-u2-l3-c3",
+              "kind": "build",
+              "promptId": "Susun kalimat: \"Saya akan segera membalas pesan itu.\"",
+              "targetVocabId": "en-v-right-away",
+              "wordBank": [
+                "I",
+                "will",
+                "reply",
+                "to",
+                "that",
+                "message",
+                "right",
+                "away."
+              ],
+              "acceptedAnswers": [
+                "I will reply to that message right away.",
+                "I will reply to that message right away"
+              ],
+              "naturalAnswer": "I will reply to that message right away.",
+              "conciseExplanationId": "\"Right away\" terdengar lebih alami dalam percakapan sehari-hari dibandingkan \"immediately\"."
+            },
+            {
+              "id": "en-u2-l3-c4",
+              "kind": "type",
+              "promptId": "Lengkapi kalimat agar berarti \"Harganya baru muncul di akhir.\" (2 kata).",
+              "contextSnippet": "The price only _____ at the end.",
+              "targetVocabId": "en-v-shows-up",
+              "acceptedAnswers": [
+                "shows up"
+              ],
+              "naturalAnswer": "shows up",
+              "conciseExplanationId": "Karena subjeknya tunggal (\"the price\"), kata kerjanya memakai akhiran s: \"shows up\"."
+            }
+          ]
+        },
+        {
+          "id": "en-u2-l4",
+          "unitId": "en-u2",
+          "language": "en",
+          "order": 4,
+          "title": "Unit 3 Boss Review: Koordinasi Tim",
+          "topicNote": "Simulasi rapat, rencana fleksibel, dan ulasan kerja",
+          "estimatedMinutes": 5,
+          "xpReward": 85,
+          "isBossReview": true,
+          "passageTitle": "Chat cepat Jumat siang",
+          "passageType": "dialog",
+          "lines": [
+            {
+              "speaker": "Rafi",
+              "text": "Something urgent came up. Can we push our review back to 3 PM?",
+              "translationId": "Ada hal mendesak muncul. Bisa kita mundurkan review ke jam 3 sore?",
+              "highlightTerms": [
+                "came up",
+                "push our review back"
+              ]
+            },
+            {
+              "speaker": "Ara",
+              "text": "Three PM works for me! Overall, the landing page looks great, just one minor thing.",
+              "translationId": "Jam 3 sore cocok buat saya! Secara keseluruhan landing page-nya keren, cuma satu hal kecil.",
+              "highlightTerms": [
+                "works for me",
+                "Overall"
+              ]
+            },
+            {
+              "speaker": "Rafi",
+              "text": "Got it, I will fix it right away. Are you up for coffee after?",
+              "translationId": "Siap, saya perbaiki segera. Kamu mau ngopi setelahnya?",
+              "highlightTerms": [
+                "right away",
+                "up for"
+              ]
+            }
+          ],
+          "newVocab": [],
+          "challenges": [
+            {
+              "id": "en-u2-l4-c1",
+              "kind": "boss-review",
+              "promptId": "Kamu mau memundurkan jadwal rapat karena ada urusan mendadak. Kalimat mana yang paling profesional?",
+              "targetVocabId": "en-v-push-back",
+              "options": [
+                "Something urgent came up. Could we push our call back by 30 minutes?",
+                "I am busy. Move the call.",
+                "Play it by ear, maybe no call."
+              ],
+              "acceptedAnswers": [
+                "Something urgent came up. Could we push our call back by 30 minutes?"
+              ],
+              "naturalAnswer": "Something urgent came up. Could we push our call back by 30 minutes?",
+              "conciseExplanationId": "Gabungan 'something urgent came up' + 'push back' sangat natural untuk komunikasi kerja.",
+              "isReviewCard": true,
+              "sourceLessonTitle": "Menggeser Jadwal Rapat"
+            },
+            {
+              "id": "en-u2-l4-c2",
+              "kind": "type",
+              "promptId": "Lengkapi: \"Saya akan segera memeriksanya.\" (2 kata).",
+              "contextSnippet": "I will check it _____.",
+              "targetVocabId": "en-v-right-away",
+              "acceptedAnswers": [
+                "right away"
+              ],
+              "naturalAnswer": "right away",
+              "conciseExplanationId": "Luar biasa! Sekarang kamu siap membuka Section 4: Trailblazer (B1).",
+              "isReviewCard": true,
+              "sourceLessonTitle": "Menyampaikan Masukan Halus"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en-u3",
+      "language": "en",
+      "level": "B1",
+      "section": {
+        "id": "trailblazer",
+        "order": 4,
+        "title": "Section 4: Trailblazer",
+        "subtitleId": "Level menengah: menyampaikan opini bernuansa, bahasa kerja alami, dan cerita pendek.",
+        "cefrRange": "B1"
+      },
+      "order": 4,
+      "title": "Unit 4: Opini, Nuansa & Cerita Nyata",
+      "description": "Berbeda pendapat secara elegan, membedakan gaya kasual vs profesional, dan menceritakan kejadian tak terduga.",
+      "guidebook": {
+        "grammarFocus": "Di level B1, fokusmu adalah merangkai ide kompleks dengan penanda wacana (\"to be honest\", \"from my perspective\") dan phrasal verbs naratif (\"turned out\", \"ended up\").",
+        "culturalNote": "Dalam diskusi berbahasa Inggris, langsung berkata \"You are wrong\" terdengar kasar. Validasi dulu sudut pandang lawan bicara dengan \"I see where you are coming from, however...\".",
+        "commonTraps": [
+          {
+            "wrong": "In my opinion, I think this is better.",
+            "right": "In my opinion, this is better. (atau From my perspective, this is better.)",
+            "noteId": "Hindari mengulang 'In my opinion' + 'I think' sekaligus karena maknanya ganda (redundan)."
+          },
+          {
+            "wrong": "We ended up to take a taxi.",
+            "right": "We ended up taking a taxi.",
+            "noteId": "Setelah 'ended up', kata kerja selalu berbentuk -ing (gerund)."
+          }
+        ],
+        "keyPhrases": [
+          {
+            "phrase": "I see where you are coming from",
+            "meaningId": "Saya paham sudut pandangmu"
+          },
+          {
+            "phrase": "Let us touch base tomorrow",
+            "meaningId": "Mari kita koordinasi singkat besok"
+          },
+          {
+            "phrase": "It turned out much better",
+            "meaningId": "Ternyata hasilnya jauh lebih baik"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "id": "en-u3-l1",
+          "unitId": "en-u3",
+          "language": "en",
+          "order": 1,
+          "title": "Opini & Ketidaksetujuan Halus",
+          "topicNote": "Berbeda pendapat tanpa memicu ketegangan",
+          "culturalTip": "Memulai tanggapan dengan \"I see where you are coming from\" menunjukkan kamu benar-benar mendengarkan sebelum memberi alternatif.",
+          "estimatedMinutes": 5,
+          "xpReward": 65,
+          "passageTitle": "Diskusi strategi peluncuran",
+          "passageType": "dialog",
+          "lines": [
+            {
+              "speaker": "Kevin",
+              "text": "To be honest, I think we should launch the app this Friday.",
+              "translationId": "Jujur saja, menurut saya kita sebaiknya meluncurkan aplikasinya Jumat ini.",
+              "highlightTerms": [
+                "To be honest"
+              ]
+            },
+            {
+              "speaker": "Sari",
+              "text": "I see where you are coming from, Kevin. However, from my perspective, we still need two days for testing.",
+              "translationId": "Saya paham sudut pandangmu, Kevin. Namun, dari sudut pandang saya, kita masih butuh dua hari untuk pengujian.",
+              "highlightTerms": [
+                "I see where you are coming from",
+                "from my perspective"
+              ]
+            },
+            {
+              "speaker": "Kevin",
+              "text": "Fair enough. Let us aim for Monday morning instead.",
+              "translationId": "Masuk akal. Mari kita targetkan Senin pagi saja.",
+              "highlightTerms": []
+            }
+          ],
+          "newVocab": [
+            {
+              "id": "en-v-to-be-honest",
+              "language": "en",
+              "term": "To be honest",
+              "pronunciation": "tu bi o-nest",
+              "contextClue": "Pembuka kalimat Kevin saat menyampaikan pendapat secara terus terang.",
+              "meaningId": "Jujur saja / terus terang",
+              "exampleSentence": "To be honest, I prefer working in the morning.",
+              "exampleTranslationId": "Jujur saja, saya lebih suka bekerja di pagi hari.",
+              "unitId": "en-u3",
+              "lessonId": "en-u3-l1"
+            },
+            {
+              "id": "en-v-coming-from",
+              "language": "en",
+              "term": "I see where you are coming from",
+              "pronunciation": "ai si wer yu ar ka-ming from",
+              "contextClue": "Cara diplomatis Sari mengakui argumen Kevin sebelum menawarkan opsi lain.",
+              "meaningId": "Saya paham sudut pandangmu",
+              "exampleSentence": "I see where you are coming from, but the budget is tight.",
+              "exampleTranslationId": "Saya paham sudut pandangmu, tapi anggarannya ketat.",
+              "unitId": "en-u3",
+              "lessonId": "en-u3-l1"
+            },
+            {
+              "id": "en-v-perspective",
+              "language": "en",
+              "term": "from my perspective",
+              "pronunciation": "from mai per-spek-tiv",
+              "contextClue": "Alternatif lebih profesional dari 'I think' saat rapat.",
+              "meaningId": "dari sudut pandang saya",
+              "exampleSentence": "From my perspective, simplicity matters most.",
+              "exampleTranslationId": "Dari sudut pandang saya, kesederhanaan paling penting.",
+              "unitId": "en-u3",
+              "lessonId": "en-u3-l1"
+            }
+          ],
+          "challenges": [
+            {
+              "id": "en-u3-l1-c1",
+              "kind": "mcq",
+              "promptId": "Apa maksud ungkapan \"I see where you are coming from\" dalam diskusi?",
+              "contextSnippet": "Sari: I see where you are coming from, Kevin.",
+              "targetVocabId": "en-v-coming-from",
+              "options": [
+                "Menunjukkan bahwa kamu memahami alasan atau sudut pandang lawan bicara",
+                "Menanyakan kota asal lawan bicara",
+                "Menyetujui seluruh usulan tanpa syarat",
+                "Mengakhiri rapat lebih cepat"
+              ],
+              "acceptedAnswers": [
+                "Menunjukkan bahwa kamu memahami alasan atau sudut pandang lawan bicara"
+              ],
+              "naturalAnswer": "Menunjukkan bahwa kamu memahami alasan atau sudut pandang lawan bicara",
+              "conciseExplanationId": "Ungkapan ini tidak berarti asal geografis, melainkan 'dari mana argumenmu berasal'."
+            },
+            {
+              "id": "en-u3-l1-c2",
+              "kind": "spot-mistake",
+              "promptId": "Pilih kalimat opini yang TIDAK redundan (tidak mengulang makna).",
+              "hint": "Jangan gabungkan 'In my opinion' dan 'I think' dalam satu kalimat.",
+              "targetVocabId": "en-v-perspective",
+              "options": [
+                "From my perspective, we need two more days for testing.",
+                "In my opinion, I think we need two more days for testing.",
+                "From my perspective, I opinion we need two more days."
+              ],
+              "acceptedAnswers": [
+                "From my perspective, we need two more days for testing."
+              ],
+              "naturalAnswer": "From my perspective, we need two more days for testing.",
+              "conciseExplanationId": "Cukup pilih salah satu: 'From my perspective,...' atau 'I think...'."
+            },
+            {
+              "id": "en-u3-l1-c3",
+              "kind": "build",
+              "promptId": "Susun kalimat: \"Jujur saja, saya lebih suka kopi hitam.\"",
+              "targetVocabId": "en-v-to-be-honest",
+              "wordBank": [
+                "To",
+                "be",
+                "honest,",
+                "I",
+                "prefer",
+                "black",
+                "coffee.",
+                "am"
+              ],
+              "acceptedAnswers": [
+                "To be honest, I prefer black coffee.",
+                "To be honest I prefer black coffee"
+              ],
+              "naturalAnswer": "To be honest, I prefer black coffee.",
+              "conciseExplanationId": "Dalam chat santai, 'To be honest' sering disingkat menjadi 'TBH'."
+            },
+            {
+              "id": "en-u3-l1-c4",
+              "kind": "type",
+              "promptId": "Lengkapi frasa profesional: \"Dari sudut pandang saya...\" (3 kata).",
+              "contextSnippet": "_____, simplicity matters most.",
+              "targetVocabId": "en-v-perspective",
+              "acceptedAnswers": [
+                "From my perspective",
+                "from my perspective"
+              ],
+              "naturalAnswer": "From my perspective",
+              "conciseExplanationId": "\"From my perspective\" terdengar matang dan objektif dalam presentasi atau diskusi."
+            }
+          ]
+        },
+        {
+          "id": "en-u3-l2",
+          "unitId": "en-u3",
+          "language": "en",
+          "order": 2,
+          "title": "Kasual vs Formal di Dunia Kerja",
+          "topicNote": "Idiom kantor yang sering dipakai tim global",
+          "culturalTip": "\"Touch base\" artinya kontak singkat untuk cek progres, bukan rapat panjang satu jam.",
+          "estimatedMinutes": 5,
+          "xpReward": 65,
+          "passageTitle": "Koordinasi proyek lintas tim",
+          "passageType": "dialog",
+          "lines": [
+            {
+              "speaker": "Maya",
+              "text": "Let us touch base tomorrow morning to review the client brief.",
+              "translationId": "Mari kita koordinasi singkat besok pagi untuk meninjau brief klien.",
+              "highlightTerms": [
+                "touch base"
+              ]
+            },
+            {
+              "speaker": "Dery",
+              "text": "Sure! Should I loop Rafi in on the email thread?",
+              "translationId": "Tentu! Perlu saya ikutsertakan Rafi di utas emailnya?",
+              "highlightTerms": [
+                "loop Rafi in"
+              ]
+            },
+            {
+              "speaker": "Maya",
+              "text": "Yes, please. Together we can figure it out much faster.",
+              "translationId": "Ya, tolong. Bersama-sama kita bisa menyelesaikannya jauh lebih cepat.",
+              "highlightTerms": [
+                "figure it out"
+              ]
+            }
+          ],
+          "newVocab": [
+            {
+              "id": "en-v-touch-base",
+              "language": "en",
+              "term": "touch base",
+              "pronunciation": "tach beis",
+              "contextClue": "Ajakan Maya untuk cek perkembangan singkat besok pagi.",
+              "meaningId": "koordinasi singkat / saling update",
+              "exampleSentence": "I will touch base with you next week.",
+              "exampleTranslationId": "Saya akan menghubungi Anda lagi minggu depan untuk update.",
+              "unitId": "en-u3",
+              "lessonId": "en-u3-l2"
+            },
+            {
+              "id": "en-v-loop-in",
+              "language": "en",
+              "term": "loop someone in",
+              "pronunciation": "lup sam-wan in",
+              "contextClue": "Memasukkan rekan kerja ke dalam email atau grup diskusi.",
+              "meaningId": "mengikutsertakan seseorang (di email/diskusi)",
+              "exampleSentence": "Please loop the design team in.",
+              "exampleTranslationId": "Tolong ikutsertakan tim desain.",
+              "unitId": "en-u3",
+              "lessonId": "en-u3-l2"
+            },
+            {
+              "id": "en-v-figure-out",
+              "language": "en",
+              "term": "figure it out",
+              "pronunciation": "fi-gyer it aut",
+              "contextClue": "Menemukan solusi atas suatu masalah bersama-sama.",
+              "meaningId": "menemukan solusinya / memecahkan masalahnya",
+              "exampleSentence": "Do not worry, we will figure it out.",
+              "exampleTranslationId": "Jangan khawatir, kita pasti akan menemukan solusinya.",
+              "unitId": "en-u3",
+              "lessonId": "en-u3-l2"
+            }
+          ],
+          "challenges": [
+            {
+              "id": "en-u3-l2-c1",
+              "kind": "mcq",
+              "promptId": "Jika rekan kerja berkata \"Please loop Rafi in on the email\", apa yang harus kamu lakukan?",
+              "contextSnippet": "Dery: Should I loop Rafi in on the email thread?",
+              "targetVocabId": "en-v-loop-in",
+              "options": [
+                "Menambahkan Rafi (CC/penerima) agar ikut memantau email tersebut",
+                "Menghapus Rafi dari daftar penerima",
+                "Mengirim email berulang kali ke Rafi",
+                "Menelpon Rafi secara terpisah tanpa email"
+              ],
+              "acceptedAnswers": [
+                "Menambahkan Rafi (CC/penerima) agar ikut memantau email tersebut"
+              ],
+              "naturalAnswer": "Menambahkan Rafi (CC/penerima) agar ikut memantau email tersebut",
+              "conciseExplanationId": "\"Loop [nama] in\" berarti memasukkan seseorang ke dalam lingkaran informasi."
+            },
+            {
+              "id": "en-u3-l2-c2",
+              "kind": "match",
+              "promptId": "Pasangkan idiom kerja dengan artinya.",
+              "targetVocabId": "en-v-touch-base",
+              "matchPairs": [
+                {
+                  "id": "p1",
+                  "left": "touch base",
+                  "right": "koordinasi singkat / saling update"
+                },
+                {
+                  "id": "p2",
+                  "left": "loop someone in",
+                  "right": "ikutsertakan di email/diskusi"
+                },
+                {
+                  "id": "p3",
+                  "left": "figure it out",
+                  "right": "temukan solusinya"
+                }
+              ],
+              "acceptedAnswers": [
+                "touch base=koordinasi singkat / saling update;loop someone in=ikutsertakan di email/diskusi;figure it out=temukan solusinya"
+              ],
+              "naturalAnswer": "Semua pasangan cocok",
+              "conciseExplanationId": "Tiga frasa ini sangat sering muncul di Slack, Teams, dan email kerja internasional."
+            },
+            {
+              "id": "en-u3-l2-c3",
+              "kind": "build",
+              "promptId": "Susun kalimat penyemangat: \"Jangan khawatir, kita akan menemukan solusinya.\"",
+              "targetVocabId": "en-v-figure-out",
+              "wordBank": [
+                "Do",
+                "not",
+                "worry,",
+                "we",
+                "will",
+                "figure",
+                "it",
+                "out."
+              ],
+              "acceptedAnswers": [
+                "Do not worry, we will figure it out.",
+                "Do not worry we will figure it out"
+              ],
+              "naturalAnswer": "Do not worry, we will figure it out.",
+              "conciseExplanationId": "\"Figure it out\" menunjukkan sikap tenang dan berorientasi solusi."
+            },
+            {
+              "id": "en-u3-l2-c4",
+              "kind": "type",
+              "promptId": "Ketik frasa kerja (2 kata) untuk \"koordinasi singkat / saling update\".",
+              "contextSnippet": "Let us _____ tomorrow morning.",
+              "targetVocabId": "en-v-touch-base",
+              "acceptedAnswers": [
+                "touch base"
+              ],
+              "naturalAnswer": "touch base",
+              "conciseExplanationId": "Asalnya dari olahraga bisbol, kini jadi idiom bisnis yang sangat umum."
+            }
+          ]
+        },
+        {
+          "id": "en-u3-l3",
+          "unitId": "en-u3",
+          "language": "en",
+          "order": 3,
+          "title": "Cerita Pendek: Ketinggalan Kereta",
+          "topicNote": "Menceritakan kejadian tak terduga dengan alur alami",
+          "culturalTip": "\"Turned out\" dan \"ended up\" adalah dua senjata utama penutur asli saat bercerita tentang rencana yang berubah di luar dugaan.",
+          "estimatedMinutes": 5,
+          "xpReward": 70,
+          "passageTitle": "Malam tak terduga di stasiun",
+          "passageType": "paragraf",
+          "lines": [
+            {
+              "speaker": "Cerita",
+              "text": "Last Friday, I missed the last train home because of heavy rain.",
+              "translationId": "Jumat lalu, saya ketinggalan kereta terakhir pulang karena hujan deras.",
+              "highlightTerms": []
+            },
+            {
+              "speaker": "Cerita",
+              "text": "I ended up waiting at a tiny noodle shop across the street.",
+              "translationId": "Saya akhirnya menunggu di kedai mi kecil di seberang jalan.",
+              "highlightTerms": [
+                "ended up"
+              ]
+            },
+            {
+              "speaker": "Cerita",
+              "text": "It turned out to be the best meal of my week, so I decided to make the best of the delay.",
+              "translationId": "Ternyata itu jadi makanan terenak minggu ini, jadi saya memutuskan menikmati saja keterlambatannya.",
+              "highlightTerms": [
+                "turned out",
+                "make the best of"
+              ]
+            }
+          ],
+          "newVocab": [
+            {
+              "id": "en-v-ended-up",
+              "language": "en",
+              "term": "ended up",
+              "pronunciation": "en-ded ap",
+              "contextClue": "Menjelaskan hasil akhir yang tidak direncanakan sebelumnya.",
+              "meaningId": "akhirnya (di luar rencana)",
+              "exampleSentence": "We ended up staying until midnight.",
+              "exampleTranslationId": "Kami akhirnya tinggal sampai tengah malam.",
+              "unitId": "en-u3",
+              "lessonId": "en-u3-l3"
+            },
+            {
+              "id": "en-v-turned-out",
+              "language": "en",
+              "term": "turned out",
+              "pronunciation": "ternd aut",
+              "contextClue": "Mengungkapkan fakta mengejutkan bahwa kedai mi itu sangat enak.",
+              "meaningId": "ternyata (hasilnya)",
+              "exampleSentence": "The exam turned out easier than I expected.",
+              "exampleTranslationId": "Ujiannya ternyata lebih mudah dari perkiraanku.",
+              "unitId": "en-u3",
+              "lessonId": "en-u3-l3"
+            },
+            {
+              "id": "en-v-make-best-of",
+              "language": "en",
+              "term": "make the best of",
+              "pronunciation": "meik de best ov",
+              "contextClue": "Sikap positif menghadapi keterlambatan kereta.",
+              "meaningId": "memanfaatkan sebaik mungkin (situasi kurang ideal)",
+              "exampleSentence": "It is raining, so let us make the best of our day indoors.",
+              "exampleTranslationId": "Sedang hujan, jadi mari kita nikmati saja hari ini di dalam ruangan.",
+              "unitId": "en-u3",
+              "lessonId": "en-u3-l3"
+            }
+          ],
+          "challenges": [
+            {
+              "id": "en-u3-l3-c1",
+              "kind": "micro-story",
+              "promptId": "Berdasarkan cerita pendek di atas, mengapa penulis tidak lagi kesal ketinggalan kereta?",
+              "targetVocabId": "en-v-turned-out",
+              "options": [
+                "Karena ia menemukan kedai mi yang ternyata menyajikan makanan terenak minggu itu",
+                "Karena keretanya kembali lagi ke stasiun",
+                "Karena temannya menjemputnya dengan mobil"
+              ],
+              "acceptedAnswers": [
+                "Karena ia menemukan kedai mi yang ternyata menyajikan makanan terenak minggu itu"
+              ],
+              "naturalAnswer": "Karena ia menemukan kedai mi yang ternyata menyajikan makanan terenak minggu itu",
+              "conciseExplanationId": "Kalimat 'It turned out to be the best meal of my week' menjelaskan perubahan suasana hati penulis."
+            },
+            {
+              "id": "en-u3-l3-c2",
+              "kind": "spot-mistake",
+              "promptId": "Perbaiki kalimat berikut: \"We ended up to take a taxi.\"",
+              "hint": "Setelah 'ended up', kata kerja wajib memakai akhiran -ing.",
+              "targetVocabId": "en-v-ended-up",
+              "options": [
+                "We ended up taking a taxi.",
+                "We ended up took a taxi.",
+                "We end up to take a taxi."
+              ],
+              "acceptedAnswers": [
+                "We ended up taking a taxi."
+              ],
+              "naturalAnswer": "We ended up taking a taxi.",
+              "conciseExplanationId": "Pola baku: 'end up + verb-ing' (ended up waiting, ended up taking)."
+            },
+            {
+              "id": "en-u3-l3-c3",
+              "kind": "fill-blank",
+              "promptId": "Lengkapi cerita ini dengan phrasal verb yang tepat.",
+              "contextSnippet": "The movie _____ to be much funnier than the trailer.",
+              "targetVocabId": "en-v-turned-out",
+              "options": [
+                "turned out",
+                "ended up",
+                "came up",
+                "touched base"
+              ],
+              "acceptedAnswers": [
+                "turned out"
+              ],
+              "naturalAnswer": "turned out",
+              "conciseExplanationId": "\"Turned out to be...\" dipakai saat hasil nyatanya berbeda dari ekspektasi awal."
+            },
+            {
+              "id": "en-u3-l3-c4",
+              "kind": "type",
+              "promptId": "Lengkapi: \"Kami akhirnya menunggu di kedai kopi.\" (2 kata).",
+              "contextSnippet": "We _____ waiting at a coffee shop.",
+              "targetVocabId": "en-v-ended-up",
+              "acceptedAnswers": [
+                "ended up"
+              ],
+              "naturalAnswer": "ended up",
+              "conciseExplanationId": "\"Ended up + verb-ing\" sangat alami untuk menceritakan hasil akhir yang tak terduga."
+            }
+          ]
+        },
+        {
+          "id": "en-u3-l4",
+          "unitId": "en-u3",
+          "language": "en",
+          "order": 4,
+          "title": "Unit 4 Boss Review: Diskusi & Cerita B1",
+          "topicNote": "Tantangan penutup Section 4 Trailblazer",
+          "estimatedMinutes": 6,
+          "xpReward": 100,
+          "isBossReview": true,
+          "passageTitle": "Evaluasi proyek setelah peluncuran",
+          "passageType": "dialog",
+          "lines": [
+            {
+              "speaker": "Nadia",
+              "text": "To be honest, I was nervous before launch, but it turned out really well!",
+              "translationId": "Jujur saja, saya sempat gugup sebelum peluncuran, tapi ternyata hasilnya sangat bagus!",
+              "highlightTerms": [
+                "To be honest",
+                "turned out"
+              ]
+            },
+            {
+              "speaker": "Reno",
+              "text": "I see where you are coming from. We ended up fixing two bugs just in time.",
+              "translationId": "Saya paham perasaanmu. Kita akhirnya memperbaiki dua bug tepat waktu.",
+              "highlightTerms": [
+                "I see where you are coming from",
+                "ended up"
+              ]
+            },
+            {
+              "speaker": "Nadia",
+              "text": "Let us touch base on Monday and loop the whole team in for a celebration.",
+              "translationId": "Mari kita koordinasi singkat Senin dan ajak seluruh tim untuk perayaan.",
+              "highlightTerms": [
+                "touch base",
+                "loop the whole team in"
+              ]
+            }
+          ],
+          "newVocab": [],
+          "challenges": [
+            {
+              "id": "en-u3-l4-c1",
+              "kind": "boss-review",
+              "promptId": "Kamu tidak setuju dengan usulan rekanmu, tapi ingin tetap sopan dan profesional. Kalimat mana yang terbaik?",
+              "targetVocabId": "en-v-coming-from",
+              "options": [
+                "I see where you are coming from, however from my perspective we need more testing.",
+                "You are wrong, we need more testing.",
+                "To be honest, your idea is bad."
+              ],
+              "acceptedAnswers": [
+                "I see where you are coming from, however from my perspective we need more testing."
+              ],
+              "naturalAnswer": "I see where you are coming from, however from my perspective we need more testing.",
+              "conciseExplanationId": "Kombinasi validasi ('I see where you are coming from') + sudut pandang ('from my perspective') adalah standar komunikasi B1+.",
+              "isReviewCard": true,
+              "sourceLessonTitle": "Opini & Ketidaksetujuan Halus"
+            },
+            {
+              "id": "en-u3-l4-c2",
+              "kind": "spot-mistake",
+              "promptId": "Pilih kalimat cerita yang benar secara tata bahasa.",
+              "targetVocabId": "en-v-ended-up",
+              "options": [
+                "We ended up staying until midnight, and it turned out great.",
+                "We ended up to stay until midnight, and it turned out great.",
+                "We ended up stayed until midnight, and it turned out great."
+              ],
+              "acceptedAnswers": [
+                "We ended up staying until midnight, and it turned out great."
+              ],
+              "naturalAnswer": "We ended up staying until midnight, and it turned out great.",
+              "conciseExplanationId": "Ingat: 'ended up' + verb-ing ('staying').",
+              "isReviewCard": true,
+              "sourceLessonTitle": "Cerita Pendek: Ketinggalan Kereta"
+            },
+            {
+              "id": "en-u3-l4-c3",
+              "kind": "type",
+              "promptId": "Terjemahkan frasa kerja ini: \"Kita pasti akan menemukan solusinya.\" (ketik 3 kata terakhir).",
+              "contextSnippet": "We will _____.",
+              "targetVocabId": "en-v-figure-out",
+              "acceptedAnswers": [
+                "figure it out"
+              ],
+              "naturalAnswer": "figure it out",
+              "conciseExplanationId": "Selamat! Kamu telah menuntaskan seluruh Section 1 hingga Section 4 (B1) Bahasa Inggris Voláris.",
+              "isReviewCard": true,
+              "sourceLessonTitle": "Kasual vs Formal di Dunia Kerja"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en-u4",
+      "language": "en",
+      "level": "B2",
+      "section": {
+        "id": "vanguard",
+        "order": 5,
+        "title": "Section 5: Vanguard",
+        "subtitleId": "Level mahir: negosiasi, argumen kritis, dan idiom tingkat lanjut.",
+        "cefrRange": "B2"
+      },
+      "order": 5,
+      "title": "Unit 5: Negosiasi, Argumen & Idiom Mahir",
+      "description": "Bernegosiasi secara diplomatis, membandingkan argumen kompleks, dan menggunakan idiom tingkat lanjut.",
+      "guidebook": {
+        "grammarFocus": "Pada level B2, gunakan penanda kontras (\"on the other hand\", \"whereas\") dan idiom profesional (\"meet halfway\", \"in the long run\") untuk membangun argumen yang meyakinkan.",
+        "culturalNote": "Dalam negosiasi berbahasa Inggris, nada kolaboratif ('How can we make this work?') jauh lebih efektif daripada penolakan kaku.",
+        "commonTraps": [
+          {
+            "wrong": "In the other hand, it is expensive.",
+            "right": "On the other hand, it is expensive.",
+            "noteId": "Preposisi wajibnya adalah 'On', bukan 'In'."
+          },
+          {
+            "wrong": "Let us cut the corners to save time.",
+            "right": "Let us not cut corners.",
+            "noteId": "Idiom 'cut corners' tidak memakai 'the' dan biasanya bernada negatif (menurunkan kualitas)."
+          }
+        ],
+        "keyPhrases": [
+          {
+            "phrase": "Can we meet halfway?",
+            "meaningId": "Bisakah kita cari jalan tengah?"
+          },
+          {
+            "phrase": "In the long run",
+            "meaningId": "Dalam jangka panjang"
+          },
+          {
+            "phrase": "Back to the drawing board",
+            "meaningId": "Kembali merancang dari awal"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "id": "en-u4-l1",
+          "unitId": "en-u4",
+          "language": "en",
+          "order": 1,
+          "title": "Negosiasi & Jalan Tengah",
+          "topicNote": "Mencapai kesepakatan saling menguntungkan",
+          "culturalTip": "Gunakan 'The bottom line is...' untuk merangkum syarat utama tanpa terdengar emosional.",
+          "estimatedMinutes": 5,
+          "xpReward": 75,
+          "passageTitle": "Negosiasi kontrak proyek",
+          "passageType": "dialog",
+          "lines": [
+            {
+              "speaker": "Client",
+              "text": "Your quote is slightly above our budget. Is a smaller scope on the table?",
+              "translationId": "Penawaran Anda sedikit di atas anggaran kami. Apakah ruang lingkup lebih kecil bisa dipertimbangkan?",
+              "highlightTerms": [
+                "on the table"
+              ]
+            },
+            {
+              "speaker": "Reno",
+              "text": "We can meet halfway by phasing the features into two milestones.",
+              "translationId": "Kita bisa cari jalan tengah dengan membagi fitur menjadi dua tahap.",
+              "highlightTerms": [
+                "meet halfway"
+              ]
+            },
+            {
+              "speaker": "Client",
+              "text": "That works. The bottom line is we need the core site live by June.",
+              "translationId": "Itu cocok. Inti utamanya, situs inti harus aktif sebelum Juni.",
+              "highlightTerms": [
+                "bottom line"
+              ]
+            }
+          ],
+          "newVocab": [
+            {
+              "id": "en-v-meet-halfway",
+              "language": "en",
+              "term": "meet halfway",
+              "pronunciation": "mit haf-wei",
+              "contextClue": "Usulan mencari titik tengah dalam negosiasi.",
+              "meaningId": "mencari jalan tengah / kompromi",
+              "exampleSentence": "Can we meet halfway on the delivery timeline?",
+              "exampleTranslationId": "Bisakah kita cari jalan tengah soal jadwal pengiriman?",
+              "unitId": "en-u4",
+              "lessonId": "en-u4-l1"
+            },
+            {
+              "id": "en-v-on-the-table",
+              "language": "en",
+              "term": "on the table",
+              "pronunciation": "on de tei-bel",
+              "contextClue": "Menunjukkan opsi yang masih terbuka untuk dibahas.",
+              "meaningId": "masih tersedia / bisa dipertimbangkan",
+              "exampleSentence": "A flexible payment plan is still on the table.",
+              "exampleTranslationId": "Skema pembayaran fleksibel masih bisa dipertimbangkan.",
+              "unitId": "en-u4",
+              "lessonId": "en-u4-l1"
+            },
+            {
+              "id": "en-v-bottom-line",
+              "language": "en",
+              "term": "bottom line",
+              "pronunciation": "bo-tem lain",
+              "contextClue": "Poin paling inti atau batas akhir yang tidak bisa ditawar.",
+              "meaningId": "inti utamanya / batas akhir",
+              "exampleSentence": "The bottom line is we cannot compromise on quality.",
+              "exampleTranslationId": "Inti utamanya, kita tidak bisa berkompromi soal kualitas.",
+              "unitId": "en-u4",
+              "lessonId": "en-u4-l1"
+            }
+          ],
+          "challenges": [
+            {
+              "id": "en-u4-l1-c1",
+              "kind": "mcq",
+              "promptId": "Apa arti frasa \"meet halfway\" saat bernegosiasi?",
+              "contextSnippet": "We can meet halfway by phasing the features.",
+              "hint": "",
+              "targetVocabId": "en-v-meet-halfway",
+              "options": [
+                "Mencari kompromi atau jalan tengah yang adil",
+                "Bertemu di tengah kota",
+                "Membatalkan setengah proyek",
+                "Menurunkan harga hingga nol"
+              ],
+              "acceptedAnswers": [
+                "Mencari kompromi atau jalan tengah yang adil"
+              ],
+              "naturalAnswer": "Mencari kompromi atau jalan tengah yang adil",
+              "conciseExplanationId": "\"Meet halfway\" berarti kedua pihak sama-sama mengalah sedikit demi kesepakatan."
+            },
+            {
+              "id": "en-u4-l1-c2",
+              "kind": "match",
+              "promptId": "Pasangkan ungkapan berikut dengan artinya yang paling tepat.",
+              "targetVocabId": "en-v-on-the-table",
+              "matchPairs": [
+                {
+                  "id": "p1",
+                  "left": "meet halfway",
+                  "right": "mencari jalan tengah / kompromi"
+                },
+                {
+                  "id": "p2",
+                  "left": "on the table",
+                  "right": "masih tersedia / bisa dipertimbangkan"
+                },
+                {
+                  "id": "p3",
+                  "left": "bottom line",
+                  "right": "inti utamanya / batas akhir"
+                }
+              ],
+              "acceptedAnswers": [
+                "meet halfway=mencari jalan tengah / kompromi;on the table=masih tersedia / bisa dipertimbangkan;bottom line=inti utamanya / batas akhir"
+              ],
+              "naturalAnswer": "Semua pasangan cocok",
+              "conciseExplanationId": "Menguasai ketiga frasa ini sekaligus akan mempercepat refleks bicaramu."
+            },
+            {
+              "id": "en-u4-l1-c3",
+              "kind": "fill-blank",
+              "promptId": "Lengkapi kalimat negosiasi ini.",
+              "contextSnippet": "A flexible payment plan is still _____.",
+              "hint": "",
+              "targetVocabId": "en-v-on-the-table",
+              "options": [
+                "on the table",
+                "in the long run",
+                "cut corners",
+                "back to the drawing board"
+              ],
+              "acceptedAnswers": [
+                "on the table"
+              ],
+              "naturalAnswer": "on the table",
+              "conciseExplanationId": "\"On the table\" berarti opsi masih tersedia untuk didiskusikan."
+            },
+            {
+              "id": "en-u4-l1-c4",
+              "kind": "listen",
+              "promptId": "Dengarkan audio lalu pilih inti pesan klien.",
+              "audioText": "The bottom line is we need the core site live by June.",
+              "targetVocabId": "en-v-bottom-line",
+              "options": [
+                "Syarat utamanya situs inti harus aktif sebelum Juni",
+                "Klien tidak peduli kapan situsnya selesai",
+                "Klien ingin menghapus semua fitur inti"
+              ],
+              "acceptedAnswers": [
+                "Syarat utamanya situs inti harus aktif sebelum Juni"
+              ],
+              "naturalAnswer": "Syarat utamanya situs inti harus aktif sebelum Juni",
+              "conciseExplanationId": "\"The bottom line\" selalu merujuk pada poin paling krusial."
+            },
+            {
+              "id": "en-u4-l1-c5",
+              "kind": "type",
+              "promptId": "Ketik frasa bahasa Inggris (2 kata) untuk \"inti utamanya / batas akhir\".",
+              "contextSnippet": "The _____ is we cannot compromise on quality.",
+              "hint": "",
+              "targetVocabId": "en-v-bottom-line",
+              "acceptedAnswers": [
+                "bottom line"
+              ],
+              "naturalAnswer": "bottom line",
+              "conciseExplanationId": "Sangat sering dipakai di rapat bisnis maupun diskusi serius."
+            }
+          ]
+        },
+        {
+          "id": "en-u4-l2",
+          "unitId": "en-u4",
+          "language": "en",
+          "order": 2,
+          "title": "Menimbang Argumen Kritis",
+          "topicNote": "Membandingkan untung rugi jangka panjang",
+          "culturalTip": "Kombinasi 'weigh the pros and cons' + 'in the long run' membuat argumenmu terdengar sangat terstruktur.",
+          "estimatedMinutes": 5,
+          "xpReward": 75,
+          "passageTitle": "Diskusi kerja jarak jauh vs kantor",
+          "passageType": "paragraf",
+          "lines": [
+            {
+              "speaker": "Esai",
+              "text": "Before shifting fully remote, teams must weigh the pros and cons carefully.",
+              "translationId": "Sebelum beralih penuh ke kerja jarak jauh, tim harus menimbang untung ruginya dengan cermat.",
+              "highlightTerms": [
+                "weigh the pros and cons"
+              ]
+            },
+            {
+              "speaker": "Esai",
+              "text": "It cuts commute time; on the other hand, spontaneous mentoring becomes harder.",
+              "translationId": "Ini memangkas waktu perjalanan; di sisi lain, bimbingan spontan jadi lebih sulit.",
+              "highlightTerms": [
+                "on the other hand"
+              ]
+            },
+            {
+              "speaker": "Esai",
+              "text": "In the long run, a hybrid model often balances flexibility and culture.",
+              "translationId": "Dalam jangka panjang, model hibrida sering menyeimbangkan fleksibilitas dan budaya kerja.",
+              "highlightTerms": [
+                "In the long run"
+              ]
+            }
+          ],
+          "newVocab": [
+            {
+              "id": "en-v-on-the-other-hand",
+              "language": "en",
+              "term": "on the other hand",
+              "pronunciation": "on di a-der haend",
+              "contextClue": "Menghubungkan dua sudut pandang yang kontras.",
+              "meaningId": "di sisi lain",
+              "exampleSentence": "Remote work saves time; on the other hand, it can feel isolating.",
+              "exampleTranslationId": "Kerja jarak jauh hemat waktu; di sisi lain, bisa terasa sepi.",
+              "unitId": "en-u4",
+              "lessonId": "en-u4-l2"
+            },
+            {
+              "id": "en-v-weigh-the-pros",
+              "language": "en",
+              "term": "weigh the pros and cons",
+              "pronunciation": "wei de prouz en konz",
+              "contextClue": "Mempertimbangkan sisi baik dan buruk sebelum memutuskan.",
+              "meaningId": "menimbang untung ruginya",
+              "exampleSentence": "Let us weigh the pros and cons before signing.",
+              "exampleTranslationId": "Mari kita timbang untung ruginya sebelum menandatangani.",
+              "unitId": "en-u4",
+              "lessonId": "en-u4-l2"
+            },
+            {
+              "id": "en-v-long-run",
+              "language": "en",
+              "term": "in the long run",
+              "pronunciation": "in de long ran",
+              "contextClue": "Melihat dampak jangka panjang suatu keputusan.",
+              "meaningId": "dalam jangka panjang",
+              "exampleSentence": "Investing in clean code pays off in the long run.",
+              "exampleTranslationId": "Berinvestasi pada kode bersih terbayar dalam jangka panjang.",
+              "unitId": "en-u4",
+              "lessonId": "en-u4-l2"
+            }
+          ],
+          "challenges": [
+            {
+              "id": "en-u4-l2-c1",
+              "kind": "mcq",
+              "promptId": "Apa fungsi frasa \"on the other hand\"?",
+              "contextSnippet": "It cuts commute time; on the other hand, mentoring becomes harder.",
+              "hint": "",
+              "targetVocabId": "en-v-on-the-other-hand",
+              "options": [
+                "Memperkenalkan sudut pandang atau sisi yang berlawanan",
+                "Menambahkan contoh yang sama",
+                "Menyimpulkan seluruh esai",
+                "Menunjukkan urutan waktu"
+              ],
+              "acceptedAnswers": [
+                "Memperkenalkan sudut pandang atau sisi yang berlawanan"
+              ],
+              "naturalAnswer": "Memperkenalkan sudut pandang atau sisi yang berlawanan",
+              "conciseExplanationId": "\"On the other hand\" adalah penanda kontras klasik di level B2."
+            },
+            {
+              "id": "en-u4-l2-c2",
+              "kind": "match",
+              "promptId": "Pasangkan ungkapan berikut dengan artinya yang paling tepat.",
+              "targetVocabId": "en-v-weigh-the-pros",
+              "matchPairs": [
+                {
+                  "id": "p1",
+                  "left": "on the other hand",
+                  "right": "di sisi lain"
+                },
+                {
+                  "id": "p2",
+                  "left": "weigh the pros and cons",
+                  "right": "menimbang untung ruginya"
+                },
+                {
+                  "id": "p3",
+                  "left": "in the long run",
+                  "right": "dalam jangka panjang"
+                }
+              ],
+              "acceptedAnswers": [
+                "on the other hand=di sisi lain;weigh the pros and cons=menimbang untung ruginya;in the long run=dalam jangka panjang"
+              ],
+              "naturalAnswer": "Semua pasangan cocok",
+              "conciseExplanationId": "Menguasai ketiga frasa ini sekaligus akan mempercepat refleks bicaramu."
+            },
+            {
+              "id": "en-u4-l2-c3",
+              "kind": "spot-mistake",
+              "promptId": "Perbaiki kesalahan preposisi berikut: \"In the other hand, it saves money.\"",
+              "contextSnippet": "",
+              "hint": "",
+              "targetVocabId": "en-v-weigh-the-pros",
+              "options": [
+                "On the other hand, it saves money.",
+                "At the other hand, it saves money.",
+                "By the other hand, it saves money."
+              ],
+              "acceptedAnswers": [
+                "On the other hand, it saves money."
+              ],
+              "naturalAnswer": "On the other hand, it saves money.",
+              "conciseExplanationId": "Selalu gunakan 'On the other hand', bukan 'In'."
+            },
+            {
+              "id": "en-u4-l2-c4",
+              "kind": "micro-story",
+              "promptId": "Menurut teks di atas, model kerja apa yang paling seimbang dalam jangka panjang?",
+              "targetVocabId": "en-v-long-run",
+              "options": [
+                "Model hibrida (hybrid model)",
+                "Kerja jarak jauh 100%",
+                "Kerja lembur setiap akhir pekan"
+              ],
+              "acceptedAnswers": [
+                "Model hibrida (hybrid model)"
+              ],
+              "naturalAnswer": "Model hibrida (hybrid model)",
+              "conciseExplanationId": "Teks menyebut: 'In the long run, a hybrid model often balances flexibility and culture.'"
+            },
+            {
+              "id": "en-u4-l2-c5",
+              "kind": "type",
+              "promptId": "Ketik frasa (4 kata) untuk \"dalam jangka panjang\".",
+              "contextSnippet": "Investing in quality pays off _____.",
+              "hint": "",
+              "targetVocabId": "en-v-long-run",
+              "acceptedAnswers": [
+                "in the long run"
+              ],
+              "naturalAnswer": "in the long run",
+              "conciseExplanationId": "Frasa wajib untuk membahas dampak masa depan."
+            }
+          ]
+        },
+        {
+          "id": "en-u4-l3",
+          "unitId": "en-u4",
+          "language": "en",
+          "order": 3,
+          "title": "Idiom Pemecahan Masalah",
+          "topicNote": "Membahas kegagalan, kualitas, dan hikmah",
+          "culturalTip": "Idiom 'silver lining' berasal dari pepatah 'Every cloud has a silver lining'.",
+          "estimatedMinutes": 5,
+          "xpReward": 80,
+          "passageTitle": "Evaluasi prototipe produk",
+          "passageType": "dialog",
+          "lines": [
+            {
+              "speaker": "Lead",
+              "text": "The first prototype failed user testing, so we are back to the drawing board.",
+              "translationId": "Prototipe pertama gagal uji pengguna, jadi kita kembali merancang dari awal.",
+              "highlightTerms": [
+                "back to the drawing board"
+              ]
+            },
+            {
+              "speaker": "Dev",
+              "text": "At least we did not cut corners on testing. That is the silver lining.",
+              "translationId": "Setidaknya kita tidak asal-asalan saat pengujian. Itu hikmahnya.",
+              "highlightTerms": [
+                "cut corners",
+                "silver lining"
+              ]
+            }
+          ],
+          "newVocab": [
+            {
+              "id": "en-v-silver-lining",
+              "language": "en",
+              "term": "silver lining",
+              "pronunciation": "sil-ver lai-ning",
+              "contextClue": "Sisi positif tersembunyi di balik situasi sulit.",
+              "meaningId": "hikmah / sisi positif di balik musibah",
+              "exampleSentence": "Every setback has a silver lining if you look closely.",
+              "exampleTranslationId": "Setiap hambatan punya hikmah jika kamu melihat lebih dekat.",
+              "unitId": "en-u4",
+              "lessonId": "en-u4-l3"
+            },
+            {
+              "id": "en-v-cut-corners",
+              "language": "en",
+              "term": "cut corners",
+              "pronunciation": "kat kor-nerz",
+              "contextClue": "Mengambil jalan pintas yang menurunkan kualitas.",
+              "meaningId": "mengambil jalan pintas (asal-asalan)",
+              "exampleSentence": "If we cut corners now, we will pay for it later.",
+              "exampleTranslationId": "Kalau kita asal-asalan sekarang, kita akan menanggung akibatnya nanti.",
+              "unitId": "en-u4",
+              "lessonId": "en-u4-l3"
+            },
+            {
+              "id": "en-v-back-to-drawing",
+              "language": "en",
+              "term": "back to the drawing board",
+              "pronunciation": "baek tu de dro-ing bord",
+              "contextClue": "Memulai ulang rencana dari awal karena rencana lama gagal.",
+              "meaningId": "kembali merancang dari awal",
+              "exampleSentence": "The prototype failed, so it is back to the drawing board.",
+              "exampleTranslationId": "Prototipenya gagal, jadi kita kembali merancang dari awal.",
+              "unitId": "en-u4",
+              "lessonId": "en-u4-l3"
+            }
+          ],
+          "challenges": [
+            {
+              "id": "en-u4-l3-c1",
+              "kind": "mcq",
+              "promptId": "Apa arti idiom \"silver lining\"?",
+              "contextSnippet": "At least we caught the bug early. That is the silver lining.",
+              "hint": "",
+              "targetVocabId": "en-v-silver-lining",
+              "options": [
+                "Sisi positif atau hikmah di balik situasi kurang baik",
+                "Garis batas anggaran perusahaan",
+                "Desain antarmuka berwarna perak",
+                "Kegagalan total tanpa solusi"
+              ],
+              "acceptedAnswers": [
+                "Sisi positif atau hikmah di balik situasi kurang baik"
+              ],
+              "naturalAnswer": "Sisi positif atau hikmah di balik situasi kurang baik",
+              "conciseExplanationId": "\"Silver lining\" menggambarkan hal baik yang muncul dari kejadian sulit."
+            },
+            {
+              "id": "en-u4-l3-c2",
+              "kind": "match",
+              "promptId": "Pasangkan ungkapan berikut dengan artinya yang paling tepat.",
+              "targetVocabId": "en-v-cut-corners",
+              "matchPairs": [
+                {
+                  "id": "p1",
+                  "left": "silver lining",
+                  "right": "hikmah / sisi positif di balik musibah"
+                },
+                {
+                  "id": "p2",
+                  "left": "cut corners",
+                  "right": "mengambil jalan pintas (asal-asalan)"
+                },
+                {
+                  "id": "p3",
+                  "left": "back to the drawing board",
+                  "right": "kembali merancang dari awal"
+                }
+              ],
+              "acceptedAnswers": [
+                "silver lining=hikmah / sisi positif di balik musibah;cut corners=mengambil jalan pintas (asal-asalan);back to the drawing board=kembali merancang dari awal"
+              ],
+              "naturalAnswer": "Semua pasangan cocok",
+              "conciseExplanationId": "Menguasai ketiga frasa ini sekaligus akan mempercepat refleks bicaramu."
+            },
+            {
+              "id": "en-u4-l3-c3",
+              "kind": "build",
+              "promptId": "Susun kalimat: \"Kita tidak boleh mengambil jalan pintas soal keamanan.\"",
+              "contextSnippet": "",
+              "hint": "",
+              "targetVocabId": "en-v-cut-corners",
+              "wordBank": [
+                "We",
+                "cannot",
+                "cut",
+                "corners",
+                "on",
+                "security.",
+                "the"
+              ],
+              "acceptedAnswers": [
+                "We cannot cut corners on security.",
+                "We cannot cut corners on security"
+              ],
+              "naturalAnswer": "We cannot cut corners on security.",
+              "conciseExplanationId": "\"Cut corners\" tidak memakai artikel 'the'."
+            },
+            {
+              "id": "en-u4-l3-c4",
+              "kind": "listen",
+              "promptId": "Dengarkan audio lalu pilih situasinya.",
+              "audioText": "The first prototype failed, so we are back to the drawing board.",
+              "targetVocabId": "en-v-back-to-drawing",
+              "options": [
+                "Tim harus merancang ulang rencana dari awal",
+                "Tim sudah siap meluncurkan produk besok",
+                "Tim sedang menggambar logo baru"
+              ],
+              "acceptedAnswers": [
+                "Tim harus merancang ulang rencana dari awal"
+              ],
+              "naturalAnswer": "Tim harus merancang ulang rencana dari awal",
+              "conciseExplanationId": "\"Back to the drawing board\" berarti memulai ulang perencanaan."
+            },
+            {
+              "id": "en-u4-l3-c5",
+              "kind": "type",
+              "promptId": "Ketik idiom (2 kata) yang berarti \"mengambil jalan pintas / asal-asalan\".",
+              "contextSnippet": "If we _____ now, we will pay for it later.",
+              "hint": "",
+              "targetVocabId": "en-v-back-to-drawing",
+              "acceptedAnswers": [
+                "cut corners"
+              ],
+              "naturalAnswer": "cut corners",
+              "conciseExplanationId": "Idiom B2 yang sangat sering dipakai di dunia teknik dan bisnis."
+            }
+          ]
+        },
+        {
+          "id": "en-u4-l4",
+          "unitId": "en-u4",
+          "language": "en",
+          "order": 4,
+          "title": "Unit 5 Boss Review: Master B2",
+          "topicNote": "Ujian akhir Section 5 Vanguard (B2)",
+          "culturalTip": "Selesaikan tantangan ini untuk menuntaskan kurikulum Bahasa Inggris hingga B2!",
+          "estimatedMinutes": 6,
+          "xpReward": 120,
+          "passageTitle": "Keputusan strategis tim",
+          "passageType": "dialog",
+          "lines": [
+            {
+              "speaker": "PM",
+              "text": "Let us weigh the pros and cons. Cutting corners might hurt us in the long run.",
+              "translationId": "Mari kita timbang untung ruginya. Asal-asalan bisa merugikan kita dalam jangka panjang.",
+              "highlightTerms": [
+                "weigh the pros and cons",
+                "in the long run"
+              ]
+            },
+            {
+              "speaker": "Lead",
+              "text": "Agreed. Let us meet halfway on the scope so quality stays on the table.",
+              "translationId": "Setuju. Mari cari jalan tengah soal ruang lingkup agar kualitas tetap terjaga.",
+              "highlightTerms": [
+                "meet halfway",
+                "on the table"
+              ]
+            }
+          ],
+          "newVocab": [],
+          "challenges": [
+            {
+              "id": "en-u4-l4-c1",
+              "kind": "boss-review",
+              "promptId": "Klien meminta tenggat terlalu cepat yang berisiko menurunkan kualitas. Respons B2 mana yang paling diplomatis?",
+              "targetVocabId": "en-v-meet-halfway",
+              "options": [
+                "We cannot cut corners on quality, but we can meet halfway by launching in two phases.",
+                "No, that is impossible and you are wrong.",
+                "Okay, we will cut corners to finish tonight."
+              ],
+              "acceptedAnswers": [
+                "We cannot cut corners on quality, but we can meet halfway by launching in two phases."
+              ],
+              "naturalAnswer": "We cannot cut corners on quality, but we can meet halfway by launching in two phases.",
+              "conciseExplanationId": "Menggabungkan ketegasan kualitas dan solusi kompromi adalah ciri komunikasi B2.",
+              "isReviewCard": true,
+              "sourceLessonTitle": "Negosiasi & Jalan Tengah"
+            },
+            {
+              "id": "en-u4-l4-c2",
+              "kind": "type",
+              "promptId": "Lengkapi: \"Dalam jangka panjang, keputusan ini akan terbayar.\" (4 kata).",
+              "contextSnippet": "_____, this decision will pay off.",
+              "targetVocabId": "en-v-long-run",
+              "acceptedAnswers": [
+                "In the long run",
+                "in the long run"
+              ],
+              "naturalAnswer": "In the long run",
+              "conciseExplanationId": "Selamat! Kamu telah menuntaskan seluruh level Bahasa Inggris A1.1 hingga B2.",
+              "isReviewCard": true,
+              "sourceLessonTitle": "Menimbang Argumen Kritis"
+            }
+          ],
+          "isBossReview": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,46 +1,14 @@
 import type { LanguageCode, LanguagePack, Lesson, VocabItem } from '../types/curriculum';
-import { englishUnits } from './curriculumEn';
-import { germanUnits } from './curriculumDe';
-import { frenchUnits } from './curriculumFr';
-import { spanishUnits } from './curriculumEs';
+import materiEn from './materiEn.json';
+import materiDe from './materiDe.json';
+import materiFr from './materiFr.json';
+import materiEs from './materiEs.json';
 
 export const LANGUAGE_PACKS: Record<LanguageCode, LanguagePack> = {
-  en: {
-    code: 'en',
-    nameId: 'Bahasa Inggris',
-    nativeName: 'English',
-    speechLocale: 'en-US',
-    diacritics: [],
-    tagline: 'Percakapan kafe, perkenalan, arah kota, dan komunikasi kerja sehari-hari.',
-    units: englishUnits
-  },
-  de: {
-    code: 'de',
-    nameId: 'Bahasa Jerman',
-    nativeName: 'Deutsch',
-    speechLocale: 'de-DE',
-    diacritics: ['ä', 'ö', 'ü', 'ß', 'Ä', 'Ö', 'Ü'],
-    tagline: 'Pola sopan di toko roti, restoran, stasiun kereta, dan janji temu.',
-    units: germanUnits
-  },
-  fr: {
-    code: 'fr',
-    nameId: 'Bahasa Prancis',
-    nativeName: 'Français',
-    speechLocale: 'fr-FR',
-    diacritics: ['é', 'è', 'ê', 'à', 'ç', 'ô', 'û'],
-    tagline: 'Sopan santun boulangerie, arah metro, rutinitas, dan ajakan santai.',
-    units: frenchUnits
-  },
-  es: {
-    code: 'es',
-    nameId: 'Bahasa Spanyol',
-    nativeName: 'Español',
-    speechLocale: 'es-ES',
-    diacritics: ['á', 'é', 'í', 'ó', 'ú', 'ñ', '¿', '¡'],
-    tagline: 'Obrolan hangat di kafe, tiket kereta, dan rencana akhir pekan.',
-    units: spanishUnits
-  }
+  en: materiEn as LanguagePack,
+  de: materiDe as LanguagePack,
+  fr: materiFr as LanguagePack,
+  es: materiEs as LanguagePack
 };
 
 export const LANGUAGE_LIST: LanguagePack[] = [

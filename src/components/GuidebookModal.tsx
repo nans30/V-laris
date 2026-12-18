@@ -63,6 +63,24 @@ export function GuidebookModal({
           <p className="guidebook-body">{unit.guidebook.culturalNote}</p>
         </div>
 
+        {unit.guidebook.commonTraps && unit.guidebook.commonTraps.length > 0 && (
+          <div className="guidebook-section is-traps">
+            <h3 className="guidebook-heading">Jebakan Umum (Hindari Ini)</h3>
+            <div className="guidebook-traps-list">
+              {unit.guidebook.commonTraps.map((trap, idx) => (
+                <div key={idx} className="trap-row">
+                  <div className="trap-compare">
+                    <span className="trap-wrong">{trap.wrong}</span>
+                    <span className="trap-arrow" aria-hidden="true">-&gt;</span>
+                    <span className="trap-right">{trap.right}</span>
+                  </div>
+                  <p className="trap-note">{trap.noteId}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        )}
+
         <div className="guidebook-section">
           <h3 className="guidebook-heading">Frasa Kunci (Ketuk Audio untuk Mendengar)</h3>
           <div className="guidebook-phrase-list">

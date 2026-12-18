@@ -1,0 +1,3128 @@
+{
+  "code": "de",
+  "nameId": "Bahasa Jerman",
+  "nativeName": "Deutsch",
+  "speechLocale": "de-DE",
+  "diacritics": [
+    "ä",
+    "ö",
+    "ü",
+    "ß",
+    "Ä",
+    "Ö",
+    "Ü"
+  ],
+  "tagline": "Dari sapaan pertama hingga negosiasi profesional berbahasa Jerman.",
+  "units": [
+    {
+      "id": "de-u0",
+      "language": "de",
+      "level": "A1.1",
+      "section": {
+        "id": "rookie",
+        "order": 1,
+        "title": "Section 1: Rookie",
+        "subtitleId": "Fondasi pemula: sapaan, perkenalan, dan kata sopan sehari-hari.",
+        "cefrRange": "A1 Awal"
+      },
+      "order": 1,
+      "title": "Unit 1: Halo, Nama & Kata Sopan",
+      "description": "Fondasi pemula bahasa Jerman: menyapa sepanjang hari, menyebut nama, terima kasih, dan kabar.",
+      "guidebook": {
+        "grammarFocus": "Kata kerja selalu di posisi ke-2 pada kalimat pernyataan ('Ich bin Raka'). Semua kata benda wajib diawali huruf kapital.",
+        "culturalNote": "Kata 'Bitte' serbaguna: bisa berarti 'tolong', 'silakan', maupun 'sama-sama'.",
+        "commonTraps": [
+          {
+            "wrong": "Ich bin gut (untuk jawab kabar).",
+            "right": "Mir geht es gut.",
+            "noteId": "Untuk menjawab 'Wie geht es dir?', pakai 'Mir geht es gut', bukan 'Ich bin gut'."
+          },
+          {
+            "wrong": "ich komme aus indonesien.",
+            "right": "Ich komme aus Indonesien.",
+            "noteId": "Nama negara dan kata benda selalu berhuruf kapital."
+          }
+        ],
+        "keyPhrases": [
+          {
+            "phrase": "Hallo, ich bin...",
+            "meaningId": "Halo, saya..."
+          },
+          {
+            "phrase": "Danke schön / Bitte schön",
+            "meaningId": "Terima kasih banyak / Sama-sama"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "id": "de-u0-l1",
+          "unitId": "de-u0",
+          "language": "de",
+          "order": 1,
+          "title": "Hallo & Ich bin...",
+          "topicNote": "Menyapa dan menyebut nama",
+          "culturalTip": "'Guten Morgen' dipakai sebelum tengah hari, 'Guten Tag' siang hari.",
+          "estimatedMinutes": 4,
+          "xpReward": 40,
+          "passageTitle": "Sapaan pertama di kampus",
+          "passageType": "dialog",
+          "lines": [
+            {
+              "speaker": "Lena",
+              "text": "Hallo! Ich bin Lena.",
+              "translationId": "Halo! Saya Lena.",
+              "highlightTerms": [
+                "Ich bin"
+              ]
+            },
+            {
+              "speaker": "Raka",
+              "text": "Guten Tag! Ich bin Raka. Freut mich!",
+              "translationId": "Selamat siang! Saya Raka. Senang berkenalan!",
+              "highlightTerms": [
+                "Guten Tag",
+                "Freut mich"
+              ]
+            }
+          ],
+          "newVocab": [
+            {
+              "id": "de-v-ich-bin",
+              "language": "de",
+              "term": "Ich bin",
+              "pronunciation": "ikh bin",
+              "contextClue": "Cara paling singkat menyebut namamu.",
+              "meaningId": "Saya adalah / Saya",
+              "exampleSentence": "Hallo, ich bin Sari.",
+              "exampleTranslationId": "Halo, saya Sari.",
+              "unitId": "de-u0",
+              "lessonId": "de-u0-l1"
+            },
+            {
+              "id": "de-v-guten-tag",
+              "language": "de",
+              "term": "Guten Tag",
+              "pronunciation": "gu-ten tak",
+              "contextClue": "Sapaan sopan pada siang hari.",
+              "meaningId": "Selamat siang",
+              "exampleSentence": "Guten Tag, Frau Weber!",
+              "exampleTranslationId": "Selamat siang, Ibu Weber!",
+              "unitId": "de-u0",
+              "lessonId": "de-u0-l1"
+            },
+            {
+              "id": "de-v-freut-mich",
+              "language": "de",
+              "term": "Freut mich",
+              "pronunciation": "froit mikh",
+              "contextClue": "Ucapan ramah setelah berkenalan.",
+              "meaningId": "Senang berkenalan",
+              "exampleSentence": "Hallo Jonas, freut mich!",
+              "exampleTranslationId": "Halo Jonas, senang berkenalan!",
+              "unitId": "de-u0",
+              "lessonId": "de-u0-l1"
+            }
+          ],
+          "challenges": [
+            {
+              "id": "de-u0-l1-c1",
+              "kind": "mcq",
+              "promptId": "Apa arti ungkapan \"Ich bin\" dalam konteks dialog/teks?",
+              "contextSnippet": "Hallo, ich bin Sari.",
+              "hint": "Cara paling singkat menyebut namamu.",
+              "targetVocabId": "de-v-ich-bin",
+              "options": [
+                "Saya adalah / Saya",
+                "Selamat malam",
+                "Permisi numpang lewat",
+                "Sampai jumpa besok"
+              ],
+              "acceptedAnswers": [
+                "Saya adalah / Saya"
+              ],
+              "naturalAnswer": "Saya adalah / Saya",
+              "conciseExplanationId": "\"Ich bin\" berarti \"Saya adalah / Saya\". Contoh: Hallo, ich bin Sari. (Halo, saya Sari.)"
+            },
+            {
+              "id": "de-u0-l1-c2",
+              "kind": "match",
+              "promptId": "Pasangkan ungkapan dengan artinya yang tepat.",
+              "targetVocabId": "de-v-guten-tag",
+              "matchPairs": [
+                {
+                  "id": "p1",
+                  "left": "Ich bin",
+                  "right": "Saya adalah / Saya"
+                },
+                {
+                  "id": "p2",
+                  "left": "Guten Tag",
+                  "right": "Selamat siang"
+                },
+                {
+                  "id": "p3",
+                  "left": "Freut mich",
+                  "right": "Senang berkenalan"
+                }
+              ],
+              "acceptedAnswers": [
+                "Ich bin=Saya adalah / Saya;Guten Tag=Selamat siang;Freut mich=Senang berkenalan"
+              ],
+              "naturalAnswer": "Semua pasangan cocok",
+              "conciseExplanationId": "Tiga kosakata inti ini sering dipakai bersamaan dalam percakapan nyata."
+            },
+            {
+              "id": "de-u0-l1-c3",
+              "kind": "fill-blank",
+              "promptId": "Pilih frasa yang tepat untuk melengkapi kalimat: \"Selamat siang, Ibu Weber!\"",
+              "contextSnippet": "_____, Frau Weber!",
+              "targetVocabId": "de-v-guten-tag",
+              "options": [
+                "Guten Tag",
+                "Ich bin",
+                "Freut mich"
+              ],
+              "acceptedAnswers": [
+                "Guten Tag"
+              ],
+              "naturalAnswer": "Guten Tag",
+              "conciseExplanationId": "Frasa yang pas adalah \"Guten Tag\" (Selamat siang)."
+            },
+            {
+              "id": "de-u0-l1-c4",
+              "kind": "listen",
+              "promptId": "Dengarkan audio lalu pilih arti kalimat yang paling sesuai.",
+              "audioText": "Hallo! Ich bin Lena.",
+              "targetVocabId": "de-v-freut-mich",
+              "options": [
+                "Halo! Saya Lena.",
+                "Selamat malam",
+                "Permisi numpang lewat"
+              ],
+              "acceptedAnswers": [
+                "Halo! Saya Lena."
+              ],
+              "naturalAnswer": "Halo! Saya Lena.",
+              "conciseExplanationId": "Teks audio: \"Hallo! Ich bin Lena.\" -> Halo! Saya Lena."
+            },
+            {
+              "id": "de-u0-l1-c5",
+              "kind": "type",
+              "promptId": "Ketik ungkapan untuk \"Senang berkenalan\".",
+              "contextSnippet": "_____",
+              "hint": "Pelafalan: froit mikh",
+              "targetVocabId": "de-v-freut-mich",
+              "acceptedAnswers": [
+                "Freut mich",
+                "freut mich"
+              ],
+              "naturalAnswer": "Freut mich",
+              "conciseExplanationId": "Bagus! \"Freut mich\" dibaca \"froit mikh\"."
+            }
+          ]
+        },
+        {
+          "id": "de-u0-l2",
+          "unitId": "de-u0",
+          "language": "de",
+          "order": 2,
+          "title": "Danke, Bitte & Permisi",
+          "topicNote": "Kata sopan harian",
+          "culturalTip": "Awali pertanyaan ke orang asing dengan 'Entschuldigung'.",
+          "estimatedMinutes": 4,
+          "xpReward": 40,
+          "passageTitle": "Membantu membuka pintu",
+          "passageType": "dialog",
+          "lines": [
+            {
+              "speaker": "Paul",
+              "text": "Entschuldigung, ist dieser Platz frei?",
+              "translationId": "Permisi, apakah kursi ini kosong?",
+              "highlightTerms": [
+                "Entschuldigung"
+              ]
+            },
+            {
+              "speaker": "Mia",
+              "text": "Ja, bitte schön! Danke schön!",
+              "translationId": "Ya, silakan! Terima kasih banyak!",
+              "highlightTerms": [
+                "bitte schön",
+                "Danke schön"
+              ]
+            }
+          ],
+          "newVocab": [
+            {
+              "id": "de-v-entschuldigung",
+              "language": "de",
+              "term": "Entschuldigung",
+              "pronunciation": "ent-syul-di-gung",
+              "contextClue": "Pembuka sopan sebelum bertanya.",
+              "meaningId": "Permisi / maaf",
+              "exampleSentence": "Entschuldigung, wo ist der Ausgang?",
+              "exampleTranslationId": "Permisi, di mana pintu keluar?",
+              "unitId": "de-u0",
+              "lessonId": "de-u0-l2"
+            },
+            {
+              "id": "de-v-danke-schoen",
+              "language": "de",
+              "term": "Danke schön",
+              "pronunciation": "dang-ke syoen",
+              "contextClue": "Ucapan terima kasih yang hangat.",
+              "meaningId": "Terima kasih banyak",
+              "exampleSentence": "Danke schön für den Kaffee!",
+              "exampleTranslationId": "Terima kasih banyak untuk kopinya!",
+              "unitId": "de-u0",
+              "lessonId": "de-u0-l2"
+            },
+            {
+              "id": "de-v-bitte-schoen",
+              "language": "de",
+              "term": "bitte schön",
+              "pronunciation": "bi-te syoen",
+              "contextClue": "Mempersilakan atau membalas terima kasih.",
+              "meaningId": "silakan / sama-sama",
+              "exampleSentence": "Hier ist Ihr Tee, bitte schön!",
+              "exampleTranslationId": "Ini teh Anda, silakan!",
+              "unitId": "de-u0",
+              "lessonId": "de-u0-l2"
+            }
+          ],
+          "challenges": [
+            {
+              "id": "de-u0-l2-c1",
+              "kind": "mcq",
+              "promptId": "Apa arti ungkapan \"Entschuldigung\" dalam konteks dialog/teks?",
+              "contextSnippet": "Entschuldigung, wo ist der Ausgang?",
+              "hint": "Pembuka sopan sebelum bertanya.",
+              "targetVocabId": "de-v-entschuldigung",
+              "options": [
+                "Permisi / maaf",
+                "Berapa harganya?",
+                "Saya dari Indonesia",
+                "Kereta terlambat"
+              ],
+              "acceptedAnswers": [
+                "Permisi / maaf"
+              ],
+              "naturalAnswer": "Permisi / maaf",
+              "conciseExplanationId": "\"Entschuldigung\" berarti \"Permisi / maaf\". Contoh: Entschuldigung, wo ist der Ausgang? (Permisi, di mana pintu keluar?)"
+            },
+            {
+              "id": "de-u0-l2-c2",
+              "kind": "match",
+              "promptId": "Pasangkan ungkapan dengan artinya yang tepat.",
+              "targetVocabId": "de-v-danke-schoen",
+              "matchPairs": [
+                {
+                  "id": "p1",
+                  "left": "Entschuldigung",
+                  "right": "Permisi / maaf"
+                },
+                {
+                  "id": "p2",
+                  "left": "Danke schön",
+                  "right": "Terima kasih banyak"
+                },
+                {
+                  "id": "p3",
+                  "left": "bitte schön",
+                  "right": "silakan / sama-sama"
+                }
+              ],
+              "acceptedAnswers": [
+                "Entschuldigung=Permisi / maaf;Danke schön=Terima kasih banyak;bitte schön=silakan / sama-sama"
+              ],
+              "naturalAnswer": "Semua pasangan cocok",
+              "conciseExplanationId": "Tiga kosakata inti ini sering dipakai bersamaan dalam percakapan nyata."
+            },
+            {
+              "id": "de-u0-l2-c3",
+              "kind": "fill-blank",
+              "promptId": "Pilih frasa yang tepat untuk melengkapi kalimat: \"Terima kasih banyak untuk kopinya!\"",
+              "contextSnippet": "_____ für den Kaffee!",
+              "targetVocabId": "de-v-danke-schoen",
+              "options": [
+                "Danke schön",
+                "Entschuldigung",
+                "bitte schön"
+              ],
+              "acceptedAnswers": [
+                "Danke schön"
+              ],
+              "naturalAnswer": "Danke schön",
+              "conciseExplanationId": "Frasa yang pas adalah \"Danke schön\" (Terima kasih banyak)."
+            },
+            {
+              "id": "de-u0-l2-c4",
+              "kind": "listen",
+              "promptId": "Dengarkan audio lalu pilih arti kalimat yang paling sesuai.",
+              "audioText": "Entschuldigung, ist dieser Platz frei?",
+              "targetVocabId": "de-v-bitte-schoen",
+              "options": [
+                "Permisi, apakah kursi ini kosong?",
+                "Berapa harganya?",
+                "Saya dari Indonesia"
+              ],
+              "acceptedAnswers": [
+                "Permisi, apakah kursi ini kosong?"
+              ],
+              "naturalAnswer": "Permisi, apakah kursi ini kosong?",
+              "conciseExplanationId": "Teks audio: \"Entschuldigung, ist dieser Platz frei?\" -> Permisi, apakah kursi ini kosong?"
+            },
+            {
+              "id": "de-u0-l2-c5",
+              "kind": "type",
+              "promptId": "Ketik ungkapan untuk \"silakan / sama-sama\".",
+              "contextSnippet": "Hier ist Ihr Tee, _____!",
+              "hint": "Pelafalan: bi-te syoen",
+              "targetVocabId": "de-v-bitte-schoen",
+              "acceptedAnswers": [
+                "bitte schön",
+                "bitte schön"
+              ],
+              "naturalAnswer": "bitte schön",
+              "conciseExplanationId": "Bagus! \"bitte schön\" dibaca \"bi-te syoen\"."
+            }
+          ]
+        },
+        {
+          "id": "de-u0-l3",
+          "unitId": "de-u0",
+          "language": "de",
+          "order": 3,
+          "title": "Kabar & Asal Negara",
+          "topicNote": "Menanyakan kabar dan asal",
+          "culturalTip": "Pakai 'dir' untuk teman sebaya dan 'Ihnen' untuk situasi formal.",
+          "estimatedMinutes": 4,
+          "xpReward": 40,
+          "passageTitle": "Berkenalan di kelas bahasa",
+          "passageType": "dialog",
+          "lines": [
+            {
+              "speaker": "Max",
+              "text": "Hallo Sari, wie geht es dir?",
+              "translationId": "Halo Sari, apa kabarmu?",
+              "highlightTerms": [
+                "wie geht es dir"
+              ]
+            },
+            {
+              "speaker": "Sari",
+              "text": "Mir geht es gut, danke! Ich komme aus Indonesien.",
+              "translationId": "Kabar saya baik, terima kasih! Saya berasal dari Indonesia.",
+              "highlightTerms": [
+                "Mir geht es gut",
+                "komme aus"
+              ]
+            }
+          ],
+          "newVocab": [
+            {
+              "id": "de-v-wie-gehts",
+              "language": "de",
+              "term": "wie geht es dir",
+              "pronunciation": "vi get es dir",
+              "contextClue": "Pertanyaan akrab menanyakan kabar.",
+              "meaningId": "apa kabarmu?",
+              "exampleSentence": "Hallo Tom, wie geht es dir heute?",
+              "exampleTranslationId": "Halo Tom, apa kabarmu hari ini?",
+              "unitId": "de-u0",
+              "lessonId": "de-u0-l3"
+            },
+            {
+              "id": "de-v-mir-gehts-gut",
+              "language": "de",
+              "term": "Mir geht es gut",
+              "pronunciation": "mir get es gut",
+              "contextClue": "Jawaban baku ketika kabar baik.",
+              "meaningId": "Kabar saya baik",
+              "exampleSentence": "Mir geht es gut, und dir?",
+              "exampleTranslationId": "Kabar saya baik, kalau kamu?",
+              "unitId": "de-u0",
+              "lessonId": "de-u0-l3"
+            },
+            {
+              "id": "de-v-komme-aus",
+              "language": "de",
+              "term": "komme aus",
+              "pronunciation": "ko-me aus",
+              "contextClue": "Menyebut negara atau kota asal.",
+              "meaningId": "berasal dari",
+              "exampleSentence": "Ich komme aus Surabaya.",
+              "exampleTranslationId": "Saya berasal dari Surabaya.",
+              "unitId": "de-u0",
+              "lessonId": "de-u0-l3"
+            }
+          ],
+          "challenges": [
+            {
+              "id": "de-u0-l3-c1",
+              "kind": "mcq",
+              "promptId": "Apa arti ungkapan \"wie geht es dir\" dalam konteks dialog/teks?",
+              "contextSnippet": "Hallo Tom, wie geht es dir heute?",
+              "hint": "Pertanyaan akrab menanyakan kabar.",
+              "targetVocabId": "de-v-wie-gehts",
+              "options": [
+                "apa kabarmu?",
+                "Saya ingin membayar",
+                "Satu roti, tolong",
+                "Dari peron tujuh"
+              ],
+              "acceptedAnswers": [
+                "apa kabarmu?"
+              ],
+              "naturalAnswer": "apa kabarmu?",
+              "conciseExplanationId": "\"wie geht es dir\" berarti \"apa kabarmu?\". Contoh: Hallo Tom, wie geht es dir heute? (Halo Tom, apa kabarmu hari ini?)"
+            },
+            {
+              "id": "de-u0-l3-c2",
+              "kind": "match",
+              "promptId": "Pasangkan ungkapan dengan artinya yang tepat.",
+              "targetVocabId": "de-v-mir-gehts-gut",
+              "matchPairs": [
+                {
+                  "id": "p1",
+                  "left": "wie geht es dir",
+                  "right": "apa kabarmu?"
+                },
+                {
+                  "id": "p2",
+                  "left": "Mir geht es gut",
+                  "right": "Kabar saya baik"
+                },
+                {
+                  "id": "p3",
+                  "left": "komme aus",
+                  "right": "berasal dari"
+                }
+              ],
+              "acceptedAnswers": [
+                "wie geht es dir=apa kabarmu?;Mir geht es gut=Kabar saya baik;komme aus=berasal dari"
+              ],
+              "naturalAnswer": "Semua pasangan cocok",
+              "conciseExplanationId": "Tiga kosakata inti ini sering dipakai bersamaan dalam percakapan nyata."
+            },
+            {
+              "id": "de-u0-l3-c3",
+              "kind": "fill-blank",
+              "promptId": "Pilih frasa yang tepat untuk melengkapi kalimat: \"Kabar saya baik, kalau kamu?\"",
+              "contextSnippet": "_____, und dir?",
+              "targetVocabId": "de-v-mir-gehts-gut",
+              "options": [
+                "Mir geht es gut",
+                "wie geht es dir",
+                "komme aus"
+              ],
+              "acceptedAnswers": [
+                "Mir geht es gut"
+              ],
+              "naturalAnswer": "Mir geht es gut",
+              "conciseExplanationId": "Frasa yang pas adalah \"Mir geht es gut\" (Kabar saya baik)."
+            },
+            {
+              "id": "de-u0-l3-c4",
+              "kind": "listen",
+              "promptId": "Dengarkan audio lalu pilih arti kalimat yang paling sesuai.",
+              "audioText": "Hallo Sari, wie geht es dir?",
+              "targetVocabId": "de-v-komme-aus",
+              "options": [
+                "Halo Sari, apa kabarmu?",
+                "Saya ingin membayar",
+                "Satu roti, tolong"
+              ],
+              "acceptedAnswers": [
+                "Halo Sari, apa kabarmu?"
+              ],
+              "naturalAnswer": "Halo Sari, apa kabarmu?",
+              "conciseExplanationId": "Teks audio: \"Hallo Sari, wie geht es dir?\" -> Halo Sari, apa kabarmu?"
+            },
+            {
+              "id": "de-u0-l3-c5",
+              "kind": "type",
+              "promptId": "Ketik ungkapan untuk \"berasal dari\".",
+              "contextSnippet": "Ich _____ Surabaya.",
+              "hint": "Pelafalan: ko-me aus",
+              "targetVocabId": "de-v-komme-aus",
+              "acceptedAnswers": [
+                "komme aus",
+                "komme aus"
+              ],
+              "naturalAnswer": "komme aus",
+              "conciseExplanationId": "Bagus! \"komme aus\" dibaca \"ko-me aus\"."
+            }
+          ]
+        },
+        {
+          "id": "de-u0-l4",
+          "unitId": "de-u0",
+          "language": "de",
+          "order": 4,
+          "title": "Boss Review: Unit 1: Halo, Nama & Kata Sopan",
+          "topicNote": "Ujian gabungan seluruh frasa inti pada unit ini",
+          "culturalTip": "Selesaikan Boss Review untuk mengunci ingatan jangka panjang!",
+          "estimatedMinutes": 5,
+          "xpReward": 90,
+          "passageTitle": "Simulasi Nyata: Unit 1: Halo, Nama & Kata Sopan",
+          "passageType": "dialog",
+          "lines": [
+            {
+              "speaker": "Lena",
+              "text": "Entschuldigung, hallo! Ich bin Lena. Wie geht es dir?",
+              "translationId": "Permisi, halo! Saya Lena. Apa kabarmu?",
+              "highlightTerms": [
+                "Entschuldigung",
+                "Ich bin",
+                "Wie geht es dir"
+              ]
+            },
+            {
+              "speaker": "Raka",
+              "text": "Mir geht es gut, danke schön! Ich komme aus Indonesien.",
+              "translationId": "Kabar saya baik, terima kasih banyak! Saya dari Indonesia.",
+              "highlightTerms": [
+                "Mir geht es gut",
+                "danke schön",
+                "komme aus"
+              ]
+            }
+          ],
+          "newVocab": [],
+          "challenges": [
+            {
+              "id": "de-u0-l4-c1",
+              "kind": "boss-review",
+              "promptId": "Dalam situasi nyata, ungkapan mana yang berarti \"Saya adalah / Saya\"?",
+              "targetVocabId": "de-v-ich-bin",
+              "options": [
+                "Ich bin",
+                "Ich bin gut, zahlen!",
+                "Bitte schön aus Gleis."
+              ],
+              "acceptedAnswers": [
+                "Ich bin"
+              ],
+              "naturalAnswer": "Ich bin",
+              "conciseExplanationId": "Tepat! \"Ich bin\" adalah pilihan paling alami.",
+              "isReviewCard": true,
+              "sourceLessonTitle": "Unit 1: Halo, Nama & Kata Sopan"
+            },
+            {
+              "id": "de-u0-l4-c2",
+              "kind": "spot-mistake",
+              "promptId": "Pilih kalimat yang paling tepat dan alami untuk: \"Permisi, di mana pintu keluar?\"",
+              "targetVocabId": "de-v-entschuldigung",
+              "options": [
+                "Entschuldigung, wo ist der Ausgang?",
+                "Ich bin gut, zahlen!",
+                "Bitte schön aus Gleis."
+              ],
+              "acceptedAnswers": [
+                "Entschuldigung, wo ist der Ausgang?"
+              ],
+              "naturalAnswer": "Entschuldigung, wo ist der Ausgang?",
+              "conciseExplanationId": "Perhatikan penggunaan \"Entschuldigung\" dalam kalimat tersebut.",
+              "isReviewCard": true,
+              "sourceLessonTitle": "Unit 1: Halo, Nama & Kata Sopan"
+            },
+            {
+              "id": "de-u0-l4-c3",
+              "kind": "type",
+              "promptId": "Ketik ungkapan target untuk: \"apa kabarmu?\"",
+              "contextSnippet": "_____ (apa kabarmu?)",
+              "targetVocabId": "de-v-wie-gehts",
+              "acceptedAnswers": [
+                "wie geht es dir",
+                "wie geht es dir"
+              ],
+              "naturalAnswer": "wie geht es dir",
+              "conciseExplanationId": "Mantap! Kamu berhasil menuntaskan Boss Review Unit 1: Halo, Nama & Kata Sopan.",
+              "isReviewCard": true,
+              "sourceLessonTitle": "Unit 1: Halo, Nama & Kata Sopan"
+            }
+          ],
+          "isBossReview": true
+        }
+      ]
+    },
+    {
+      "id": "de-u1",
+      "language": "de",
+      "level": "A1.2",
+      "section": {
+        "id": "explorer",
+        "order": 2,
+        "title": "Section 2: Explorer",
+        "subtitleId": "Bertahan di situasi nyata: kafe, transaksi, dan petunjuk jalan.",
+        "cefrRange": "A1+"
+      },
+      "order": 2,
+      "title": "Unit 2: Toko Roti & Restoran Berlin",
+      "description": "Memesan kopi dan roti dengan sopan, meminta tagihan terpisah, dan belanja di pasar.",
+      "guidebook": {
+        "grammarFocus": "Pakai bentuk sopan 'Ich hätte gern...' saat memesan. Setelah 'weil' (karena), kata kerja pindah ke ujung kalimat.",
+        "culturalNote": "Membayar terpisah ('getrennt') sangat lumrah di restoran Jerman.",
+        "commonTraps": [
+          {
+            "wrong": "Ich will einen Kaffee.",
+            "right": "Ich hätte gern einen Kaffee.",
+            "noteId": "'Ich will' terdengar memaksa di kafe/toko; pakai 'Ich hätte gern'."
+          },
+          {
+            "wrong": "...weil das Obst ist frisch.",
+            "right": "...weil das Obst frisch ist.",
+            "noteId": "Setelah 'weil', kata kerja ('ist') wajib di posisi paling akhir."
+          }
+        ],
+        "keyPhrases": [
+          {
+            "phrase": "Ich hätte gern einen Kaffee",
+            "meaningId": "Saya mau pesan satu kopi"
+          },
+          {
+            "phrase": "Zusammen oder getrennt?",
+            "meaningId": "Digabung atau terpisah?"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "id": "de-u1-l1",
+          "unitId": "de-u1",
+          "language": "de",
+          "order": 1,
+          "title": "Memesan di Toko Roti",
+          "topicNote": "Memakai 'Ich hätte gern'",
+          "culturalTip": "Hindari 'Ich will' saat memesan makanan.",
+          "estimatedMinutes": 4,
+          "xpReward": 50,
+          "passageTitle": "Pagi di Bäckerei",
+          "passageType": "dialog",
+          "lines": [
+            {
+              "speaker": "Verkäuferin",
+              "text": "Guten Morgen! Was darf es sein?",
+              "translationId": "Selamat pagi! Mau pesan apa?",
+              "highlightTerms": [
+                "Was darf es sein"
+              ]
+            },
+            {
+              "speaker": "Bima",
+              "text": "Ich hätte gern einen Kaffee und eine Brezel.",
+              "translationId": "Saya mau pesan satu kopi dan satu pretzel.",
+              "highlightTerms": [
+                "Ich hätte gern"
+              ]
+            }
+          ],
+          "newVocab": [
+            {
+              "id": "de-v-haette-gern",
+              "language": "de",
+              "term": "Ich hätte gern",
+              "pronunciation": "ikh he-te gern",
+              "contextClue": "Cara sopan memesan makanan.",
+              "meaningId": "Saya mau pesan",
+              "exampleSentence": "Ich hätte gern ein Glas Wasser.",
+              "exampleTranslationId": "Saya mau pesan segelas air.",
+              "unitId": "de-u1",
+              "lessonId": "de-u1-l1"
+            },
+            {
+              "id": "de-v-was-darf",
+              "language": "de",
+              "term": "Was darf es sein",
+              "pronunciation": "vas darf es zain",
+              "contextClue": "Pertanyaan khas penjaga toko.",
+              "meaningId": "Mau pesan apa?",
+              "exampleSentence": "Hallo, was darf es sein?",
+              "exampleTranslationId": "Halo, mau pesan apa?",
+              "unitId": "de-u1",
+              "lessonId": "de-u1-l1"
+            },
+            {
+              "id": "de-v-sonst-noch",
+              "language": "de",
+              "term": "Sonst noch etwas",
+              "pronunciation": "zonst nokh et-vas",
+              "contextClue": "Ditanyakan sebelum membayar.",
+              "meaningId": "Ada tambahan lain?",
+              "exampleSentence": "Ein Brot, bitte. Sonst noch etwas?",
+              "exampleTranslationId": "Satu roti, ya. Ada tambahan lain?",
+              "unitId": "de-u1",
+              "lessonId": "de-u1-l1"
+            }
+          ],
+          "challenges": [
+            {
+              "id": "de-u1-l1-c1",
+              "kind": "mcq",
+              "promptId": "Apa arti ungkapan \"Ich hätte gern\" dalam konteks dialog/teks?",
+              "contextSnippet": "Ich hätte gern ein Glas Wasser.",
+              "hint": "Cara sopan memesan makanan.",
+              "targetVocabId": "de-v-haette-gern",
+              "options": [
+                "Saya mau pesan",
+                "Bayar dengan kartu",
+                "Di mana stasiun?",
+                "Saya terlambat"
+              ],
+              "acceptedAnswers": [
+                "Saya mau pesan"
+              ],
+              "naturalAnswer": "Saya mau pesan",
+              "conciseExplanationId": "\"Ich hätte gern\" berarti \"Saya mau pesan\". Contoh: Ich hätte gern ein Glas Wasser. (Saya mau pesan segelas air.)"
+            },
+            {
+              "id": "de-u1-l1-c2",
+              "kind": "match",
+              "promptId": "Pasangkan ungkapan dengan artinya yang tepat.",
+              "targetVocabId": "de-v-was-darf",
+              "matchPairs": [
+                {
+                  "id": "p1",
+                  "left": "Ich hätte gern",
+                  "right": "Saya mau pesan"
+                },
+                {
+                  "id": "p2",
+                  "left": "Was darf es sein",
+                  "right": "Mau pesan apa?"
+                },
+                {
+                  "id": "p3",
+                  "left": "Sonst noch etwas",
+                  "right": "Ada tambahan lain?"
+                }
+              ],
+              "acceptedAnswers": [
+                "Ich hätte gern=Saya mau pesan;Was darf es sein=Mau pesan apa?;Sonst noch etwas=Ada tambahan lain?"
+              ],
+              "naturalAnswer": "Semua pasangan cocok",
+              "conciseExplanationId": "Tiga kosakata inti ini sering dipakai bersamaan dalam percakapan nyata."
+            },
+            {
+              "id": "de-u1-l1-c3",
+              "kind": "fill-blank",
+              "promptId": "Pilih frasa yang tepat untuk melengkapi kalimat: \"Halo, mau pesan apa?\"",
+              "contextSnippet": "_____ (Mau pesan apa?)",
+              "targetVocabId": "de-v-was-darf",
+              "options": [
+                "Was darf es sein",
+                "Ich hätte gern",
+                "Sonst noch etwas"
+              ],
+              "acceptedAnswers": [
+                "Was darf es sein"
+              ],
+              "naturalAnswer": "Was darf es sein",
+              "conciseExplanationId": "Frasa yang pas adalah \"Was darf es sein\" (Mau pesan apa?)."
+            },
+            {
+              "id": "de-u1-l1-c4",
+              "kind": "listen",
+              "promptId": "Dengarkan audio lalu pilih arti kalimat yang paling sesuai.",
+              "audioText": "Guten Morgen! Was darf es sein?",
+              "targetVocabId": "de-v-sonst-noch",
+              "options": [
+                "Selamat pagi! Mau pesan apa?",
+                "Bayar dengan kartu",
+                "Di mana stasiun?"
+              ],
+              "acceptedAnswers": [
+                "Selamat pagi! Mau pesan apa?"
+              ],
+              "naturalAnswer": "Selamat pagi! Mau pesan apa?",
+              "conciseExplanationId": "Teks audio: \"Guten Morgen! Was darf es sein?\" -> Selamat pagi! Mau pesan apa?"
+            },
+            {
+              "id": "de-u1-l1-c5",
+              "kind": "type",
+              "promptId": "Ketik ungkapan untuk \"Ada tambahan lain?\".",
+              "contextSnippet": "Ein Brot, bitte. _____?",
+              "hint": "Pelafalan: zonst nokh et-vas",
+              "targetVocabId": "de-v-sonst-noch",
+              "acceptedAnswers": [
+                "Sonst noch etwas",
+                "sonst noch etwas"
+              ],
+              "naturalAnswer": "Sonst noch etwas",
+              "conciseExplanationId": "Bagus! \"Sonst noch etwas\" dibaca \"zonst nokh et-vas\"."
+            }
+          ]
+        },
+        {
+          "id": "de-u1-l2",
+          "unitId": "de-u1",
+          "language": "de",
+          "order": 2,
+          "title": "Meminta Tagihan di Restoran",
+          "topicNote": "Bayar terpisah atau digabung",
+          "culturalTip": "Banyak kafe kecil Jerman menyukai uang tunai ('bar'), jadi selalu tanyakan soal kartu.",
+          "estimatedMinutes": 4,
+          "xpReward": 50,
+          "passageTitle": "Selesai makan siang",
+          "passageType": "dialog",
+          "lines": [
+            {
+              "speaker": "Lukas",
+              "text": "Entschuldigung, wir möchten gern zahlen.",
+              "translationId": "Permisi, kami ingin membayar.",
+              "highlightTerms": [
+                "zahlen"
+              ]
+            },
+            {
+              "speaker": "Kellner",
+              "text": "Zusammen oder getrennt? Mit Karte?",
+              "translationId": "Digabung atau terpisah? Dengan kartu?",
+              "highlightTerms": [
+                "getrennt",
+                "Mit Karte"
+              ]
+            }
+          ],
+          "newVocab": [
+            {
+              "id": "de-v-zahlen",
+              "language": "de",
+              "term": "zahlen",
+              "pronunciation": "tsa-len",
+              "contextClue": "Kata kerja saat menyelesaikan tagihan.",
+              "meaningId": "membayar",
+              "exampleSentence": "Ich möchte bitte zahlen.",
+              "exampleTranslationId": "Saya ingin membayar, tolong.",
+              "unitId": "de-u1",
+              "lessonId": "de-u1-l2"
+            },
+            {
+              "id": "de-v-getrennt",
+              "language": "de",
+              "term": "getrennt",
+              "pronunciation": "ge-trent",
+              "contextClue": "Lawan dari 'zusammen' (digabung).",
+              "meaningId": "terpisah (bayar masing-masing)",
+              "exampleSentence": "Wir zahlen heute getrennt.",
+              "exampleTranslationId": "Hari ini kami bayar masing-masing.",
+              "unitId": "de-u1",
+              "lessonId": "de-u1-l2"
+            },
+            {
+              "id": "de-v-mit-karte",
+              "language": "de",
+              "term": "mit Karte",
+              "pronunciation": "mit kar-te",
+              "contextClue": "Pembayaran non-tunai.",
+              "meaningId": "dengan kartu",
+              "exampleSentence": "Kann ich mit Karte zahlen?",
+              "exampleTranslationId": "Bisakah saya bayar dengan kartu?",
+              "unitId": "de-u1",
+              "lessonId": "de-u1-l2"
+            }
+          ],
+          "challenges": [
+            {
+              "id": "de-u1-l2-c1",
+              "kind": "mcq",
+              "promptId": "Apa arti ungkapan \"zahlen\" dalam konteks dialog/teks?",
+              "contextSnippet": "Ich möchte bitte zahlen.",
+              "hint": "Kata kerja saat menyelesaikan tagihan.",
+              "targetVocabId": "de-v-zahlen",
+              "options": [
+                "membayar",
+                "Makanan pembuka",
+                "Duduk di luar",
+                "Setengah kilo"
+              ],
+              "acceptedAnswers": [
+                "membayar"
+              ],
+              "naturalAnswer": "membayar",
+              "conciseExplanationId": "\"zahlen\" berarti \"membayar\". Contoh: Ich möchte bitte zahlen. (Saya ingin membayar, tolong.)"
+            },
+            {
+              "id": "de-u1-l2-c2",
+              "kind": "match",
+              "promptId": "Pasangkan ungkapan dengan artinya yang tepat.",
+              "targetVocabId": "de-v-getrennt",
+              "matchPairs": [
+                {
+                  "id": "p1",
+                  "left": "zahlen",
+                  "right": "membayar"
+                },
+                {
+                  "id": "p2",
+                  "left": "getrennt",
+                  "right": "terpisah (bayar masing-masing)"
+                },
+                {
+                  "id": "p3",
+                  "left": "mit Karte",
+                  "right": "dengan kartu"
+                }
+              ],
+              "acceptedAnswers": [
+                "zahlen=membayar;getrennt=terpisah (bayar masing-masing);mit Karte=dengan kartu"
+              ],
+              "naturalAnswer": "Semua pasangan cocok",
+              "conciseExplanationId": "Tiga kosakata inti ini sering dipakai bersamaan dalam percakapan nyata."
+            },
+            {
+              "id": "de-u1-l2-c3",
+              "kind": "fill-blank",
+              "promptId": "Pilih frasa yang tepat untuk melengkapi kalimat: \"Hari ini kami bayar masing-masing.\"",
+              "contextSnippet": "Wir zahlen heute _____.",
+              "targetVocabId": "de-v-getrennt",
+              "options": [
+                "getrennt",
+                "zahlen",
+                "mit Karte"
+              ],
+              "acceptedAnswers": [
+                "getrennt"
+              ],
+              "naturalAnswer": "getrennt",
+              "conciseExplanationId": "Frasa yang pas adalah \"getrennt\" (terpisah (bayar masing-masing))."
+            },
+            {
+              "id": "de-u1-l2-c4",
+              "kind": "listen",
+              "promptId": "Dengarkan audio lalu pilih arti kalimat yang paling sesuai.",
+              "audioText": "Entschuldigung, wir möchten gern zahlen.",
+              "targetVocabId": "de-v-mit-karte",
+              "options": [
+                "Permisi, kami ingin membayar.",
+                "Makanan pembuka",
+                "Duduk di luar"
+              ],
+              "acceptedAnswers": [
+                "Permisi, kami ingin membayar."
+              ],
+              "naturalAnswer": "Permisi, kami ingin membayar.",
+              "conciseExplanationId": "Teks audio: \"Entschuldigung, wir möchten gern zahlen.\" -> Permisi, kami ingin membayar."
+            },
+            {
+              "id": "de-u1-l2-c5",
+              "kind": "type",
+              "promptId": "Ketik ungkapan untuk \"dengan kartu\".",
+              "contextSnippet": "Kann ich _____ zahlen?",
+              "hint": "Pelafalan: mit kar-te",
+              "targetVocabId": "de-v-mit-karte",
+              "acceptedAnswers": [
+                "mit Karte",
+                "mit karte"
+              ],
+              "naturalAnswer": "mit Karte",
+              "conciseExplanationId": "Bagus! \"mit Karte\" dibaca \"mit kar-te\"."
+            }
+          ]
+        },
+        {
+          "id": "de-u1-l3",
+          "unitId": "de-u1",
+          "language": "de",
+          "order": 3,
+          "title": "Belanja di Pasar Mingguan",
+          "topicNote": "Harga dan kata sambung 'weil'",
+          "culturalTip": "Wochenmarkt adalah pasar mingguan favorit warga lokal.",
+          "estimatedMinutes": 4,
+          "xpReward": 50,
+          "passageTitle": "Catatan belanja Sabtu pagi",
+          "passageType": "paragraf",
+          "lines": [
+            {
+              "speaker": "Narasi",
+              "text": "Am Samstag gehe ich auf den Wochenmarkt, weil das Obst sehr frisch ist.",
+              "translationId": "Hari Sabtu saya ke pasar mingguan karena buahnya sangat segar.",
+              "highlightTerms": [
+                "weil"
+              ]
+            },
+            {
+              "speaker": "Pembeli",
+              "text": "Was kosten die Erdbeeren? Ich nehme ein halbes Kilo.",
+              "translationId": "Berapa harga stroberinya? Saya ambil setengah kilo.",
+              "highlightTerms": [
+                "Was kosten",
+                "Ich nehme"
+              ]
+            }
+          ],
+          "newVocab": [
+            {
+              "id": "de-v-was-kosten",
+              "language": "de",
+              "term": "Was kosten",
+              "pronunciation": "vas kos-ten",
+              "contextClue": "Menanyakan harga barang jamak.",
+              "meaningId": "Berapa harga (jamak)",
+              "exampleSentence": "Was kosten die Äpfel heute?",
+              "exampleTranslationId": "Berapa harga apel hari ini?",
+              "unitId": "de-u1",
+              "lessonId": "de-u1-l3"
+            },
+            {
+              "id": "de-v-ich-nehme",
+              "language": "de",
+              "term": "Ich nehme",
+              "pronunciation": "ikh ne-me",
+              "contextClue": "Memilih barang yang ingin dibeli.",
+              "meaningId": "Saya ambil / beli ini",
+              "exampleSentence": "Ich nehme zwei Tomaten, bitte.",
+              "exampleTranslationId": "Saya ambil dua tomat, ya.",
+              "unitId": "de-u1",
+              "lessonId": "de-u1-l3"
+            },
+            {
+              "id": "de-v-weil",
+              "language": "de",
+              "term": "weil",
+              "pronunciation": "vail",
+              "contextClue": "Kata penghubung pemberi alasan.",
+              "meaningId": "karena",
+              "exampleSentence": "Ich bleibe zu Hause, weil es regnet.",
+              "exampleTranslationId": "Saya di rumah karena hujan.",
+              "unitId": "de-u1",
+              "lessonId": "de-u1-l3"
+            }
+          ],
+          "challenges": [
+            {
+              "id": "de-u1-l3-c1",
+              "kind": "mcq",
+              "promptId": "Apa arti ungkapan \"Was kosten\" dalam konteks dialog/teks?",
+              "contextSnippet": "Was kosten die Äpfel heute?",
+              "hint": "Menanyakan harga barang jamak.",
+              "targetVocabId": "de-v-was-kosten",
+              "options": [
+                "Berapa harga (jamak)",
+                "meskipun",
+                "sejak lama",
+                "di seberang"
+              ],
+              "acceptedAnswers": [
+                "Berapa harga (jamak)"
+              ],
+              "naturalAnswer": "Berapa harga (jamak)",
+              "conciseExplanationId": "\"Was kosten\" berarti \"Berapa harga (jamak)\". Contoh: Was kosten die Äpfel heute? (Berapa harga apel hari ini?)"
+            },
+            {
+              "id": "de-u1-l3-c2",
+              "kind": "match",
+              "promptId": "Pasangkan ungkapan dengan artinya yang tepat.",
+              "targetVocabId": "de-v-ich-nehme",
+              "matchPairs": [
+                {
+                  "id": "p1",
+                  "left": "Was kosten",
+                  "right": "Berapa harga (jamak)"
+                },
+                {
+                  "id": "p2",
+                  "left": "Ich nehme",
+                  "right": "Saya ambil / beli ini"
+                },
+                {
+                  "id": "p3",
+                  "left": "weil",
+                  "right": "karena"
+                }
+              ],
+              "acceptedAnswers": [
+                "Was kosten=Berapa harga (jamak);Ich nehme=Saya ambil / beli ini;weil=karena"
+              ],
+              "naturalAnswer": "Semua pasangan cocok",
+              "conciseExplanationId": "Tiga kosakata inti ini sering dipakai bersamaan dalam percakapan nyata."
+            },
+            {
+              "id": "de-u1-l3-c3",
+              "kind": "fill-blank",
+              "promptId": "Pilih frasa yang tepat untuk melengkapi kalimat: \"Saya ambil dua tomat, ya.\"",
+              "contextSnippet": "_____ zwei Tomaten, bitte.",
+              "targetVocabId": "de-v-ich-nehme",
+              "options": [
+                "Ich nehme",
+                "Was kosten",
+                "weil"
+              ],
+              "acceptedAnswers": [
+                "Ich nehme"
+              ],
+              "naturalAnswer": "Ich nehme",
+              "conciseExplanationId": "Frasa yang pas adalah \"Ich nehme\" (Saya ambil / beli ini)."
+            },
+            {
+              "id": "de-u1-l3-c4",
+              "kind": "listen",
+              "promptId": "Dengarkan audio lalu pilih arti kalimat yang paling sesuai.",
+              "audioText": "Am Samstag gehe ich auf den Wochenmarkt, weil das Obst sehr frisch ist.",
+              "targetVocabId": "de-v-weil",
+              "options": [
+                "Hari Sabtu saya ke pasar mingguan karena buahnya sangat segar.",
+                "meskipun",
+                "sejak lama"
+              ],
+              "acceptedAnswers": [
+                "Hari Sabtu saya ke pasar mingguan karena buahnya sangat segar."
+              ],
+              "naturalAnswer": "Hari Sabtu saya ke pasar mingguan karena buahnya sangat segar.",
+              "conciseExplanationId": "Teks audio: \"Am Samstag gehe ich auf den Wochenmarkt, weil das Obst sehr frisch ist.\" -> Hari Sabtu saya ke pasar mingguan karena buahnya sangat segar."
+            },
+            {
+              "id": "de-u1-l3-c5",
+              "kind": "type",
+              "promptId": "Ketik ungkapan untuk \"karena\".",
+              "contextSnippet": "Ich bleibe zu Hause, _____ es regnet.",
+              "hint": "Pelafalan: vail",
+              "targetVocabId": "de-v-weil",
+              "acceptedAnswers": [
+                "weil",
+                "weil"
+              ],
+              "naturalAnswer": "weil",
+              "conciseExplanationId": "Bagus! \"weil\" dibaca \"vail\"."
+            }
+          ]
+        },
+        {
+          "id": "de-u1-l4",
+          "unitId": "de-u1",
+          "language": "de",
+          "order": 4,
+          "title": "Boss Review: Unit 2: Toko Roti & Restoran Berlin",
+          "topicNote": "Ujian gabungan seluruh frasa inti pada unit ini",
+          "culturalTip": "Selesaikan Boss Review untuk mengunci ingatan jangka panjang!",
+          "estimatedMinutes": 5,
+          "xpReward": 90,
+          "passageTitle": "Simulasi Nyata: Unit 2: Toko Roti & Restoran Berlin",
+          "passageType": "dialog",
+          "lines": [
+            {
+              "speaker": "Bima",
+              "text": "Ich hätte gern einen Kaffee. Kann ich mit Karte zahlen?",
+              "translationId": "Saya mau pesan satu kopi. Bisa bayar pakai kartu?",
+              "highlightTerms": [
+                "Ich hätte gern",
+                "mit Karte",
+                "zahlen"
+              ]
+            }
+          ],
+          "newVocab": [],
+          "challenges": [
+            {
+              "id": "de-u1-l4-c1",
+              "kind": "boss-review",
+              "promptId": "Dalam situasi nyata, ungkapan mana yang berarti \"Saya mau pesan\"?",
+              "targetVocabId": "de-v-haette-gern",
+              "options": [
+                "Ich hätte gern",
+                "Ich will zahlen getrennt.",
+                "Weil es ist Kaffee."
+              ],
+              "acceptedAnswers": [
+                "Ich hätte gern"
+              ],
+              "naturalAnswer": "Ich hätte gern",
+              "conciseExplanationId": "Tepat! \"Ich hätte gern\" adalah pilihan paling alami.",
+              "isReviewCard": true,
+              "sourceLessonTitle": "Unit 2: Toko Roti & Restoran Berlin"
+            },
+            {
+              "id": "de-u1-l4-c2",
+              "kind": "spot-mistake",
+              "promptId": "Pilih kalimat yang paling tepat dan alami untuk: \"Saya ingin membayar, tolong.\"",
+              "targetVocabId": "de-v-zahlen",
+              "options": [
+                "Ich möchte bitte zahlen.",
+                "Ich will zahlen getrennt.",
+                "Weil es ist Kaffee."
+              ],
+              "acceptedAnswers": [
+                "Ich möchte bitte zahlen."
+              ],
+              "naturalAnswer": "Ich möchte bitte zahlen.",
+              "conciseExplanationId": "Perhatikan penggunaan \"zahlen\" dalam kalimat tersebut.",
+              "isReviewCard": true,
+              "sourceLessonTitle": "Unit 2: Toko Roti & Restoran Berlin"
+            },
+            {
+              "id": "de-u1-l4-c3",
+              "kind": "type",
+              "promptId": "Ketik ungkapan target untuk: \"Berapa harga (jamak)\"",
+              "contextSnippet": "_____ (Berapa harga (jamak))",
+              "targetVocabId": "de-v-was-kosten",
+              "acceptedAnswers": [
+                "Was kosten",
+                "was kosten"
+              ],
+              "naturalAnswer": "Was kosten",
+              "conciseExplanationId": "Mantap! Kamu berhasil menuntaskan Boss Review Unit 2: Toko Roti & Restoran Berlin.",
+              "isReviewCard": true,
+              "sourceLessonTitle": "Unit 2: Toko Roti & Restoran Berlin"
+            }
+          ],
+          "isBossReview": true
+        }
+      ]
+    },
+    {
+      "id": "de-u2",
+      "language": "de",
+      "level": "A2",
+      "section": {
+        "id": "traveler",
+        "order": 3,
+        "title": "Section 3: Traveler",
+        "subtitleId": "Komunikasi luwes: jadwal, rutinitas, dan obrolan santai.",
+        "cefrRange": "A2"
+      },
+      "order": 3,
+      "title": "Unit 3: Kereta & Janji Temu",
+      "description": "Membaca jadwal peron, memastikan transit kereta, dan mengatur janji temu.",
+      "guidebook": {
+        "grammarFocus": "Kata kerja modal ('muss', 'kann') di posisi ke-2, kata kerja utama ('umsteigen', 'treffen') di ujung kalimat.",
+        "culturalNote": "Ketepatan waktu ('Pünktlichkeit') sangat dijunjung tinggi di Jerman.",
+        "commonTraps": [
+          {
+            "wrong": "Ich muss umsteigen in Köln.",
+            "right": "Ich muss in Köln umsteigen.",
+            "noteId": "Kata kerja infinitif ('umsteigen') harus berada di paling akhir kalimat."
+          }
+        ],
+        "keyPhrases": [
+          {
+            "phrase": "Muss ich umsteigen?",
+            "meaningId": "Apakah saya harus pindah kereta?"
+          },
+          {
+            "phrase": "Ab 19 Uhr passt es mir gut",
+            "meaningId": "Mulai jam 19.00 cocok buat saya"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "id": "de-u2-l1",
+          "unitId": "de-u2",
+          "language": "de",
+          "order": 1,
+          "title": "Mengejar Kereta di Stasiun",
+          "topicNote": "Peron dan transit",
+          "culturalTip": "Perhatikan pengumuman 'Gleiswechsel' (perubahan peron).",
+          "estimatedMinutes": 5,
+          "xpReward": 60,
+          "passageTitle": "Di stasiun utama Hamburg",
+          "passageType": "dialog",
+          "lines": [
+            {
+              "speaker": "Rudi",
+              "text": "Von welchem Gleis fährt der Zug ab? Muss ich umsteigen?",
+              "translationId": "Dari peron berapa kereta berangkat? Haruskah saya pindah kereta?",
+              "highlightTerms": [
+                "Gleis",
+                "umsteigen"
+              ]
+            },
+            {
+              "speaker": "Petugas",
+              "text": "Von Gleis 7. Er hat heute zehn Minuten Verspätung.",
+              "translationId": "Dari peron 7. Hari ini terlambat sepuluh menit.",
+              "highlightTerms": [
+                "Verspätung"
+              ]
+            }
+          ],
+          "newVocab": [
+            {
+              "id": "de-v-gleis",
+              "language": "de",
+              "term": "Gleis",
+              "pronunciation": "glais",
+              "contextClue": "Jalur tempat kereta berhenti.",
+              "meaningId": "peron / jalur kereta",
+              "exampleSentence": "Der Zug kommt auf Gleis 4 an.",
+              "exampleTranslationId": "Kereta tiba di peron 4.",
+              "unitId": "de-u2",
+              "lessonId": "de-u2-l1"
+            },
+            {
+              "id": "de-v-verspaetung",
+              "language": "de",
+              "term": "Verspätung",
+              "pronunciation": "fer-shpe-tung",
+              "contextClue": "Kereta mundur dari jadwal.",
+              "meaningId": "keterlambatan",
+              "exampleSentence": "Unser Bus hat fünf Minuten Verspätung.",
+              "exampleTranslationId": "Bus kami terlambat lima menit.",
+              "unitId": "de-u2",
+              "lessonId": "de-u2-l1"
+            },
+            {
+              "id": "de-v-umsteigen",
+              "language": "de",
+              "term": "umsteigen",
+              "pronunciation": "um-shtai-gen",
+              "contextClue": "Berpindah kereta di tengah rute.",
+              "meaningId": "pindah kendaraan / transit",
+              "exampleSentence": "In Köln müssen wir umsteigen.",
+              "exampleTranslationId": "Di Cologne kita harus pindah kereta.",
+              "unitId": "de-u2",
+              "lessonId": "de-u2-l1"
+            }
+          ],
+          "challenges": [
+            {
+              "id": "de-u2-l1-c1",
+              "kind": "mcq",
+              "promptId": "Apa arti ungkapan \"Gleis\" dalam konteks dialog/teks?",
+              "contextSnippet": "Der Zug kommt auf Gleis 4 an.",
+              "hint": "Jalur tempat kereta berhenti.",
+              "targetVocabId": "de-v-gleis",
+              "options": [
+                "peron / jalur kereta",
+                "tiket pulang-pergi",
+                "pintu keluar",
+                "setiap hari"
+              ],
+              "acceptedAnswers": [
+                "peron / jalur kereta"
+              ],
+              "naturalAnswer": "peron / jalur kereta",
+              "conciseExplanationId": "\"Gleis\" berarti \"peron / jalur kereta\". Contoh: Der Zug kommt auf Gleis 4 an. (Kereta tiba di peron 4.)"
+            },
+            {
+              "id": "de-u2-l1-c2",
+              "kind": "match",
+              "promptId": "Pasangkan ungkapan dengan artinya yang tepat.",
+              "targetVocabId": "de-v-verspaetung",
+              "matchPairs": [
+                {
+                  "id": "p1",
+                  "left": "Gleis",
+                  "right": "peron / jalur kereta"
+                },
+                {
+                  "id": "p2",
+                  "left": "Verspätung",
+                  "right": "keterlambatan"
+                },
+                {
+                  "id": "p3",
+                  "left": "umsteigen",
+                  "right": "pindah kendaraan / transit"
+                }
+              ],
+              "acceptedAnswers": [
+                "Gleis=peron / jalur kereta;Verspätung=keterlambatan;umsteigen=pindah kendaraan / transit"
+              ],
+              "naturalAnswer": "Semua pasangan cocok",
+              "conciseExplanationId": "Tiga kosakata inti ini sering dipakai bersamaan dalam percakapan nyata."
+            },
+            {
+              "id": "de-u2-l1-c3",
+              "kind": "fill-blank",
+              "promptId": "Pilih frasa yang tepat untuk melengkapi kalimat: \"Bus kami terlambat lima menit.\"",
+              "contextSnippet": "Unser Bus hat fünf Minuten _____.",
+              "targetVocabId": "de-v-verspaetung",
+              "options": [
+                "Verspätung",
+                "Gleis",
+                "umsteigen"
+              ],
+              "acceptedAnswers": [
+                "Verspätung"
+              ],
+              "naturalAnswer": "Verspätung",
+              "conciseExplanationId": "Frasa yang pas adalah \"Verspätung\" (keterlambatan)."
+            },
+            {
+              "id": "de-u2-l1-c4",
+              "kind": "listen",
+              "promptId": "Dengarkan audio lalu pilih arti kalimat yang paling sesuai.",
+              "audioText": "Von welchem Gleis fährt der Zug ab? Muss ich umsteigen?",
+              "targetVocabId": "de-v-umsteigen",
+              "options": [
+                "Dari peron berapa kereta berangkat? Haruskah saya pindah kereta?",
+                "tiket pulang-pergi",
+                "pintu keluar"
+              ],
+              "acceptedAnswers": [
+                "Dari peron berapa kereta berangkat? Haruskah saya pindah kereta?"
+              ],
+              "naturalAnswer": "Dari peron berapa kereta berangkat? Haruskah saya pindah kereta?",
+              "conciseExplanationId": "Teks audio: \"Von welchem Gleis fährt der Zug ab? Muss ich umsteigen?\" -> Dari peron berapa kereta berangkat? Haruskah saya pindah kereta?"
+            },
+            {
+              "id": "de-u2-l1-c5",
+              "kind": "type",
+              "promptId": "Ketik ungkapan untuk \"pindah kendaraan / transit\".",
+              "contextSnippet": "In Köln müssen wir _____.",
+              "hint": "Pelafalan: um-shtai-gen",
+              "targetVocabId": "de-v-umsteigen",
+              "acceptedAnswers": [
+                "umsteigen",
+                "umsteigen"
+              ],
+              "naturalAnswer": "umsteigen",
+              "conciseExplanationId": "Bagus! \"umsteigen\" dibaca \"um-shtai-gen\"."
+            }
+          ]
+        },
+        {
+          "id": "de-u2-l2",
+          "unitId": "de-u2",
+          "language": "de",
+          "order": 2,
+          "title": "Membuat Janji Temu",
+          "topicNote": "Menyepakati waktu dan tempat",
+          "culturalTip": "Format 24 jam ('19 Uhr') sangat umum di Jerman.",
+          "estimatedMinutes": 5,
+          "xpReward": 60,
+          "passageTitle": "Merencanakan makan malam",
+          "passageType": "dialog",
+          "lines": [
+            {
+              "speaker": "Anna",
+              "text": "Hast du am Freitagabend Zeit? Wollen wir uns treffen?",
+              "translationId": "Apakah kamu punya waktu Jumat malam? Mau bertemu?",
+              "highlightTerms": [
+                "Zeit",
+                "treffen"
+              ]
+            },
+            {
+              "speaker": "Tino",
+              "text": "Ja, ab 19 Uhr passt es mir gut.",
+              "translationId": "Ya, mulai jam 7 malam cocok buat saya.",
+              "highlightTerms": [
+                "passt es mir gut"
+              ]
+            }
+          ],
+          "newVocab": [
+            {
+              "id": "de-v-passt-mir",
+              "language": "de",
+              "term": "passt es mir gut",
+              "pronunciation": "past es mir gut",
+              "contextClue": "Menyetujui jam yang diusulkan.",
+              "meaningId": "cocok buat saya",
+              "exampleSentence": "Montag um zehn passt es mir gut.",
+              "exampleTranslationId": "Senin jam sepuluh cocok buat saya.",
+              "unitId": "de-u2",
+              "lessonId": "de-u2-l2"
+            },
+            {
+              "id": "de-v-zeit-haben",
+              "language": "de",
+              "term": "Zeit",
+              "pronunciation": "tsait",
+              "contextClue": "Ketersediaan waktu luang.",
+              "meaningId": "waktu luang",
+              "exampleSentence": "Ich habe morgen leider keine Zeit.",
+              "exampleTranslationId": "Sayangnya besok saya tidak ada waktu.",
+              "unitId": "de-u2",
+              "lessonId": "de-u2-l2"
+            },
+            {
+              "id": "de-v-treffen",
+              "language": "de",
+              "term": "treffen",
+              "pronunciation": "tre-fen",
+              "contextClue": "Bertemu di suatu lokasi.",
+              "meaningId": "bertemu",
+              "exampleSentence": "Wir treffen uns am Bahnhof.",
+              "exampleTranslationId": "Kita bertemu di stasiun.",
+              "unitId": "de-u2",
+              "lessonId": "de-u2-l2"
+            }
+          ],
+          "challenges": [
+            {
+              "id": "de-u2-l2-c1",
+              "kind": "mcq",
+              "promptId": "Apa arti ungkapan \"passt es mir gut\" dalam konteks dialog/teks?",
+              "contextSnippet": "Montag um zehn passt es mir gut.",
+              "hint": "Menyetujui jam yang diusulkan.",
+              "targetVocabId": "de-v-passt-mir",
+              "options": [
+                "cocok buat saya",
+                "membayar tagihan",
+                "membeli buah",
+                "berasal dari"
+              ],
+              "acceptedAnswers": [
+                "cocok buat saya"
+              ],
+              "naturalAnswer": "cocok buat saya",
+              "conciseExplanationId": "\"passt es mir gut\" berarti \"cocok buat saya\". Contoh: Montag um zehn passt es mir gut. (Senin jam sepuluh cocok buat saya.)"
+            },
+            {
+              "id": "de-u2-l2-c2",
+              "kind": "match",
+              "promptId": "Pasangkan ungkapan dengan artinya yang tepat.",
+              "targetVocabId": "de-v-zeit-haben",
+              "matchPairs": [
+                {
+                  "id": "p1",
+                  "left": "passt es mir gut",
+                  "right": "cocok buat saya"
+                },
+                {
+                  "id": "p2",
+                  "left": "Zeit",
+                  "right": "waktu luang"
+                },
+                {
+                  "id": "p3",
+                  "left": "treffen",
+                  "right": "bertemu"
+                }
+              ],
+              "acceptedAnswers": [
+                "passt es mir gut=cocok buat saya;Zeit=waktu luang;treffen=bertemu"
+              ],
+              "naturalAnswer": "Semua pasangan cocok",
+              "conciseExplanationId": "Tiga kosakata inti ini sering dipakai bersamaan dalam percakapan nyata."
+            },
+            {
+              "id": "de-u2-l2-c3",
+              "kind": "fill-blank",
+              "promptId": "Pilih frasa yang tepat untuk melengkapi kalimat: \"Sayangnya besok saya tidak ada waktu.\"",
+              "contextSnippet": "Ich habe morgen leider keine _____.",
+              "targetVocabId": "de-v-zeit-haben",
+              "options": [
+                "Zeit",
+                "passt es mir gut",
+                "treffen"
+              ],
+              "acceptedAnswers": [
+                "Zeit"
+              ],
+              "naturalAnswer": "Zeit",
+              "conciseExplanationId": "Frasa yang pas adalah \"Zeit\" (waktu luang)."
+            },
+            {
+              "id": "de-u2-l2-c4",
+              "kind": "listen",
+              "promptId": "Dengarkan audio lalu pilih arti kalimat yang paling sesuai.",
+              "audioText": "Hast du am Freitagabend Zeit? Wollen wir uns treffen?",
+              "targetVocabId": "de-v-treffen",
+              "options": [
+                "Apakah kamu punya waktu Jumat malam? Mau bertemu?",
+                "membayar tagihan",
+                "membeli buah"
+              ],
+              "acceptedAnswers": [
+                "Apakah kamu punya waktu Jumat malam? Mau bertemu?"
+              ],
+              "naturalAnswer": "Apakah kamu punya waktu Jumat malam? Mau bertemu?",
+              "conciseExplanationId": "Teks audio: \"Hast du am Freitagabend Zeit? Wollen wir uns treffen?\" -> Apakah kamu punya waktu Jumat malam? Mau bertemu?"
+            },
+            {
+              "id": "de-u2-l2-c5",
+              "kind": "type",
+              "promptId": "Ketik ungkapan untuk \"bertemu\".",
+              "contextSnippet": "Wir _____ uns am Bahnhof.",
+              "hint": "Pelafalan: tre-fen",
+              "targetVocabId": "de-v-treffen",
+              "acceptedAnswers": [
+                "treffen",
+                "treffen"
+              ],
+              "naturalAnswer": "treffen",
+              "conciseExplanationId": "Bagus! \"treffen\" dibaca \"tre-fen\"."
+            }
+          ]
+        },
+        {
+          "id": "de-u2-l3",
+          "unitId": "de-u2",
+          "language": "de",
+          "order": 3,
+          "title": "Kebiasaan Belajar Setiap Hari",
+          "topicNote": "Rutinitas dengan 'seit' dan 'jeden Tag'",
+          "culturalTip": "'Seit' dipakai untuk hal yang masih berlangsung hingga sekarang.",
+          "estimatedMinutes": 5,
+          "xpReward": 60,
+          "passageTitle": "Catatan pembelajar di München",
+          "passageType": "paragraf",
+          "lines": [
+            {
+              "speaker": "Catatan",
+              "text": "Ich heiße Sari und wohne seit einem Monat in München.",
+              "translationId": "Nama saya Sari dan saya tinggal sejak sebulan lalu di Munich.",
+              "highlightTerms": [
+                "ich heiße",
+                "seit"
+              ]
+            },
+            {
+              "speaker": "Catatan",
+              "text": "Ich lerne jeden Tag zwanzig Minuten Deutsch.",
+              "translationId": "Saya belajar bahasa Jerman dua puluh menit setiap hari.",
+              "highlightTerms": [
+                "jeden Tag"
+              ]
+            }
+          ],
+          "newVocab": [
+            {
+              "id": "de-v-heisse",
+              "language": "de",
+              "term": "ich heiße",
+              "pronunciation": "ikh hai-se",
+              "contextClue": "Bentuk lain mengenalkan nama.",
+              "meaningId": "nama saya",
+              "exampleSentence": "Hallo, ich heiße Jonas.",
+              "exampleTranslationId": "Halo, nama saya Jonas.",
+              "unitId": "de-u2",
+              "lessonId": "de-u2-l3"
+            },
+            {
+              "id": "de-v-seit",
+              "language": "de",
+              "term": "seit",
+              "pronunciation": "zait",
+              "contextClue": "Durasi yang masih berlanjut.",
+              "meaningId": "sejak / sudah selama",
+              "exampleSentence": "Ich lerne seit zwei Wochen Deutsch.",
+              "exampleTranslationId": "Saya belajar Jerman sejak dua minggu lalu.",
+              "unitId": "de-u2",
+              "lessonId": "de-u2-l3"
+            },
+            {
+              "id": "de-v-jeden-tag",
+              "language": "de",
+              "term": "jeden Tag",
+              "pronunciation": "ye-den tak",
+              "contextClue": "Frekuensi harian.",
+              "meaningId": "setiap hari",
+              "exampleSentence": "Ich trinke jeden Tag Kaffee.",
+              "exampleTranslationId": "Saya minum kopi setiap hari.",
+              "unitId": "de-u2",
+              "lessonId": "de-u2-l3"
+            }
+          ],
+          "challenges": [
+            {
+              "id": "de-u2-l3-c1",
+              "kind": "mcq",
+              "promptId": "Apa arti ungkapan \"ich heiße\" dalam konteks dialog/teks?",
+              "contextSnippet": "Hallo, ich heiße Jonas.",
+              "hint": "Bentuk lain mengenalkan nama.",
+              "targetVocabId": "de-v-heisse",
+              "options": [
+                "nama saya",
+                "minggu depan",
+                "karena hujan",
+                "terpisah"
+              ],
+              "acceptedAnswers": [
+                "nama saya"
+              ],
+              "naturalAnswer": "nama saya",
+              "conciseExplanationId": "\"ich heiße\" berarti \"nama saya\". Contoh: Hallo, ich heiße Jonas. (Halo, nama saya Jonas.)"
+            },
+            {
+              "id": "de-u2-l3-c2",
+              "kind": "match",
+              "promptId": "Pasangkan ungkapan dengan artinya yang tepat.",
+              "targetVocabId": "de-v-seit",
+              "matchPairs": [
+                {
+                  "id": "p1",
+                  "left": "ich heiße",
+                  "right": "nama saya"
+                },
+                {
+                  "id": "p2",
+                  "left": "seit",
+                  "right": "sejak / sudah selama"
+                },
+                {
+                  "id": "p3",
+                  "left": "jeden Tag",
+                  "right": "setiap hari"
+                }
+              ],
+              "acceptedAnswers": [
+                "ich heiße=nama saya;seit=sejak / sudah selama;jeden Tag=setiap hari"
+              ],
+              "naturalAnswer": "Semua pasangan cocok",
+              "conciseExplanationId": "Tiga kosakata inti ini sering dipakai bersamaan dalam percakapan nyata."
+            },
+            {
+              "id": "de-u2-l3-c3",
+              "kind": "fill-blank",
+              "promptId": "Pilih frasa yang tepat untuk melengkapi kalimat: \"Saya belajar Jerman sejak dua minggu lalu.\"",
+              "contextSnippet": "Ich lerne _____ zwei Wochen Deutsch.",
+              "targetVocabId": "de-v-seit",
+              "options": [
+                "seit",
+                "ich heiße",
+                "jeden Tag"
+              ],
+              "acceptedAnswers": [
+                "seit"
+              ],
+              "naturalAnswer": "seit",
+              "conciseExplanationId": "Frasa yang pas adalah \"seit\" (sejak / sudah selama)."
+            },
+            {
+              "id": "de-u2-l3-c4",
+              "kind": "listen",
+              "promptId": "Dengarkan audio lalu pilih arti kalimat yang paling sesuai.",
+              "audioText": "Ich heiße Sari und wohne seit einem Monat in München.",
+              "targetVocabId": "de-v-jeden-tag",
+              "options": [
+                "Nama saya Sari dan saya tinggal sejak sebulan lalu di Munich.",
+                "minggu depan",
+                "karena hujan"
+              ],
+              "acceptedAnswers": [
+                "Nama saya Sari dan saya tinggal sejak sebulan lalu di Munich."
+              ],
+              "naturalAnswer": "Nama saya Sari dan saya tinggal sejak sebulan lalu di Munich.",
+              "conciseExplanationId": "Teks audio: \"Ich heiße Sari und wohne seit einem Monat in München.\" -> Nama saya Sari dan saya tinggal sejak sebulan lalu di Munich."
+            },
+            {
+              "id": "de-u2-l3-c5",
+              "kind": "type",
+              "promptId": "Ketik ungkapan untuk \"setiap hari\".",
+              "contextSnippet": "Ich trinke _____ Kaffee.",
+              "hint": "Pelafalan: ye-den tak",
+              "targetVocabId": "de-v-jeden-tag",
+              "acceptedAnswers": [
+                "jeden Tag",
+                "jeden tag"
+              ],
+              "naturalAnswer": "jeden Tag",
+              "conciseExplanationId": "Bagus! \"jeden Tag\" dibaca \"ye-den tak\"."
+            }
+          ]
+        },
+        {
+          "id": "de-u2-l4",
+          "unitId": "de-u2",
+          "language": "de",
+          "order": 4,
+          "title": "Boss Review: Unit 3: Kereta & Janji Temu",
+          "topicNote": "Ujian gabungan seluruh frasa inti pada unit ini",
+          "culturalTip": "Selesaikan Boss Review untuk mengunci ingatan jangka panjang!",
+          "estimatedMinutes": 5,
+          "xpReward": 90,
+          "passageTitle": "Simulasi Nyata: Unit 3: Kereta & Janji Temu",
+          "passageType": "dialog",
+          "lines": [
+            {
+              "speaker": "Tino",
+              "text": "Der Zug hat Verspätung, aber 19 Uhr passt es mir gut. Wir treffen uns am Gleis 7.",
+              "translationId": "Keretanya terlambat, tapi jam 19.00 cocok buat saya. Kita ketemu di peron 7.",
+              "highlightTerms": [
+                "Verspätung",
+                "passt es mir gut",
+                "treffen"
+              ]
+            }
+          ],
+          "newVocab": [],
+          "challenges": [
+            {
+              "id": "de-u2-l4-c1",
+              "kind": "boss-review",
+              "promptId": "Dalam situasi nyata, ungkapan mana yang berarti \"peron / jalur kereta\"?",
+              "targetVocabId": "de-v-gleis",
+              "options": [
+                "Gleis",
+                "Ich muss umsteigen Gleis.",
+                "Jeden Tag Verspätung."
+              ],
+              "acceptedAnswers": [
+                "Gleis"
+              ],
+              "naturalAnswer": "Gleis",
+              "conciseExplanationId": "Tepat! \"Gleis\" adalah pilihan paling alami.",
+              "isReviewCard": true,
+              "sourceLessonTitle": "Unit 3: Kereta & Janji Temu"
+            },
+            {
+              "id": "de-u2-l4-c2",
+              "kind": "spot-mistake",
+              "promptId": "Pilih kalimat yang paling tepat dan alami untuk: \"Senin jam sepuluh cocok buat saya.\"",
+              "targetVocabId": "de-v-passt-mir",
+              "options": [
+                "Montag um zehn passt es mir gut.",
+                "Ich muss umsteigen Gleis.",
+                "Jeden Tag Verspätung."
+              ],
+              "acceptedAnswers": [
+                "Montag um zehn passt es mir gut."
+              ],
+              "naturalAnswer": "Montag um zehn passt es mir gut.",
+              "conciseExplanationId": "Perhatikan penggunaan \"passt es mir gut\" dalam kalimat tersebut.",
+              "isReviewCard": true,
+              "sourceLessonTitle": "Unit 3: Kereta & Janji Temu"
+            },
+            {
+              "id": "de-u2-l4-c3",
+              "kind": "type",
+              "promptId": "Ketik ungkapan target untuk: \"nama saya\"",
+              "contextSnippet": "_____ (nama saya)",
+              "targetVocabId": "de-v-heisse",
+              "acceptedAnswers": [
+                "ich heiße",
+                "ich heiße"
+              ],
+              "naturalAnswer": "ich heiße",
+              "conciseExplanationId": "Mantap! Kamu berhasil menuntaskan Boss Review Unit 3: Kereta & Janji Temu.",
+              "isReviewCard": true,
+              "sourceLessonTitle": "Unit 3: Kereta & Janji Temu"
+            }
+          ],
+          "isBossReview": true
+        }
+      ]
+    },
+    {
+      "id": "de-u3",
+      "language": "de",
+      "level": "B1",
+      "section": {
+        "id": "trailblazer",
+        "order": 4,
+        "title": "Section 4: Trailblazer",
+        "subtitleId": "Level menengah: opini bernuansa, komunikasi kerja, dan cerita nyata.",
+        "cefrRange": "B1"
+      },
+      "order": 4,
+      "title": "Unit 4: Opini, Diskusi & Dunia Kerja",
+      "description": "Menyampaikan pendapat secara sopan, membandingkan ide, dan menceritakan pengalaman tak terduga.",
+      "guidebook": {
+        "grammarFocus": "Gunakan 'Meiner Meinung nach...' (menurut pendapat saya) diikuti langsung oleh kata kerja di posisi ke-2 ('Meiner Meinung nach ist das gut').",
+        "culturalNote": "Orang Jerman menghargai komunikasi yang jujur dan langsung ('direkt'), tapi tetap sopan dengan 'Einerseits... andererseits...'.",
+        "commonTraps": [
+          {
+            "wrong": "Meiner Meinung nach ich finde das gut.",
+            "right": "Meiner Meinung nach ist das gut.",
+            "noteId": "Setelah 'Meiner Meinung nach', kata kerja langsung menyusul di posisi ke-2 (inversi)."
+          }
+        ],
+        "keyPhrases": [
+          {
+            "phrase": "Meiner Meinung nach...",
+            "meaningId": "Menurut pendapat saya..."
+          },
+          {
+            "phrase": "Obwohl es schwer war",
+            "meaningId": "Meskipun itu sulit"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "id": "de-u3-l1",
+          "unitId": "de-u3",
+          "language": "de",
+          "order": 1,
+          "title": "Menyampaikan Opini",
+          "topicNote": "Berpendapat dengan 'Meiner Meinung nach'",
+          "culturalTip": "Ingat inversi subjek-kata kerja setelah frasa pembuka opini.",
+          "estimatedMinutes": 5,
+          "xpReward": 70,
+          "passageTitle": "Diskusi proyek di kantor",
+          "passageType": "dialog",
+          "lines": [
+            {
+              "speaker": "Clara",
+              "text": "Meiner Meinung nach sollten wir das Design vereinfachen.",
+              "translationId": "Menurut pendapat saya, kita sebaiknya menyederhanakan desainnya.",
+              "highlightTerms": [
+                "Meiner Meinung nach"
+              ]
+            },
+            {
+              "speaker": "Jonas",
+              "text": "Da stimme ich dir zu, obwohl es mehr Zeit kostet.",
+              "translationId": "Saya setuju denganmu, meskipun memakan lebih banyak waktu.",
+              "highlightTerms": [
+                "stimme ich dir zu",
+                "obwohl"
+              ]
+            }
+          ],
+          "newVocab": [
+            {
+              "id": "de-v-meinung",
+              "language": "de",
+              "term": "Meiner Meinung nach",
+              "pronunciation": "mai-ner mai-nung nakh",
+              "contextClue": "Pembuka opini profesional.",
+              "meaningId": "Menurut pendapat saya",
+              "exampleSentence": "Meiner Meinung nach ist diese Lösung besser.",
+              "exampleTranslationId": "Menurut pendapat saya, solusi ini lebih baik.",
+              "unitId": "de-u3",
+              "lessonId": "de-u3-l1"
+            },
+            {
+              "id": "de-v-stimme-zu",
+              "language": "de",
+              "term": "stimme zu",
+              "pronunciation": "shti-me tsu",
+              "contextClue": "Menyatakan persetujuan.",
+              "meaningId": "setuju",
+              "exampleSentence": "Ich stimme deinem Vorschlag völlig zu.",
+              "exampleTranslationId": "Saya sepenuhnya setuju dengan usulanmu.",
+              "unitId": "de-u3",
+              "lessonId": "de-u3-l1"
+            },
+            {
+              "id": "de-v-obwohl",
+              "language": "de",
+              "term": "obwohl",
+              "pronunciation": "op-vol",
+              "contextClue": "Penghubung kontras (kata kerja ke akhir).",
+              "meaningId": "meskipun",
+              "exampleSentence": "Wir gehen spazieren, obwohl es regnet.",
+              "exampleTranslationId": "Kita jalan-jalan meskipun hujan.",
+              "unitId": "de-u3",
+              "lessonId": "de-u3-l1"
+            }
+          ],
+          "challenges": [
+            {
+              "id": "de-u3-l1-c1",
+              "kind": "mcq",
+              "promptId": "Apa arti ungkapan \"Meiner Meinung nach\" dalam konteks dialog/teks?",
+              "contextSnippet": "Meiner Meinung nach ist diese Lösung besser.",
+              "hint": "Pembuka opini profesional.",
+              "targetVocabId": "de-v-meinung",
+              "options": [
+                "Menurut pendapat saya",
+                "karena itu",
+                "saya tidak tahu",
+                "pindah kereta"
+              ],
+              "acceptedAnswers": [
+                "Menurut pendapat saya"
+              ],
+              "naturalAnswer": "Menurut pendapat saya",
+              "conciseExplanationId": "\"Meiner Meinung nach\" berarti \"Menurut pendapat saya\". Contoh: Meiner Meinung nach ist diese Lösung besser. (Menurut pendapat saya, solusi ini lebih baik.)"
+            },
+            {
+              "id": "de-u3-l1-c2",
+              "kind": "match",
+              "promptId": "Pasangkan ungkapan dengan artinya yang tepat.",
+              "targetVocabId": "de-v-stimme-zu",
+              "matchPairs": [
+                {
+                  "id": "p1",
+                  "left": "Meiner Meinung nach",
+                  "right": "Menurut pendapat saya"
+                },
+                {
+                  "id": "p2",
+                  "left": "stimme zu",
+                  "right": "setuju"
+                },
+                {
+                  "id": "p3",
+                  "left": "obwohl",
+                  "right": "meskipun"
+                }
+              ],
+              "acceptedAnswers": [
+                "Meiner Meinung nach=Menurut pendapat saya;stimme zu=setuju;obwohl=meskipun"
+              ],
+              "naturalAnswer": "Semua pasangan cocok",
+              "conciseExplanationId": "Tiga kosakata inti ini sering dipakai bersamaan dalam percakapan nyata."
+            },
+            {
+              "id": "de-u3-l1-c3",
+              "kind": "fill-blank",
+              "promptId": "Pilih frasa yang tepat untuk melengkapi kalimat: \"Saya sepenuhnya setuju dengan usulanmu.\"",
+              "contextSnippet": "_____ (setuju)",
+              "targetVocabId": "de-v-stimme-zu",
+              "options": [
+                "stimme zu",
+                "Meiner Meinung nach",
+                "obwohl"
+              ],
+              "acceptedAnswers": [
+                "stimme zu"
+              ],
+              "naturalAnswer": "stimme zu",
+              "conciseExplanationId": "Frasa yang pas adalah \"stimme zu\" (setuju)."
+            },
+            {
+              "id": "de-u3-l1-c4",
+              "kind": "listen",
+              "promptId": "Dengarkan audio lalu pilih arti kalimat yang paling sesuai.",
+              "audioText": "Meiner Meinung nach sollten wir das Design vereinfachen.",
+              "targetVocabId": "de-v-obwohl",
+              "options": [
+                "Menurut pendapat saya, kita sebaiknya menyederhanakan desainnya.",
+                "karena itu",
+                "saya tidak tahu"
+              ],
+              "acceptedAnswers": [
+                "Menurut pendapat saya, kita sebaiknya menyederhanakan desainnya."
+              ],
+              "naturalAnswer": "Menurut pendapat saya, kita sebaiknya menyederhanakan desainnya.",
+              "conciseExplanationId": "Teks audio: \"Meiner Meinung nach sollten wir das Design vereinfachen.\" -> Menurut pendapat saya, kita sebaiknya menyederhanakan desainnya."
+            },
+            {
+              "id": "de-u3-l1-c5",
+              "kind": "type",
+              "promptId": "Ketik ungkapan untuk \"meskipun\".",
+              "contextSnippet": "Wir gehen spazieren, _____ es regnet.",
+              "hint": "Pelafalan: op-vol",
+              "targetVocabId": "de-v-obwohl",
+              "acceptedAnswers": [
+                "obwohl",
+                "obwohl"
+              ],
+              "naturalAnswer": "obwohl",
+              "conciseExplanationId": "Bagus! \"obwohl\" dibaca \"op-vol\"."
+            }
+          ]
+        },
+        {
+          "id": "de-u3-l2",
+          "unitId": "de-u3",
+          "language": "de",
+          "order": 2,
+          "title": "Kerja Tim & Tenggat Waktu",
+          "topicNote": "Koordinasi tugas dan prioritas",
+          "culturalTip": "'Bescheid geben' adalah frasa super sering di Jerman untuk 'mengabari'.",
+          "estimatedMinutes": 5,
+          "xpReward": 70,
+          "passageTitle": "Koordinasi tim Berlin",
+          "passageType": "dialog",
+          "lines": [
+            {
+              "speaker": "Lukas",
+              "text": "Kannst du mir Bescheid geben, sobald der Bericht fertig ist?",
+              "translationId": "Bisakah kamu mengabariku begitu laporannya selesai?",
+              "highlightTerms": [
+                "Bescheid geben"
+              ]
+            },
+            {
+              "speaker": "Sari",
+              "text": "Klar, ich kümmere mich sofort darum.",
+              "translationId": "Tentu, saya akan langsung mengurusnya.",
+              "highlightTerms": [
+                "kümmere mich ... darum"
+              ]
+            }
+          ],
+          "newVocab": [
+            {
+              "id": "de-v-bescheid",
+              "language": "de",
+              "term": "Bescheid geben",
+              "pronunciation": "be-shait ge-ben",
+              "contextClue": "Mengabari perkembangan.",
+              "meaningId": "memberi kabar",
+              "exampleSentence": "Gib mir bitte morgen Bescheid.",
+              "exampleTranslationId": "Tolong beri saya kabar besok.",
+              "unitId": "de-u3",
+              "lessonId": "de-u3-l2"
+            },
+            {
+              "id": "de-v-kuemmern",
+              "language": "de",
+              "term": "sich kümmern um",
+              "pronunciation": "zikh kyu-mern um",
+              "contextClue": "Mengambil tanggung jawab atas tugas.",
+              "meaningId": "mengurus / menangani",
+              "exampleSentence": "Ich kümmere mich um die E-Mail.",
+              "exampleTranslationId": "Saya yang mengurus emailnya.",
+              "unitId": "de-u3",
+              "lessonId": "de-u3-l2"
+            },
+            {
+              "id": "de-v-loesung",
+              "language": "de",
+              "term": "eine Lösung finden",
+              "pronunciation": "ai-ne loe-zung fin-den",
+              "contextClue": "Memecahkan kendala bersama.",
+              "meaningId": "menemukan solusi",
+              "exampleSentence": "Zusammen können wir eine Lösung finden.",
+              "exampleTranslationId": "Bersama-sama kita bisa menemukan solusi.",
+              "unitId": "de-u3",
+              "lessonId": "de-u3-l2"
+            }
+          ],
+          "challenges": [
+            {
+              "id": "de-u3-l2-c1",
+              "kind": "mcq",
+              "promptId": "Apa arti ungkapan \"Bescheid geben\" dalam konteks dialog/teks?",
+              "contextSnippet": "Gib mir bitte morgen Bescheid.",
+              "hint": "Mengabari perkembangan.",
+              "targetVocabId": "de-v-bescheid",
+              "options": [
+                "memberi kabar",
+                "membatalkan rapat",
+                "memesan kopi",
+                "berasal dari"
+              ],
+              "acceptedAnswers": [
+                "memberi kabar"
+              ],
+              "naturalAnswer": "memberi kabar",
+              "conciseExplanationId": "\"Bescheid geben\" berarti \"memberi kabar\". Contoh: Gib mir bitte morgen Bescheid. (Tolong beri saya kabar besok.)"
+            },
+            {
+              "id": "de-u3-l2-c2",
+              "kind": "match",
+              "promptId": "Pasangkan ungkapan dengan artinya yang tepat.",
+              "targetVocabId": "de-v-kuemmern",
+              "matchPairs": [
+                {
+                  "id": "p1",
+                  "left": "Bescheid geben",
+                  "right": "memberi kabar"
+                },
+                {
+                  "id": "p2",
+                  "left": "sich kümmern um",
+                  "right": "mengurus / menangani"
+                },
+                {
+                  "id": "p3",
+                  "left": "eine Lösung finden",
+                  "right": "menemukan solusi"
+                }
+              ],
+              "acceptedAnswers": [
+                "Bescheid geben=memberi kabar;sich kümmern um=mengurus / menangani;eine Lösung finden=menemukan solusi"
+              ],
+              "naturalAnswer": "Semua pasangan cocok",
+              "conciseExplanationId": "Tiga kosakata inti ini sering dipakai bersamaan dalam percakapan nyata."
+            },
+            {
+              "id": "de-u3-l2-c3",
+              "kind": "fill-blank",
+              "promptId": "Pilih frasa yang tepat untuk melengkapi kalimat: \"Saya yang mengurus emailnya.\"",
+              "contextSnippet": "_____ (mengurus / menangani)",
+              "targetVocabId": "de-v-kuemmern",
+              "options": [
+                "sich kümmern um",
+                "Bescheid geben",
+                "eine Lösung finden"
+              ],
+              "acceptedAnswers": [
+                "sich kümmern um"
+              ],
+              "naturalAnswer": "sich kümmern um",
+              "conciseExplanationId": "Frasa yang pas adalah \"sich kümmern um\" (mengurus / menangani)."
+            },
+            {
+              "id": "de-u3-l2-c4",
+              "kind": "listen",
+              "promptId": "Dengarkan audio lalu pilih arti kalimat yang paling sesuai.",
+              "audioText": "Kannst du mir Bescheid geben, sobald der Bericht fertig ist?",
+              "targetVocabId": "de-v-loesung",
+              "options": [
+                "Bisakah kamu mengabariku begitu laporannya selesai?",
+                "membatalkan rapat",
+                "memesan kopi"
+              ],
+              "acceptedAnswers": [
+                "Bisakah kamu mengabariku begitu laporannya selesai?"
+              ],
+              "naturalAnswer": "Bisakah kamu mengabariku begitu laporannya selesai?",
+              "conciseExplanationId": "Teks audio: \"Kannst du mir Bescheid geben, sobald der Bericht fertig ist?\" -> Bisakah kamu mengabariku begitu laporannya selesai?"
+            },
+            {
+              "id": "de-u3-l2-c5",
+              "kind": "type",
+              "promptId": "Ketik ungkapan untuk \"menemukan solusi\".",
+              "contextSnippet": "Zusammen können wir _____.",
+              "hint": "Pelafalan: ai-ne loe-zung fin-den",
+              "targetVocabId": "de-v-loesung",
+              "acceptedAnswers": [
+                "eine Lösung finden",
+                "eine lösung finden"
+              ],
+              "naturalAnswer": "eine Lösung finden",
+              "conciseExplanationId": "Bagus! \"eine Lösung finden\" dibaca \"ai-ne loe-zung fin-den\"."
+            }
+          ]
+        },
+        {
+          "id": "de-u3-l3",
+          "unitId": "de-u3",
+          "language": "de",
+          "order": 3,
+          "title": "Cerita Tak Terduga",
+          "topicNote": "Menceritakan kejadian di luar rencana",
+          "culturalTip": "'Am Ende' dan 'zum Glück' bikin cerita bahasa Jermanmu jauh lebih hidup.",
+          "estimatedMinutes": 5,
+          "xpReward": 70,
+          "passageTitle": "Pengalaman di stasiun",
+          "passageType": "paragraf",
+          "lines": [
+            {
+              "speaker": "Cerita",
+              "text": "Ich habe den letzten Zug verpasst, aber zum Glück fand ich ein gemütliches Café.",
+              "translationId": "Saya ketinggalan kereta terakhir, tapi untungnya saya menemukan kafe yang nyaman.",
+              "highlightTerms": [
+                "zum Glück"
+              ]
+            },
+            {
+              "speaker": "Cerita",
+              "text": "Am Ende war es ein wunderbarer Abend.",
+              "translationId": "Pada akhirnya itu menjadi malam yang indah.",
+              "highlightTerms": [
+                "Am Ende"
+              ]
+            }
+          ],
+          "newVocab": [
+            {
+              "id": "de-v-zum-glueck",
+              "language": "de",
+              "term": "zum Glück",
+              "pronunciation": "tsum glyuk",
+              "contextClue": "Menyatakan rasa lega.",
+              "meaningId": "untungnya",
+              "exampleSentence": "Zum Glück hatte ich einen Regenschirm.",
+              "exampleTranslationId": "Untungnya saya membawa payung.",
+              "unitId": "de-u3",
+              "lessonId": "de-u3-l3"
+            },
+            {
+              "id": "de-v-am-ende",
+              "language": "de",
+              "term": "Am Ende",
+              "pronunciation": "am en-de",
+              "contextClue": "Menyimpulkan hasil akhir cerita.",
+              "meaningId": "Pada akhirnya",
+              "exampleSentence": "Am Ende hat alles geklappt.",
+              "exampleTranslationId": "Pada akhirnya semuanya berhasil.",
+              "unitId": "de-u3",
+              "lessonId": "de-u3-l3"
+            },
+            {
+              "id": "de-v-ueberrascht",
+              "language": "de",
+              "term": "überrascht",
+              "pronunciation": "yu-ber-rasht",
+              "contextClue": "Perasaan saat hasil di luar dugaan.",
+              "meaningId": "terkejut / kagum",
+              "exampleSentence": "Ich war sehr überrascht über das Ergebnis.",
+              "exampleTranslationId": "Saya sangat terkejut dengan hasilnya.",
+              "unitId": "de-u3",
+              "lessonId": "de-u3-l3"
+            }
+          ],
+          "challenges": [
+            {
+              "id": "de-u3-l3-c1",
+              "kind": "mcq",
+              "promptId": "Apa arti ungkapan \"zum Glück\" dalam konteks dialog/teks?",
+              "contextSnippet": "Zum Glück hatte ich einen Regenschirm.",
+              "hint": "Menyatakan rasa lega.",
+              "targetVocabId": "de-v-zum-glueck",
+              "options": [
+                "untungnya",
+                "terlambat",
+                "setiap hari",
+                "dengan kartu"
+              ],
+              "acceptedAnswers": [
+                "untungnya"
+              ],
+              "naturalAnswer": "untungnya",
+              "conciseExplanationId": "\"zum Glück\" berarti \"untungnya\". Contoh: Zum Glück hatte ich einen Regenschirm. (Untungnya saya membawa payung.)"
+            },
+            {
+              "id": "de-u3-l3-c2",
+              "kind": "match",
+              "promptId": "Pasangkan ungkapan dengan artinya yang tepat.",
+              "targetVocabId": "de-v-am-ende",
+              "matchPairs": [
+                {
+                  "id": "p1",
+                  "left": "zum Glück",
+                  "right": "untungnya"
+                },
+                {
+                  "id": "p2",
+                  "left": "Am Ende",
+                  "right": "Pada akhirnya"
+                },
+                {
+                  "id": "p3",
+                  "left": "überrascht",
+                  "right": "terkejut / kagum"
+                }
+              ],
+              "acceptedAnswers": [
+                "zum Glück=untungnya;Am Ende=Pada akhirnya;überrascht=terkejut / kagum"
+              ],
+              "naturalAnswer": "Semua pasangan cocok",
+              "conciseExplanationId": "Tiga kosakata inti ini sering dipakai bersamaan dalam percakapan nyata."
+            },
+            {
+              "id": "de-u3-l3-c3",
+              "kind": "fill-blank",
+              "promptId": "Pilih frasa yang tepat untuk melengkapi kalimat: \"Pada akhirnya semuanya berhasil.\"",
+              "contextSnippet": "_____ hat alles geklappt.",
+              "targetVocabId": "de-v-am-ende",
+              "options": [
+                "Am Ende",
+                "zum Glück",
+                "überrascht"
+              ],
+              "acceptedAnswers": [
+                "Am Ende"
+              ],
+              "naturalAnswer": "Am Ende",
+              "conciseExplanationId": "Frasa yang pas adalah \"Am Ende\" (Pada akhirnya)."
+            },
+            {
+              "id": "de-u3-l3-c4",
+              "kind": "listen",
+              "promptId": "Dengarkan audio lalu pilih arti kalimat yang paling sesuai.",
+              "audioText": "Ich habe den letzten Zug verpasst, aber zum Glück fand ich ein gemütliches Café.",
+              "targetVocabId": "de-v-ueberrascht",
+              "options": [
+                "Saya ketinggalan kereta terakhir, tapi untungnya saya menemukan kafe yang nyaman.",
+                "terlambat",
+                "setiap hari"
+              ],
+              "acceptedAnswers": [
+                "Saya ketinggalan kereta terakhir, tapi untungnya saya menemukan kafe yang nyaman."
+              ],
+              "naturalAnswer": "Saya ketinggalan kereta terakhir, tapi untungnya saya menemukan kafe yang nyaman.",
+              "conciseExplanationId": "Teks audio: \"Ich habe den letzten Zug verpasst, aber zum Glück fand ich ein gemütliches Café.\" -> Saya ketinggalan kereta terakhir, tapi untungnya saya menemukan kafe yang nyaman."
+            },
+            {
+              "id": "de-u3-l3-c5",
+              "kind": "type",
+              "promptId": "Ketik ungkapan untuk \"terkejut / kagum\".",
+              "contextSnippet": "Ich war sehr _____ über das Ergebnis.",
+              "hint": "Pelafalan: yu-ber-rasht",
+              "targetVocabId": "de-v-ueberrascht",
+              "acceptedAnswers": [
+                "überrascht",
+                "überrascht"
+              ],
+              "naturalAnswer": "überrascht",
+              "conciseExplanationId": "Bagus! \"überrascht\" dibaca \"yu-ber-rasht\"."
+            }
+          ]
+        },
+        {
+          "id": "de-u3-l4",
+          "unitId": "de-u3",
+          "language": "de",
+          "order": 4,
+          "title": "Boss Review: Unit 4: Opini, Diskusi & Dunia Kerja",
+          "topicNote": "Ujian gabungan seluruh frasa inti pada unit ini",
+          "culturalTip": "Selesaikan Boss Review untuk mengunci ingatan jangka panjang!",
+          "estimatedMinutes": 5,
+          "xpReward": 90,
+          "passageTitle": "Simulasi Nyata: Unit 4: Opini, Diskusi & Dunia Kerja",
+          "passageType": "dialog",
+          "lines": [
+            {
+              "speaker": "Clara",
+              "text": "Meiner Meinung nach finden wir eine Lösung. Gib mir bitte Bescheid!",
+              "translationId": "Menurut saya kita akan menemukan solusi. Tolong kabari saya!",
+              "highlightTerms": [
+                "Meiner Meinung nach",
+                "eine Lösung",
+                "Bescheid"
+              ]
+            }
+          ],
+          "newVocab": [],
+          "challenges": [
+            {
+              "id": "de-u3-l4-c1",
+              "kind": "boss-review",
+              "promptId": "Dalam situasi nyata, ungkapan mana yang berarti \"Menurut pendapat saya\"?",
+              "targetVocabId": "de-v-meinung",
+              "options": [
+                "Meiner Meinung nach",
+                "Meiner Meinung nach ich stimme.",
+                "Obwohl es ist gut."
+              ],
+              "acceptedAnswers": [
+                "Meiner Meinung nach"
+              ],
+              "naturalAnswer": "Meiner Meinung nach",
+              "conciseExplanationId": "Tepat! \"Meiner Meinung nach\" adalah pilihan paling alami.",
+              "isReviewCard": true,
+              "sourceLessonTitle": "Unit 4: Opini, Diskusi & Dunia Kerja"
+            },
+            {
+              "id": "de-u3-l4-c2",
+              "kind": "spot-mistake",
+              "promptId": "Pilih kalimat yang paling tepat dan alami untuk: \"Tolong beri saya kabar besok.\"",
+              "targetVocabId": "de-v-bescheid",
+              "options": [
+                "Gib mir bitte morgen Bescheid.",
+                "Meiner Meinung nach ich stimme.",
+                "Obwohl es ist gut."
+              ],
+              "acceptedAnswers": [
+                "Gib mir bitte morgen Bescheid."
+              ],
+              "naturalAnswer": "Gib mir bitte morgen Bescheid.",
+              "conciseExplanationId": "Perhatikan penggunaan \"Bescheid geben\" dalam kalimat tersebut.",
+              "isReviewCard": true,
+              "sourceLessonTitle": "Unit 4: Opini, Diskusi & Dunia Kerja"
+            },
+            {
+              "id": "de-u3-l4-c3",
+              "kind": "type",
+              "promptId": "Ketik ungkapan target untuk: \"untungnya\"",
+              "contextSnippet": "_____ (untungnya)",
+              "targetVocabId": "de-v-zum-glueck",
+              "acceptedAnswers": [
+                "zum Glück",
+                "zum glück"
+              ],
+              "naturalAnswer": "zum Glück",
+              "conciseExplanationId": "Mantap! Kamu berhasil menuntaskan Boss Review Unit 4: Opini, Diskusi & Dunia Kerja.",
+              "isReviewCard": true,
+              "sourceLessonTitle": "Unit 4: Opini, Diskusi & Dunia Kerja"
+            }
+          ],
+          "isBossReview": true
+        }
+      ]
+    },
+    {
+      "id": "de-u4",
+      "language": "de",
+      "level": "B2",
+      "section": {
+        "id": "vanguard",
+        "order": 5,
+        "title": "Section 5: Vanguard",
+        "subtitleId": "Level mahir: negosiasi, argumen kritis, dan idiom tingkat lanjut.",
+        "cefrRange": "B2"
+      },
+      "order": 5,
+      "title": "Unit 5: Negosiasi, Argumen & Idiom Mahir",
+      "description": "Menimbang pro-kontra secara kritis, bernegosiasi, dan memakai idiom B2 Jerman.",
+      "guidebook": {
+        "grammarFocus": "Gunakan struktur ganda 'Einerseits... andererseits...' (di satu sisi... di sisi lain...) untuk argumen seimbang.",
+        "culturalNote": "Dalam negosiasi bisnis Jerman, fakta dan kejelasan syarat ('einen Kompromiss eingehen') lebih dihargai daripada basa-basi panjang.",
+        "commonTraps": [
+          {
+            "wrong": "Auf der anderen Hand...",
+            "right": "Andererseits...",
+            "noteId": "Jangan menerjemahkan 'on the other hand' secara harfiah; penutur Jerman memakai 'andererseits'."
+          }
+        ],
+        "keyPhrases": [
+          {
+            "phrase": "Einerseits..., andererseits...",
+            "meaningId": "Di satu sisi..., di sisi lain..."
+          },
+          {
+            "phrase": "Einen Kompromiss eingehen",
+            "meaningId": "Mencapai kompromi"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "id": "de-u4-l1",
+          "unitId": "de-u4",
+          "language": "de",
+          "order": 1,
+          "title": "Argumen Seimbang",
+          "topicNote": "Memakai 'Einerseits... andererseits...'",
+          "culturalTip": "Struktur ini adalah nilai plus besar di ujian Goethe B2.",
+          "estimatedMinutes": 5,
+          "xpReward": 80,
+          "passageTitle": "Debat kerja jarak jauh",
+          "passageType": "paragraf",
+          "lines": [
+            {
+              "speaker": "Esai",
+              "text": "Einerseits spart Homeoffice viel Zeit, andererseits fehlt der persönliche Austausch.",
+              "translationId": "Di satu sisi kerja dari rumah menghemat banyak waktu, di sisi lain interaksi tatap muka berkurang.",
+              "highlightTerms": [
+                "Einerseits",
+                "andererseits"
+              ]
+            },
+            {
+              "speaker": "Esai",
+              "text": "Langfristig gesehen ist ein hybrides Modell oft sinnvoller.",
+              "translationId": "Dilihat jangka panjang, model hibrida sering lebih masuk akal.",
+              "highlightTerms": [
+                "Langfristig gesehen"
+              ]
+            }
+          ],
+          "newVocab": [
+            {
+              "id": "de-v-einerseits",
+              "language": "de",
+              "term": "Einerseits ... andererseits",
+              "pronunciation": "ai-ner-zaits an-de-rer-zaits",
+              "contextClue": "Membandingkan dua sisi argumen.",
+              "meaningId": "Di satu sisi ... di sisi lain",
+              "exampleSentence": "Einerseits ist es günstig, andererseits dauert es länger.",
+              "exampleTranslationId": "Di satu sisi murah, di sisi lain lebih lama.",
+              "unitId": "de-u4",
+              "lessonId": "de-u4-l1"
+            },
+            {
+              "id": "de-v-langfristig",
+              "language": "de",
+              "term": "langfristig",
+              "pronunciation": "lang-fris-tikh",
+              "contextClue": "Melihat dampak jangka panjang.",
+              "meaningId": "dalam jangka panjang",
+              "exampleSentence": "Langfristig lohnt sich diese Investition.",
+              "exampleTranslationId": "Dalam jangka panjang investasi ini sepadan.",
+              "unitId": "de-u4",
+              "lessonId": "de-u4-l1"
+            },
+            {
+              "id": "de-v-abwaegen",
+              "language": "de",
+              "term": "abwägen",
+              "pronunciation": "ap-ve-gen",
+              "contextClue": "Menimbang pro dan kontra.",
+              "meaningId": "menimbang (untung-rugi)",
+              "exampleSentence": "Wir müssen alle Risiken sorgfältig abwägen.",
+              "exampleTranslationId": "Kita harus menimbang semua risiko dengan cermat.",
+              "unitId": "de-u4",
+              "lessonId": "de-u4-l1"
+            }
+          ],
+          "challenges": [
+            {
+              "id": "de-u4-l1-c1",
+              "kind": "mcq",
+              "promptId": "Apa arti ungkapan \"Einerseits ... andererseits\" dalam konteks dialog/teks?",
+              "contextSnippet": "Einerseits ist es günstig, andererseits dauert es länger.",
+              "hint": "Membandingkan dua sisi argumen.",
+              "targetVocabId": "de-v-einerseits",
+              "options": [
+                "Di satu sisi ... di sisi lain",
+                "sebentar lagi",
+                "selamat siang",
+                "pindah kereta"
+              ],
+              "acceptedAnswers": [
+                "Di satu sisi ... di sisi lain"
+              ],
+              "naturalAnswer": "Di satu sisi ... di sisi lain",
+              "conciseExplanationId": "\"Einerseits ... andererseits\" berarti \"Di satu sisi ... di sisi lain\". Contoh: Einerseits ist es günstig, andererseits dauert es länger. (Di satu sisi murah, di sisi lain lebih lama.)"
+            },
+            {
+              "id": "de-u4-l1-c2",
+              "kind": "match",
+              "promptId": "Pasangkan ungkapan dengan artinya yang tepat.",
+              "targetVocabId": "de-v-langfristig",
+              "matchPairs": [
+                {
+                  "id": "p1",
+                  "left": "Einerseits ... andererseits",
+                  "right": "Di satu sisi ... di sisi lain"
+                },
+                {
+                  "id": "p2",
+                  "left": "langfristig",
+                  "right": "dalam jangka panjang"
+                },
+                {
+                  "id": "p3",
+                  "left": "abwägen",
+                  "right": "menimbang (untung-rugi)"
+                }
+              ],
+              "acceptedAnswers": [
+                "Einerseits ... andererseits=Di satu sisi ... di sisi lain;langfristig=dalam jangka panjang;abwägen=menimbang (untung-rugi)"
+              ],
+              "naturalAnswer": "Semua pasangan cocok",
+              "conciseExplanationId": "Tiga kosakata inti ini sering dipakai bersamaan dalam percakapan nyata."
+            },
+            {
+              "id": "de-u4-l1-c3",
+              "kind": "fill-blank",
+              "promptId": "Pilih frasa yang tepat untuk melengkapi kalimat: \"Dalam jangka panjang investasi ini sepadan.\"",
+              "contextSnippet": "_____ (dalam jangka panjang)",
+              "targetVocabId": "de-v-langfristig",
+              "options": [
+                "langfristig",
+                "Einerseits ... andererseits",
+                "abwägen"
+              ],
+              "acceptedAnswers": [
+                "langfristig"
+              ],
+              "naturalAnswer": "langfristig",
+              "conciseExplanationId": "Frasa yang pas adalah \"langfristig\" (dalam jangka panjang)."
+            },
+            {
+              "id": "de-u4-l1-c4",
+              "kind": "listen",
+              "promptId": "Dengarkan audio lalu pilih arti kalimat yang paling sesuai.",
+              "audioText": "Einerseits spart Homeoffice viel Zeit, andererseits fehlt der persönliche Austausch.",
+              "targetVocabId": "de-v-abwaegen",
+              "options": [
+                "Di satu sisi kerja dari rumah menghemat banyak waktu, di sisi lain interaksi tatap muka berkurang.",
+                "sebentar lagi",
+                "selamat siang"
+              ],
+              "acceptedAnswers": [
+                "Di satu sisi kerja dari rumah menghemat banyak waktu, di sisi lain interaksi tatap muka berkurang."
+              ],
+              "naturalAnswer": "Di satu sisi kerja dari rumah menghemat banyak waktu, di sisi lain interaksi tatap muka berkurang.",
+              "conciseExplanationId": "Teks audio: \"Einerseits spart Homeoffice viel Zeit, andererseits fehlt der persönliche Austausch.\" -> Di satu sisi kerja dari rumah menghemat banyak waktu, di sisi lain interaksi tatap muka berkurang."
+            },
+            {
+              "id": "de-u4-l1-c5",
+              "kind": "type",
+              "promptId": "Ketik ungkapan untuk \"menimbang (untung-rugi)\".",
+              "contextSnippet": "Wir müssen alle Risiken sorgfältig _____.",
+              "hint": "Pelafalan: ap-ve-gen",
+              "targetVocabId": "de-v-abwaegen",
+              "acceptedAnswers": [
+                "abwägen",
+                "abwägen"
+              ],
+              "naturalAnswer": "abwägen",
+              "conciseExplanationId": "Bagus! \"abwägen\" dibaca \"ap-ve-gen\"."
+            }
+          ]
+        },
+        {
+          "id": "de-u4-l2",
+          "unitId": "de-u4",
+          "language": "de",
+          "order": 2,
+          "title": "Negosiasi & Kompromi",
+          "topicNote": "Mencapai titik tengah profesional",
+          "culturalTip": "'Auf den Punkt bringen' sangat disukai saat rapat mulai melebar.",
+          "estimatedMinutes": 5,
+          "xpReward": 80,
+          "passageTitle": "Negosiasi kontrak klien",
+          "passageType": "dialog",
+          "lines": [
+            {
+              "speaker": "Kunde",
+              "text": "Um es auf den Punkt zu bringen: Unser Budget ist begrenzt.",
+              "translationId": "Singkatnya (langsung ke intinya): anggaran kami terbatas.",
+              "highlightTerms": [
+                "auf den Punkt zu bringen"
+              ]
+            },
+            {
+              "speaker": "Reno",
+              "text": "Wir können einen Kompromiss eingehen und das Projekt in zwei Phasen teilen.",
+              "translationId": "Kita bisa berkompromi dan membagi proyek menjadi dua tahap.",
+              "highlightTerms": [
+                "einen Kompromiss eingehen"
+              ]
+            }
+          ],
+          "newVocab": [
+            {
+              "id": "de-v-kompromiss",
+              "language": "de",
+              "term": "einen Kompromiss eingehen",
+              "pronunciation": "ai-nen kom-pro-mis ain-ge-en",
+              "contextClue": "Menyepakati jalan tengah.",
+              "meaningId": "membuat kompromi",
+              "exampleSentence": "Beide Seiten mussten einen Kompromiss eingehen.",
+              "exampleTranslationId": "Kedua pihak harus membuat kompromi.",
+              "unitId": "de-u4",
+              "lessonId": "de-u4-l2"
+            },
+            {
+              "id": "de-v-auf-den-punkt",
+              "language": "de",
+              "term": "auf den Punkt bringen",
+              "pronunciation": "auf den pungkt bring-en",
+              "contextClue": "Merangkum inti pembicaraan.",
+              "meaningId": "langsung ke intinya",
+              "exampleSentence": "Sie hat das Problem perfekt auf den Punkt gebracht.",
+              "exampleTranslationId": "Dia merangkum masalahnya tepat sasaran.",
+              "unitId": "de-u4",
+              "lessonId": "de-u4-l2"
+            },
+            {
+              "id": "de-v-in-frage",
+              "language": "de",
+              "term": "in Frage kommen",
+              "pronunciation": "in fra-ge ko-men",
+              "contextClue": "Menilai kelayakan sebuah opsi.",
+              "meaningId": "bisa dipertimbangkan / layak",
+              "exampleSentence": "Eine Kürzung der Qualität kommt nicht in Frage.",
+              "exampleTranslationId": "Pemotongan kualitas tidak bisa dipertimbangkan.",
+              "unitId": "de-u4",
+              "lessonId": "de-u4-l2"
+            }
+          ],
+          "challenges": [
+            {
+              "id": "de-u4-l2-c1",
+              "kind": "mcq",
+              "promptId": "Apa arti ungkapan \"einen Kompromiss eingehen\" dalam konteks dialog/teks?",
+              "contextSnippet": "Beide Seiten mussten einen Kompromiss eingehen.",
+              "hint": "Menyepakati jalan tengah.",
+              "targetVocabId": "de-v-kompromiss",
+              "options": [
+                "membuat kompromi",
+                "terima kasih banyak",
+                "kabar saya baik",
+                "setiap hari"
+              ],
+              "acceptedAnswers": [
+                "membuat kompromi"
+              ],
+              "naturalAnswer": "membuat kompromi",
+              "conciseExplanationId": "\"einen Kompromiss eingehen\" berarti \"membuat kompromi\". Contoh: Beide Seiten mussten einen Kompromiss eingehen. (Kedua pihak harus membuat kompromi.)"
+            },
+            {
+              "id": "de-u4-l2-c2",
+              "kind": "match",
+              "promptId": "Pasangkan ungkapan dengan artinya yang tepat.",
+              "targetVocabId": "de-v-auf-den-punkt",
+              "matchPairs": [
+                {
+                  "id": "p1",
+                  "left": "einen Kompromiss eingehen",
+                  "right": "membuat kompromi"
+                },
+                {
+                  "id": "p2",
+                  "left": "auf den Punkt bringen",
+                  "right": "langsung ke intinya"
+                },
+                {
+                  "id": "p3",
+                  "left": "in Frage kommen",
+                  "right": "bisa dipertimbangkan / layak"
+                }
+              ],
+              "acceptedAnswers": [
+                "einen Kompromiss eingehen=membuat kompromi;auf den Punkt bringen=langsung ke intinya;in Frage kommen=bisa dipertimbangkan / layak"
+              ],
+              "naturalAnswer": "Semua pasangan cocok",
+              "conciseExplanationId": "Tiga kosakata inti ini sering dipakai bersamaan dalam percakapan nyata."
+            },
+            {
+              "id": "de-u4-l2-c3",
+              "kind": "fill-blank",
+              "promptId": "Pilih frasa yang tepat untuk melengkapi kalimat: \"Dia merangkum masalahnya tepat sasaran.\"",
+              "contextSnippet": "_____ (langsung ke intinya)",
+              "targetVocabId": "de-v-auf-den-punkt",
+              "options": [
+                "auf den Punkt bringen",
+                "einen Kompromiss eingehen",
+                "in Frage kommen"
+              ],
+              "acceptedAnswers": [
+                "auf den Punkt bringen"
+              ],
+              "naturalAnswer": "auf den Punkt bringen",
+              "conciseExplanationId": "Frasa yang pas adalah \"auf den Punkt bringen\" (langsung ke intinya)."
+            },
+            {
+              "id": "de-u4-l2-c4",
+              "kind": "listen",
+              "promptId": "Dengarkan audio lalu pilih arti kalimat yang paling sesuai.",
+              "audioText": "Um es auf den Punkt zu bringen: Unser Budget ist begrenzt.",
+              "targetVocabId": "de-v-in-frage",
+              "options": [
+                "Singkatnya (langsung ke intinya): anggaran kami terbatas.",
+                "terima kasih banyak",
+                "kabar saya baik"
+              ],
+              "acceptedAnswers": [
+                "Singkatnya (langsung ke intinya): anggaran kami terbatas."
+              ],
+              "naturalAnswer": "Singkatnya (langsung ke intinya): anggaran kami terbatas.",
+              "conciseExplanationId": "Teks audio: \"Um es auf den Punkt zu bringen: Unser Budget ist begrenzt.\" -> Singkatnya (langsung ke intinya): anggaran kami terbatas."
+            },
+            {
+              "id": "de-u4-l2-c5",
+              "kind": "type",
+              "promptId": "Ketik ungkapan untuk \"bisa dipertimbangkan / layak\".",
+              "contextSnippet": "_____",
+              "hint": "Pelafalan: in fra-ge ko-men",
+              "targetVocabId": "de-v-in-frage",
+              "acceptedAnswers": [
+                "in Frage kommen",
+                "in frage kommen"
+              ],
+              "naturalAnswer": "in Frage kommen",
+              "conciseExplanationId": "Bagus! \"in Frage kommen\" dibaca \"in fra-ge ko-men\"."
+            }
+          ]
+        },
+        {
+          "id": "de-u4-l3",
+          "unitId": "de-u4",
+          "language": "de",
+          "order": 3,
+          "title": "Idiom Tingkat Lanjut",
+          "topicNote": "Ekspresi idiomatik B2",
+          "culturalTip": "Idiom membuat bahasa Jermanmu terdengar jauh lebih otentik.",
+          "estimatedMinutes": 5,
+          "xpReward": 80,
+          "passageTitle": "Refleksi tim produk",
+          "passageType": "dialog",
+          "lines": [
+            {
+              "speaker": "Lead",
+              "text": "Der erste Entwurf hat nicht funktioniert, also fangen wir wieder bei Null an.",
+              "translationId": "Draf pertama tidak berhasil, jadi kita mulai lagi dari nol.",
+              "highlightTerms": [
+                "bei Null"
+              ]
+            },
+            {
+              "speaker": "Dev",
+              "text": "Es lohnt sich, gründlich zu arbeiten, statt Fehler unter den Teppich zu kehren.",
+              "translationId": "Sepadan untuk bekerja teliti, daripada menyembunyikan kesalahan.",
+              "highlightTerms": [
+                "unter den Teppich zu kehren"
+              ]
+            }
+          ],
+          "newVocab": [
+            {
+              "id": "de-v-bei-null",
+              "language": "de",
+              "term": "bei Null anfangen",
+              "pronunciation": "bai nul an-fang-en",
+              "contextClue": "Memulai ulang dari awal.",
+              "meaningId": "mulai dari nol",
+              "exampleSentence": "Nach dem Fehler mussten wir bei Null anfangen.",
+              "exampleTranslationId": "Setelah kesalahan itu kami harus mulai dari nol.",
+              "unitId": "de-u4",
+              "lessonId": "de-u4-l3"
+            },
+            {
+              "id": "de-v-teppich",
+              "language": "de",
+              "term": "unter den Teppich kehren",
+              "pronunciation": "un-ter den te-pikh ke-ren",
+              "contextClue": "Menutupi masalah alih-alih menyelesaikannya.",
+              "meaningId": "menyembunyikan masalah",
+              "exampleSentence": "Man sollte Konflikte nicht unter den Teppich kehren.",
+              "exampleTranslationId": "Sebaiknya jangan menyembunyikan konflik.",
+              "unitId": "de-u4",
+              "lessonId": "de-u4-l3"
+            },
+            {
+              "id": "de-v-lohnt-sich",
+              "language": "de",
+              "term": "es lohnt sich",
+              "pronunciation": "es lont zikh",
+              "contextClue": "Menyatakan usaha yang sepadan.",
+              "meaningId": "sepadan / layak diperjuangkan",
+              "exampleSentence": "Es lohnt sich, jeden Tag zu üben.",
+              "exampleTranslationId": "Sepadan untuk berlatih setiap hari.",
+              "unitId": "de-u4",
+              "lessonId": "de-u4-l3"
+            }
+          ],
+          "challenges": [
+            {
+              "id": "de-u4-l3-c1",
+              "kind": "mcq",
+              "promptId": "Apa arti ungkapan \"bei Null anfangen\" dalam konteks dialog/teks?",
+              "contextSnippet": "Nach dem Fehler mussten wir bei Null anfangen.",
+              "hint": "Memulai ulang dari awal.",
+              "targetVocabId": "de-v-bei-null",
+              "options": [
+                "mulai dari nol",
+                "terlambat sepuluh menit",
+                "berasal dari Jerman",
+                "satu kopi susu"
+              ],
+              "acceptedAnswers": [
+                "mulai dari nol"
+              ],
+              "naturalAnswer": "mulai dari nol",
+              "conciseExplanationId": "\"bei Null anfangen\" berarti \"mulai dari nol\". Contoh: Nach dem Fehler mussten wir bei Null anfangen. (Setelah kesalahan itu kami harus mulai dari nol.)"
+            },
+            {
+              "id": "de-u4-l3-c2",
+              "kind": "match",
+              "promptId": "Pasangkan ungkapan dengan artinya yang tepat.",
+              "targetVocabId": "de-v-teppich",
+              "matchPairs": [
+                {
+                  "id": "p1",
+                  "left": "bei Null anfangen",
+                  "right": "mulai dari nol"
+                },
+                {
+                  "id": "p2",
+                  "left": "unter den Teppich kehren",
+                  "right": "menyembunyikan masalah"
+                },
+                {
+                  "id": "p3",
+                  "left": "es lohnt sich",
+                  "right": "sepadan / layak diperjuangkan"
+                }
+              ],
+              "acceptedAnswers": [
+                "bei Null anfangen=mulai dari nol;unter den Teppich kehren=menyembunyikan masalah;es lohnt sich=sepadan / layak diperjuangkan"
+              ],
+              "naturalAnswer": "Semua pasangan cocok",
+              "conciseExplanationId": "Tiga kosakata inti ini sering dipakai bersamaan dalam percakapan nyata."
+            },
+            {
+              "id": "de-u4-l3-c3",
+              "kind": "fill-blank",
+              "promptId": "Pilih frasa yang tepat untuk melengkapi kalimat: \"Sebaiknya jangan menyembunyikan konflik.\"",
+              "contextSnippet": "Man sollte Konflikte nicht _____.",
+              "targetVocabId": "de-v-teppich",
+              "options": [
+                "unter den Teppich kehren",
+                "bei Null anfangen",
+                "es lohnt sich"
+              ],
+              "acceptedAnswers": [
+                "unter den Teppich kehren"
+              ],
+              "naturalAnswer": "unter den Teppich kehren",
+              "conciseExplanationId": "Frasa yang pas adalah \"unter den Teppich kehren\" (menyembunyikan masalah)."
+            },
+            {
+              "id": "de-u4-l3-c4",
+              "kind": "listen",
+              "promptId": "Dengarkan audio lalu pilih arti kalimat yang paling sesuai.",
+              "audioText": "Der erste Entwurf hat nicht funktioniert, also fangen wir wieder bei Null an.",
+              "targetVocabId": "de-v-lohnt-sich",
+              "options": [
+                "Draf pertama tidak berhasil, jadi kita mulai lagi dari nol.",
+                "terlambat sepuluh menit",
+                "berasal dari Jerman"
+              ],
+              "acceptedAnswers": [
+                "Draf pertama tidak berhasil, jadi kita mulai lagi dari nol."
+              ],
+              "naturalAnswer": "Draf pertama tidak berhasil, jadi kita mulai lagi dari nol.",
+              "conciseExplanationId": "Teks audio: \"Der erste Entwurf hat nicht funktioniert, also fangen wir wieder bei Null an.\" -> Draf pertama tidak berhasil, jadi kita mulai lagi dari nol."
+            },
+            {
+              "id": "de-u4-l3-c5",
+              "kind": "type",
+              "promptId": "Ketik ungkapan untuk \"sepadan / layak diperjuangkan\".",
+              "contextSnippet": "_____",
+              "hint": "Pelafalan: es lont zikh",
+              "targetVocabId": "de-v-lohnt-sich",
+              "acceptedAnswers": [
+                "es lohnt sich",
+                "es lohnt sich"
+              ],
+              "naturalAnswer": "es lohnt sich",
+              "conciseExplanationId": "Bagus! \"es lohnt sich\" dibaca \"es lont zikh\"."
+            }
+          ]
+        },
+        {
+          "id": "de-u4-l4",
+          "unitId": "de-u4",
+          "language": "de",
+          "order": 4,
+          "title": "Boss Review: Unit 5: Negosiasi, Argumen & Idiom Mahir",
+          "topicNote": "Ujian gabungan seluruh frasa inti pada unit ini",
+          "culturalTip": "Selesaikan Boss Review untuk mengunci ingatan jangka panjang!",
+          "estimatedMinutes": 5,
+          "xpReward": 90,
+          "passageTitle": "Simulasi Nyata: Unit 5: Negosiasi, Argumen & Idiom Mahir",
+          "passageType": "dialog",
+          "lines": [
+            {
+              "speaker": "Reno",
+              "text": "Um es auf den Punkt zu bringen: Langfristig lohnt sich ein guter Kompromiss.",
+              "translationId": "Singkatnya: dalam jangka panjang, kompromi yang baik sangat sepadan.",
+              "highlightTerms": [
+                "auf den Punkt zu bringen",
+                "Langfristig",
+                "lohnt sich"
+              ]
+            }
+          ],
+          "newVocab": [],
+          "challenges": [
+            {
+              "id": "de-u4-l4-c1",
+              "kind": "boss-review",
+              "promptId": "Dalam situasi nyata, ungkapan mana yang berarti \"Di satu sisi ... di sisi lain\"?",
+              "targetVocabId": "de-v-einerseits",
+              "options": [
+                "Einerseits ... andererseits",
+                "Auf der anderen Hand gut.",
+                "Ich will Kompromiss."
+              ],
+              "acceptedAnswers": [
+                "Einerseits ... andererseits"
+              ],
+              "naturalAnswer": "Einerseits ... andererseits",
+              "conciseExplanationId": "Tepat! \"Einerseits ... andererseits\" adalah pilihan paling alami.",
+              "isReviewCard": true,
+              "sourceLessonTitle": "Unit 5: Negosiasi, Argumen & Idiom Mahir"
+            },
+            {
+              "id": "de-u4-l4-c2",
+              "kind": "spot-mistake",
+              "promptId": "Pilih kalimat yang paling tepat dan alami untuk: \"Kedua pihak harus membuat kompromi.\"",
+              "targetVocabId": "de-v-kompromiss",
+              "options": [
+                "Beide Seiten mussten einen Kompromiss eingehen.",
+                "Auf der anderen Hand gut.",
+                "Ich will Kompromiss."
+              ],
+              "acceptedAnswers": [
+                "Beide Seiten mussten einen Kompromiss eingehen."
+              ],
+              "naturalAnswer": "Beide Seiten mussten einen Kompromiss eingehen.",
+              "conciseExplanationId": "Perhatikan penggunaan \"einen Kompromiss eingehen\" dalam kalimat tersebut.",
+              "isReviewCard": true,
+              "sourceLessonTitle": "Unit 5: Negosiasi, Argumen & Idiom Mahir"
+            },
+            {
+              "id": "de-u4-l4-c3",
+              "kind": "type",
+              "promptId": "Ketik ungkapan target untuk: \"mulai dari nol\"",
+              "contextSnippet": "_____ (mulai dari nol)",
+              "targetVocabId": "de-v-bei-null",
+              "acceptedAnswers": [
+                "bei Null anfangen",
+                "bei null anfangen"
+              ],
+              "naturalAnswer": "bei Null anfangen",
+              "conciseExplanationId": "Mantap! Kamu berhasil menuntaskan Boss Review Unit 5: Negosiasi, Argumen & Idiom Mahir.",
+              "isReviewCard": true,
+              "sourceLessonTitle": "Unit 5: Negosiasi, Argumen & Idiom Mahir"
+            }
+          ],
+          "isBossReview": true
+        }
+      ]
+    }
+  ]
+}

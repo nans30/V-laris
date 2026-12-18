@@ -26,9 +26,11 @@ interface LearningPathProps {
 }
 
 const LEVEL_SHORT_LABEL: Record<CefrLevel, string> = {
-  'A1.1': 'Fondasi',
-  'A1.2': 'Kafe & Kota',
-  A2: 'Rencana'
+  'A1.1': 'Rookie',
+  'A1.2': 'Explorer',
+  A2: 'Traveler',
+  B1: 'Trailblazer',
+  B2: 'Vanguard'
 };
 
 export function LearningPath({
@@ -175,7 +177,7 @@ export function LearningPath({
               }}
             >
               <span>
-                {LEVEL_SHORT_LABEL[activeUnit.level]} - {activeUnit.level}
+                {activeUnit.section?.title ?? LEVEL_SHORT_LABEL[activeUnit.level]} - {activeUnit.level}
               </span>
               <ChevronDownIcon size={19} />
             </button>
@@ -200,7 +202,7 @@ export function LearningPath({
                       }}
                     >
                       <span className="figma-dropdown-badge">{unit.level}</span>
-                      <span>{LEVEL_SHORT_LABEL[unit.level]}</span>
+                      <span>{unit.section?.title ?? LEVEL_SHORT_LABEL[unit.level]}</span>
                     </button>
                   );
                 })}
@@ -266,6 +268,9 @@ export function LearningPath({
       {/* All Chapters Stacked Vertically in Clean Connected Timeline (exact Figma Book Screen) */}
       <div className="figma-chapters-stack">
         {pack.units.map((unit, unitIdx) => {
+          const regularLessons = unit.lessons.filter((l) => !l.isBossReview);
+          const bossLesson = unit.lessons.find((l) => l.isBossReview) ?? null;
+          const bossCompleted = bossLesson ? completedSet.has(bossLesson.id) : false;
           const doneInUnit = unit.lessons.filter((l) => completedSet.has(l.id)).length;
           const cleanUnitTitle = unit.title.replace(/^Unit \d+:\s*/i, '');
 
@@ -285,7 +290,11 @@ export function LearningPath({
                   </h2>
                 </div>
                 <div className="figma-chapter-sub-row">
-                  <span>Pelajaran selesai</span>
+                  <span>
+                    {unit.section
+                      ? `${unit.section.title} (${unit.level})`
+                      : `Tingkat ${unit.level}`}
+                  </span>
                   <strong className="figma-chapter-count">
                     {doneInUnit}/{unit.lessons.length}
                   </strong>
@@ -293,7 +302,7 @@ export function LearningPath({
               </div>
 
               <div className="figma-lesson-timeline">
-                {unit.lessons.map((lesson, idx) => {
+                {regularLessons.map((lesson, idx) => {
                   const isCompleted = completedSet.has(lesson.id);
                   const isActive = lesson.id === globalNextLessonId;
                   const isFirstEver = unitIdx === 0 && idx === 0;
@@ -361,7 +370,7 @@ export function LearningPath({
                   );
                 })}
 
-                {/* End-of-Chapter Solid Blue Card (exact Figma "Test work" card) */}
+                {/* End-of-Chapter Solid Blue Card (exact Figma "Test work" card -> Unit Boss Review) */}
                 <div className="figma-timeline-item">
                   <span className="figma-connector-top is-blue" aria-hidden="true" />
                   <button
@@ -369,7 +378,9 @@ export function LearningPath({
                     className="figma-chapter-test-card"
                     onClick={() => {
                       playTapPop();
-                      if (dueReviewCount > 0) {
+                      if (bossLesson) {
+                        onStartLesson(bossLesson);
+                      } else if (dueReviewCount > 0) {
                         onOpenReview();
                       } else {
                         setGuidebookUnit(unit);
@@ -388,20 +399,25 @@ export function LearningPath({
                             className="figma-thumb-photo"
                           />
                         </div>
+                        {bossCompleted && (
+                          <span className="figma-thumb-check" aria-hidden="true">
+                            <CheckMarkIcon size={12} />
+                          </span>
+                        )}
                       </div>
                       <div className="figma-lesson-text">
                         <span className="figma-test-title">
-                          {dueReviewCount > 0 ? 'Uji Kemampuan' : 'Panduan & Uji Bab'}
+                          {bossLesson ? bossLesson.title : 'Uji Kemampuan'}
                         </span>
                         <span className="figma-test-sub">
-                          {dueReviewCount > 0
-                            ? `Uji ${dueReviewCount} ungkapan dari memori untuk mantapkan bab ini`
+                          {bossLesson
+                            ? bossLesson.topicNote
                             : 'Lihat pola inti, catatan budaya, dan frasa kunci bab ini'}
                         </span>
                       </div>
                     </div>
                     <span className="figma-test-icon-outline" aria-hidden="true">
-                      <BookmarkIcon size={19} />
+                      {bossCompleted ? <CheckMarkIcon size={19} /> : <BookmarkIcon size={19} />}
                     </span>
                   </button>
                 </div>

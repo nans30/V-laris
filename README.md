@@ -9,19 +9,22 @@ Aplikasi web belajar bahasa multi-bahasa (PWA) untuk Bahasa Inggris, Jerman, Pra
 3. **Tahap 3: Latihan Bertahap (Rendah -> Tinggi Friksi):**
    - **Cocokkan Pasangan (Match Pairs):** Permainan mencocokkan kata dan arti dengan audio instan.
    - **Latihan Dengar (Listening Drill):** Audio-first (kecepatan 1.0x dan lambat 0.68x) sebelum memilih jawaban.
-   - **Kartu Pilihan Visual 2x2 Taktil 3D:** Pilihan konteks bergambar SVG.
+   - **Kartu Pilihan Visual 2x2 Taktil:** Pilihan konteks bergambar SVG.
+   - **Isi Bagian Kosong (`fill-blank`), Temukan Kesalahan (`spot-mistake`), Cerita Mikro (`micro-story`), & Boss Review (`boss-review`):** Dilengkapi tombol petunjuk tersembunyi (*Butuh Petunjuk?*) agar Active Recall tetap terjaga.
    - **Susun Kalimat (Word Bank) & Ketik Aktif:** Dilengkapi tombol bantu diakritik (`ä ö ü ß`, `é è ê ç`, `á ñ ¿ ¡`).
    - **Sisipan Ulangan Memori (SRS):** Kata yang pernah keliru otomatis muncul kembali di sesi berikutnya dan di tab **Ulangi** dengan interval bertahap (1, 3, 7, 14, 30 hari).
 4. **Tahap 4: Latihan Bicara (Speak This Sentence):** Waveform suara animasi + Web Speech Recognition untuk menyorot kata yang cocok saat diucapkan, dilengkapi opsi lewati tanpa mikrofon.
-5. **Umpan Balik Ringkas & Panduan Unit:** Penjelasan kesalahan 1-2 kalimat beserta versi alami penutur asli, serta modal **Panduan Unit** (pola inti, catatan budaya, dan frasa kunci ber-audio) di setiap unit.
+5. **Umpan Balik Ringkas & Panduan Unit:** Penjelasan kesalahan 1-2 kalimat beserta versi alami penutur asli, serta modal **Panduan Unit** (pola inti, catatan budaya, **Jebakan Umum**, dan frasa kunci ber-audio) di setiap unit.
 
-## Cakupan Kurikulum CEFR (36 Pelajaran, 108 Ungkapan Kontekstual)
+## Cakupan Kurikulum CEFR v3 (5 Section, 20 Unit, 80 Pelajaran, 180 Ungkapan, 355 Latihan)
 
-Setiap bahasa (**Inggris**, **Jerman**, **Prancis**, **Spanyol**) tersusun dalam 3 unit bertahap dari nol sejati:
+Setiap bahasa (**Inggris**, **Jerman**, **Prancis**, **Spanyol**) tersusun dalam 5 Section CEFR bertingkat dari nol hingga menengah atas (masing-masing 3 pelajaran inti + 1 **Boss Review** sintesis di akhir bab):
 
-- **Unit 1 (`A1.1` Fondasi):** Sapaan pertama, perkenalan nama, kata sopan (permisi, tolong, terima kasih, sama-sama), kabar harian, dan asal kota.
-- **Unit 2 (`A1.2` Kafe & Kota):** Memesan kopi/roti, meminta tagihan, belanja, menanyakan harga, dan arah transportasi.
-- **Unit 3 (`A2` Rencana & Kebiasaan):** Jadwal kerja, janji temu akhir pekan, rutinitas harian, dan menyampaikan pendapat.
+- **Section 1: Rookie (`A1.1`):** Sapaan pertama, perkenalan nama, kata sopan, kabar harian, asal kota, dan Boss Review.
+- **Section 2: Explorer (`A1.2`):** Memesan kopi/roti, belanja, menanyakan harga, arah transportasi, dan Boss Review.
+- **Section 3: Traveler (`A2`):** Jadwal kerja, janji temu akhir pekan, rutinitas harian, rencana perjalanan, dan Boss Review.
+- **Section 4: Trailblazer (`B1`):** Menyampaikan opini, percakapan kasual vs formal, idiom sehari-hari, cerita pendek, dan Boss Review.
+- **Section 5: Vanguard (`B2`):** Diskusi nuansa, argumen terstruktur, ekspresi profesional/akademik, dan Boss Review.
 
 ## Menjalankan Secara Lokal
 

@@ -133,6 +133,27 @@ function deterministicShuffle<T>(items: T[], salt: number): T[] {
   return copy;
 }
 
+const OPTION_CHALLENGE_KINDS = new Set([
+  'mcq',
+  'listen',
+  'fill-blank',
+  'spot-mistake',
+  'micro-story',
+  'boss-review'
+]);
+
+const CHALLENGE_KIND_LABEL: Record<string, string> = {
+  match: 'Cocokkan Pasangan',
+  listen: 'Latihan Dengar',
+  mcq: 'Pilihan Konteks',
+  'fill-blank': 'Isi Bagian Kosong',
+  'spot-mistake': 'Temukan Kesalahan',
+  'micro-story': 'Cerita Mikro',
+  'boss-review': 'Boss Review',
+  build: 'Susun Kalimat',
+  type: 'Tulis Jawaban'
+};
+
 export function SessionRunner({
   language,
   lesson,
@@ -147,14 +168,28 @@ export function SessionRunner({
   const allVocab = useMemo(() => getAllVocabForLanguage(language), [language]);
   const allMeanings = useMemo(() => allVocab.map((v) => v.meaningId), [allVocab]);
 
-  // Scaffolded Busuu + Duolingo exercise sequence:
-  // 1) Match Pairs (low friction) -> 2) Listening Drill (audio first) ->
-  // 3) Context 2x2 MCQ -> 4) Sentence Builder -> 5) Typed Production -> 6) Injected SRS card
+  // Use v3 handcrafted scaffolded challenges directly when authored;
+  // fallback to synthetic match/listen only for legacy lessons without them.
   const initialQueue = useMemo<LessonChallenge[]>(() => {
     if (!lesson) {
       return srsQueueForSession
         .slice(0, 5)
         .map((rec) => buildSrsChallenge(rec, allMeanings));
+    }
+
+    const lessonVocabIds = new Set(lesson.newVocab.map((v) => v.id));
+    const injectedReviews = srsQueueForSession
+      .filter((rec) => !lessonVocabIds.has(rec.vocabId))
+      .slice(0, 1)
+      .map((rec) => buildSrsChallenge(rec, allMeanings));
+
+    const hasNativeScaffold =
+      lesson.isBossReview ||
+      lesson.newVocab.length === 0 ||
+      lesson.challenges.some((c) => c.kind === 'match' || c.kind === 'listen');
+
+    if (hasNativeScaffold) {
+      return [...lesson.challenges, ...injectedReviews];
     }
 
     const matchPairs = lesson.newVocab.map((v) => ({
@@ -195,19 +230,14 @@ export function SessionRunner({
       conciseExplanationId: `Kalimat yang diputar tadi adalah "${listenTarget.exampleSentence}" yang artinya "${listenTarget.exampleTranslationId}".`
     };
 
-    const lessonVocabIds = new Set(lesson.newVocab.map((v) => v.id));
-    const injectedReviews = srsQueueForSession
-      .filter((rec) => !lessonVocabIds.has(rec.vocabId))
-      .slice(0, 1)
-      .map((rec) => buildSrsChallenge(rec, allMeanings));
-
     return [matchChallenge, listenChallenge, ...lesson.challenges, ...injectedReviews];
   }, [lesson, srsQueueForSession, allMeanings]);
 
   const speakTarget = lesson?.newVocab[0] ?? null;
+  const hasIntroStage = lesson !== null && lesson.newVocab.length > 0;
 
   const [phase, setPhase] = useState<'intro' | 'input' | 'challenge' | 'speak' | 'summary'>(
-    lesson ? 'intro' : 'challenge'
+    lesson ? (hasIntroStage ? 'intro' : 'input') : 'challenge'
   );
   const [queue, setQueue] = useState<LessonChallenge[]>(initialQueue);
   const [currentIdx, setCurrentIdx] = useState(0);
@@ -242,6 +272,7 @@ export function SessionRunner({
   const [selectedMcq, setSelectedMcq] = useState<string>('');
   const [builtIndices, setBuiltIndices] = useState<number[]>([]);
   const [typedValue, setTypedValue] = useState<string>('');
+  const [hintOpen, setHintOpen] = useState(false);
   const [validationError, setValidationError] = useState<string | null>(null);
   const [feedback, setFeedback] = useState<CheckedFeedback | null>(null);
 
@@ -269,7 +300,7 @@ export function SessionRunner({
   }, [currentChallenge, currentIdx]);
 
   const hasSpeakStage = lesson !== null && speakTarget !== null;
-  const preChallengeSteps = lesson ? 2 : 0;
+  const preChallengeSteps = lesson ? (hasIntroStage ? 2 : 1) : 0;
   const totalSteps = preChallengeSteps + queue.length + (hasSpeakStage ? 1 : 0);
   const completedSteps =
     phase === 'summary'
@@ -277,7 +308,7 @@ export function SessionRunner({
       : phase === 'intro'
       ? 0
       : phase === 'input'
-      ? 1
+      ? (hasIntroStage ? 1 : 0)
       : phase === 'speak'
       ? preChallengeSteps + queue.length
       : preChallengeSteps + currentIdx + (feedback ? 1 : 0);
@@ -312,6 +343,7 @@ export function SessionRunner({
     setSelectedMcq('');
     setBuiltIndices([]);
     setTypedValue('');
+    setHintOpen(false);
     setSelectedLeftId(null);
     setSelectedRightId(null);
     setMatchedPairIds([]);
@@ -322,7 +354,7 @@ export function SessionRunner({
 
   function getSubmittedAnswer(): string {
     if (!currentChallenge) return '';
-    if (currentChallenge.kind === 'mcq' || currentChallenge.kind === 'listen') return selectedMcq;
+    if (OPTION_CHALLENGE_KINDS.has(currentChallenge.kind)) return selectedMcq;
     if (currentChallenge.kind === 'build') {
       const bank = currentChallenge.wordBank ?? [];
       return builtIndices.map((idx) => bank[idx]).join(' ');
@@ -416,7 +448,7 @@ export function SessionRunner({
     const rawAnswer = getSubmittedAnswer().trim();
     if (!rawAnswer) {
       setValidationError(
-        currentChallenge.kind === 'mcq' || currentChallenge.kind === 'listen'
+        OPTION_CHALLENGE_KINDS.has(currentChallenge.kind)
           ? 'Pilih salah satu kartu jawaban terlebih dahulu.'
           : currentChallenge.kind === 'build'
           ? 'Susun minimal satu kata ke kotak jawaban terlebih dahulu.'
@@ -889,13 +921,15 @@ export function SessionRunner({
 
             <div className="session-actions">
               <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px' }}>
-                <button
-                  type="button"
-                  className="btn-ghost"
-                  onClick={() => setPhase('intro')}
-                >
-                  Kembali ke Kartu Kata
-                </button>
+                {hasIntroStage && (
+                  <button
+                    type="button"
+                    className="btn-ghost"
+                    onClick={() => setPhase('intro')}
+                  >
+                    Kembali ke Kartu Kata
+                  </button>
+                )}
                 <button
                   type="button"
                   className="btn-secondary"
@@ -933,11 +967,9 @@ export function SessionRunner({
               <span className="passage-kicker" style={{ margin: 0 }}>
                 {currentChallenge.isReviewCard
                   ? currentChallenge.sourceLessonTitle ?? 'Ulangan Memori'
-                  : currentChallenge.kind === 'match'
-                  ? `Latihan ${currentIdx + 1} dari ${queue.length}: Cocokkan Pasangan`
-                  : currentChallenge.kind === 'listen'
-                  ? `Latihan ${currentIdx + 1} dari ${queue.length}: Latihan Dengar`
-                  : `Latihan ${currentIdx + 1} dari ${queue.length}`}
+                  : `Latihan ${currentIdx + 1} dari ${queue.length}: ${
+                      CHALLENGE_KIND_LABEL[currentChallenge.kind] ?? 'Latihan'
+                    }`}
               </span>
               {currentChallenge.isReviewCard && (
                 <span className="review-tag">
@@ -1125,6 +1157,41 @@ export function SessionRunner({
               </div>
             )}
 
+            {/* TYPE C2: FILL-BLANK / SPOT-MISTAKE / MICRO-STORY / BOSS-REVIEW OPTIONS */}
+            {(currentChallenge.kind === 'fill-blank' ||
+              currentChallenge.kind === 'spot-mistake' ||
+              currentChallenge.kind === 'micro-story' ||
+              currentChallenge.kind === 'boss-review') &&
+              currentChallenge.options && (
+                <div
+                  className="listen-options-grid"
+                  role="radiogroup"
+                  aria-label="Pilihan jawaban"
+                >
+                  {currentChallenge.options.map((opt, idx) => {
+                    const isSelected = selectedMcq === opt;
+                    return (
+                      <button
+                        key={opt}
+                        type="button"
+                        role="radio"
+                        aria-checked={isSelected}
+                        disabled={feedback !== null}
+                        className={`listen-option-btn${isSelected ? ' is-selected' : ''}`}
+                        onClick={() => {
+                          playTapPop();
+                          setSelectedMcq(opt);
+                          setValidationError(null);
+                        }}
+                      >
+                        <span className="mcq-card-index is-inline">{idx + 1}</span>
+                        <span>{opt}</span>
+                      </button>
+                    );
+                  })}
+                </div>
+              )}
+
             {/* TYPE D: SENTENCE BUILDER */}
             {currentChallenge.kind === 'build' && currentChallenge.wordBank && (
               <div style={{ display: 'flex', flexDirection: 'column', gap: '16px' }}>
@@ -1219,6 +1286,27 @@ export function SessionRunner({
               </div>
             )}
 
+            {currentChallenge.hint && !feedback && (
+              <div className="hint-toggle-wrap">
+                <button
+                  type="button"
+                  className="btn-ghost hint-toggle-btn"
+                  aria-expanded={hintOpen}
+                  onClick={() => {
+                    playTapPop();
+                    setHintOpen((v) => !v);
+                  }}
+                >
+                  {hintOpen ? 'Sembunyikan Petunjuk' : 'Butuh Petunjuk?'}
+                </button>
+                {hintOpen && (
+                  <p className="hint-box" role="note">
+                    <strong>Petunjuk:</strong> {currentChallenge.hint}
+                  </p>
+                )}
+              </div>
+            )}
+
             {validationError && (
               <p className="field-error" role="alert">
                 {validationError}
@@ -1302,9 +1390,7 @@ export function SessionRunner({
                     className={`figma-sheet-cta${feedback.isCorrect ? ' is-success' : ' is-danger'}`}
                     onClick={handleContinueAfterFeedback}
                   >
-                    {currentChallenge.kind === 'match'
-                      ? 'Lanjut ke Latihan Dengar'
-                      : currentIdx + 1 < queue.length
+                    {currentIdx + 1 < queue.length
                       ? 'Lanjutkan'
                       : hasSpeakStage
                       ? 'Lanjut ke Latihan Bicara'
@@ -1482,7 +1568,9 @@ export function SessionRunner({
               </h1>
               <p className="page-subtitle" style={{ marginInline: 'auto' }}>
                 {lesson
-                  ? `${lesson.newVocab.length} ungkapan baru sudah masuk ke Kamus Kontekstual ${pack.nameId}.`
+                  ? lesson.newVocab.length > 0
+                    ? `${lesson.newVocab.length} ungkapan baru sudah masuk ke Kamus Kontekstual ${pack.nameId}.`
+                    : `Ujian sintesis ${lesson.title} tuntas! Seluruh pola bab ini makin mantap di memori.`
                   : 'Jadwal pengulangan Spaced Repetition untuk ungkapan tadi sudah diperbarui.'}
               </p>
             </div>
@@ -1514,7 +1602,7 @@ export function SessionRunner({
               </div>
             </div>
 
-            {lesson && (
+            {lesson && lesson.newVocab.length > 0 && (
               <div style={{ width: '100%' }}>
                 <h2 style={{ fontSize: '0.96rem', margin: '0 0 10px' }}>
                   Ringkasan Ungkapan Kontekstual

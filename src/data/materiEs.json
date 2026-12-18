@@ -1,0 +1,3114 @@
+{
+  "code": "es",
+  "nameId": "Bahasa Spanyol",
+  "nativeName": "Español",
+  "speechLocale": "es-ES",
+  "diacritics": [
+    "á",
+    "é",
+    "í",
+    "ó",
+    "ú",
+    "ñ",
+    "¿",
+    "¡"
+  ],
+  "tagline": "Dari ¡Hola! pertama hingga diskusi tajam dan negosiasi berbahasa Spanyol.",
+  "units": [
+    {
+      "id": "es-u0",
+      "language": "es",
+      "level": "A1.1",
+      "section": {
+        "id": "rookie",
+        "order": 1,
+        "title": "Section 1: Rookie",
+        "subtitleId": "Fondasi pemula: sapaan, perkenalan, dan kata sopan sehari-hari.",
+        "cefrRange": "A1 Awal"
+      },
+      "order": 1,
+      "title": "Unit 1: ¡Hola!, Nama & Kata Sopan",
+      "description": "Langkah pertama bahasa Spanyol: menyapa hangat, menyebut nama, terima kasih, dan kabar.",
+      "guidebook": {
+        "grammarFocus": "Huruf 'h' selalu bisu ('Hola' = o-la). Subjek 'yo' sering dihilangkan karena akhiran kata kerja sudah jelas.",
+        "culturalNote": "Gunakan tanda ¿ dan ¡ di awal kalimat tanya/seru.",
+        "commonTraps": [
+          {
+            "wrong": "Mucho gracias.",
+            "right": "Muchas gracias.",
+            "noteId": "'Gracias' berbentuk jamak feminin, jadi wajib pakai 'Muchas'."
+          }
+        ],
+        "keyPhrases": [
+          {
+            "phrase": "¡Hola! Me llamo...",
+            "meaningId": "Halo! Nama saya..."
+          },
+          {
+            "phrase": "Muchas gracias / De nada",
+            "meaningId": "Terima kasih banyak / Sama-sama"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "id": "es-u0-l1",
+          "unitId": "es-u0",
+          "language": "es",
+          "order": 1,
+          "title": "¡Hola! & Me llamo...",
+          "topicNote": "Menyapa dan menyebut nama",
+          "culturalTip": "Huruf 'll' dibaca seperti 'y' lembut ('me ya-mo').",
+          "estimatedMinutes": 4,
+          "xpReward": 40,
+          "passageTitle": "Sapaan pertama di kelas",
+          "passageType": "dialog",
+          "lines": [
+            {
+              "speaker": "Lucía",
+              "text": "¡Hola! Me llamo Lucía.",
+              "translationId": "Halo! Nama saya Lucía.",
+              "highlightTerms": [
+                "Me llamo"
+              ]
+            },
+            {
+              "speaker": "Dito",
+              "text": "¡Buenos días! Soy Dito. Mucho gusto.",
+              "translationId": "Selamat pagi! Saya Dito. Senang berkenalan.",
+              "highlightTerms": [
+                "Buenos días",
+                "Mucho gusto"
+              ]
+            }
+          ],
+          "newVocab": [
+            {
+              "id": "es-v-me-llamo",
+              "language": "es",
+              "term": "Me llamo",
+              "pronunciation": "me ya-mo",
+              "contextClue": "Cara paling umum menyebut nama.",
+              "meaningId": "Nama saya",
+              "exampleSentence": "Hola, me llamo Mateo.",
+              "exampleTranslationId": "Halo, nama saya Mateo.",
+              "unitId": "es-u0",
+              "lessonId": "es-u0-l1"
+            },
+            {
+              "id": "es-v-buenos-dias",
+              "language": "es",
+              "term": "Buenos días",
+              "pronunciation": "bwe-nos di-as",
+              "contextClue": "Sapaan pagi yang hangat.",
+              "meaningId": "Selamat pagi",
+              "exampleSentence": "¡Buenos días a todos!",
+              "exampleTranslationId": "Selamat pagi semuanya!",
+              "unitId": "es-u0",
+              "lessonId": "es-u0-l1"
+            },
+            {
+              "id": "es-v-mucho-gusto",
+              "language": "es",
+              "term": "Mucho gusto",
+              "pronunciation": "mu-cho gus-to",
+              "contextClue": "Ucapan saat pertama berkenalan.",
+              "meaningId": "Senang berkenalan",
+              "exampleSentence": "Hola Sofía, mucho gusto.",
+              "exampleTranslationId": "Halo Sofía, senang berkenalan.",
+              "unitId": "es-u0",
+              "lessonId": "es-u0-l1"
+            }
+          ],
+          "challenges": [
+            {
+              "id": "es-u0-l1-c1",
+              "kind": "mcq",
+              "promptId": "Apa arti ungkapan \"Me llamo\" dalam konteks dialog/teks?",
+              "contextSnippet": "Hola, me llamo Mateo.",
+              "hint": "Cara paling umum menyebut nama.",
+              "targetVocabId": "es-v-me-llamo",
+              "options": [
+                "Nama saya",
+                "Tagihannya, tolong",
+                "Pulang-pergi",
+                "Saya setuju"
+              ],
+              "acceptedAnswers": [
+                "Nama saya"
+              ],
+              "naturalAnswer": "Nama saya",
+              "conciseExplanationId": "\"Me llamo\" berarti \"Nama saya\". Contoh: Hola, me llamo Mateo. (Halo, nama saya Mateo.)"
+            },
+            {
+              "id": "es-u0-l1-c2",
+              "kind": "match",
+              "promptId": "Pasangkan ungkapan dengan artinya yang tepat.",
+              "targetVocabId": "es-v-buenos-dias",
+              "matchPairs": [
+                {
+                  "id": "p1",
+                  "left": "Me llamo",
+                  "right": "Nama saya"
+                },
+                {
+                  "id": "p2",
+                  "left": "Buenos días",
+                  "right": "Selamat pagi"
+                },
+                {
+                  "id": "p3",
+                  "left": "Mucho gusto",
+                  "right": "Senang berkenalan"
+                }
+              ],
+              "acceptedAnswers": [
+                "Me llamo=Nama saya;Buenos días=Selamat pagi;Mucho gusto=Senang berkenalan"
+              ],
+              "naturalAnswer": "Semua pasangan cocok",
+              "conciseExplanationId": "Tiga kosakata inti ini sering dipakai bersamaan dalam percakapan nyata."
+            },
+            {
+              "id": "es-u0-l1-c3",
+              "kind": "fill-blank",
+              "promptId": "Pilih frasa yang tepat untuk melengkapi kalimat: \"Selamat pagi semuanya!\"",
+              "contextSnippet": "¡_____ a todos!",
+              "targetVocabId": "es-v-buenos-dias",
+              "options": [
+                "Buenos días",
+                "Me llamo",
+                "Mucho gusto"
+              ],
+              "acceptedAnswers": [
+                "Buenos días"
+              ],
+              "naturalAnswer": "Buenos días",
+              "conciseExplanationId": "Frasa yang pas adalah \"Buenos días\" (Selamat pagi)."
+            },
+            {
+              "id": "es-u0-l1-c4",
+              "kind": "listen",
+              "promptId": "Dengarkan audio lalu pilih arti kalimat yang paling sesuai.",
+              "audioText": "¡Hola! Me llamo Lucía.",
+              "targetVocabId": "es-v-mucho-gusto",
+              "options": [
+                "Halo! Nama saya Lucía.",
+                "Tagihannya, tolong",
+                "Pulang-pergi"
+              ],
+              "acceptedAnswers": [
+                "Halo! Nama saya Lucía."
+              ],
+              "naturalAnswer": "Halo! Nama saya Lucía.",
+              "conciseExplanationId": "Teks audio: \"¡Hola! Me llamo Lucía.\" -> Halo! Nama saya Lucía."
+            },
+            {
+              "id": "es-u0-l1-c5",
+              "kind": "type",
+              "promptId": "Ketik ungkapan untuk \"Senang berkenalan\".",
+              "contextSnippet": "_____",
+              "hint": "Pelafalan: mu-cho gus-to",
+              "targetVocabId": "es-v-mucho-gusto",
+              "acceptedAnswers": [
+                "Mucho gusto",
+                "mucho gusto"
+              ],
+              "naturalAnswer": "Mucho gusto",
+              "conciseExplanationId": "Bagus! \"Mucho gusto\" dibaca \"mu-cho gus-to\"."
+            }
+          ]
+        },
+        {
+          "id": "es-u0-l2",
+          "unitId": "es-u0",
+          "language": "es",
+          "order": 2,
+          "title": "Gracias, Por favor & Perdón",
+          "topicNote": "Kata sopan wajib",
+          "culturalTip": "'Perdón' atau 'Disculpa' sangat sopan sebelum bertanya.",
+          "estimatedMinutes": 4,
+          "xpReward": 40,
+          "passageTitle": "Di pintu masuk stasiun",
+          "passageType": "dialog",
+          "lines": [
+            {
+              "speaker": "Tari",
+              "text": "Perdón, ¿dónde está la salida? ¡Muchas gracias!",
+              "translationId": "Permisi, di mana pintu keluar? Terima kasih banyak!",
+              "highlightTerms": [
+                "Perdón",
+                "Muchas gracias"
+              ]
+            },
+            {
+              "speaker": "Petugas",
+              "text": "Aquí a la derecha. De nada.",
+              "translationId": "Di sini ke kanan. Sama-sama.",
+              "highlightTerms": [
+                "De nada"
+              ]
+            }
+          ],
+          "newVocab": [
+            {
+              "id": "es-v-perdon",
+              "language": "es",
+              "term": "Perdón",
+              "pronunciation": "per-don",
+              "contextClue": "Pembuka sopan sebelum bertanya.",
+              "meaningId": "Permisi / maaf",
+              "exampleSentence": "Perdón, ¿puedo pasar?",
+              "exampleTranslationId": "Permisi, boleh saya lewat?",
+              "unitId": "es-u0",
+              "lessonId": "es-u0-l2"
+            },
+            {
+              "id": "es-v-muchas-gracias",
+              "language": "es",
+              "term": "Muchas gracias",
+              "pronunciation": "mu-chas gra-syas",
+              "contextClue": "Ucapan terima kasih hangat.",
+              "meaningId": "Terima kasih banyak",
+              "exampleSentence": "Muchas gracias por tu ayuda.",
+              "exampleTranslationId": "Terima kasih banyak atas bantuanmu.",
+              "unitId": "es-u0",
+              "lessonId": "es-u0-l2"
+            },
+            {
+              "id": "es-v-de-nada",
+              "language": "es",
+              "term": "De nada",
+              "pronunciation": "de na-da",
+              "contextClue": "Balasan standar terima kasih.",
+              "meaningId": "Sama-sama",
+              "exampleSentence": "¡Gracias! De nada, amigo.",
+              "exampleTranslationId": "Terima kasih! Sama-sama, kawan.",
+              "unitId": "es-u0",
+              "lessonId": "es-u0-l2"
+            }
+          ],
+          "challenges": [
+            {
+              "id": "es-u0-l2-c1",
+              "kind": "mcq",
+              "promptId": "Apa arti ungkapan \"Perdón\" dalam konteks dialog/teks?",
+              "contextSnippet": "Perdón, ¿puedo pasar?",
+              "hint": "Pembuka sopan sebelum bertanya.",
+              "targetVocabId": "es-v-perdon",
+              "options": [
+                "Permisi / maaf",
+                "Jalan-jalan santai",
+                "Menurut saya",
+                "Sebentar lagi"
+              ],
+              "acceptedAnswers": [
+                "Permisi / maaf"
+              ],
+              "naturalAnswer": "Permisi / maaf",
+              "conciseExplanationId": "\"Perdón\" berarti \"Permisi / maaf\". Contoh: Perdón, ¿puedo pasar? (Permisi, boleh saya lewat?)"
+            },
+            {
+              "id": "es-u0-l2-c2",
+              "kind": "match",
+              "promptId": "Pasangkan ungkapan dengan artinya yang tepat.",
+              "targetVocabId": "es-v-muchas-gracias",
+              "matchPairs": [
+                {
+                  "id": "p1",
+                  "left": "Perdón",
+                  "right": "Permisi / maaf"
+                },
+                {
+                  "id": "p2",
+                  "left": "Muchas gracias",
+                  "right": "Terima kasih banyak"
+                },
+                {
+                  "id": "p3",
+                  "left": "De nada",
+                  "right": "Sama-sama"
+                }
+              ],
+              "acceptedAnswers": [
+                "Perdón=Permisi / maaf;Muchas gracias=Terima kasih banyak;De nada=Sama-sama"
+              ],
+              "naturalAnswer": "Semua pasangan cocok",
+              "conciseExplanationId": "Tiga kosakata inti ini sering dipakai bersamaan dalam percakapan nyata."
+            },
+            {
+              "id": "es-u0-l2-c3",
+              "kind": "fill-blank",
+              "promptId": "Pilih frasa yang tepat untuk melengkapi kalimat: \"Terima kasih banyak atas bantuanmu.\"",
+              "contextSnippet": "_____ por tu ayuda.",
+              "targetVocabId": "es-v-muchas-gracias",
+              "options": [
+                "Muchas gracias",
+                "Perdón",
+                "De nada"
+              ],
+              "acceptedAnswers": [
+                "Muchas gracias"
+              ],
+              "naturalAnswer": "Muchas gracias",
+              "conciseExplanationId": "Frasa yang pas adalah \"Muchas gracias\" (Terima kasih banyak)."
+            },
+            {
+              "id": "es-u0-l2-c4",
+              "kind": "listen",
+              "promptId": "Dengarkan audio lalu pilih arti kalimat yang paling sesuai.",
+              "audioText": "Perdón, ¿dónde está la salida? ¡Muchas gracias!",
+              "targetVocabId": "es-v-de-nada",
+              "options": [
+                "Permisi, di mana pintu keluar? Terima kasih banyak!",
+                "Jalan-jalan santai",
+                "Menurut saya"
+              ],
+              "acceptedAnswers": [
+                "Permisi, di mana pintu keluar? Terima kasih banyak!"
+              ],
+              "naturalAnswer": "Permisi, di mana pintu keluar? Terima kasih banyak!",
+              "conciseExplanationId": "Teks audio: \"Perdón, ¿dónde está la salida? ¡Muchas gracias!\" -> Permisi, di mana pintu keluar? Terima kasih banyak!"
+            },
+            {
+              "id": "es-u0-l2-c5",
+              "kind": "type",
+              "promptId": "Ketik ungkapan untuk \"Sama-sama\".",
+              "contextSnippet": "¡Gracias! _____, amigo.",
+              "hint": "Pelafalan: de na-da",
+              "targetVocabId": "es-v-de-nada",
+              "acceptedAnswers": [
+                "De nada",
+                "de nada"
+              ],
+              "naturalAnswer": "De nada",
+              "conciseExplanationId": "Bagus! \"De nada\" dibaca \"de na-da\"."
+            }
+          ]
+        },
+        {
+          "id": "es-u0-l3",
+          "unitId": "es-u0",
+          "language": "es",
+          "order": 3,
+          "title": "¿Qué tal? & Kabar Harian",
+          "topicNote": "Menanyakan kabar dan berpamitan",
+          "culturalTip": "'¿Qué tal?' sangat umum dipakai sehari-hari.",
+          "estimatedMinutes": 4,
+          "xpReward": 40,
+          "passageTitle": "Berpapasan dengan tetangga",
+          "passageType": "dialog",
+          "lines": [
+            {
+              "speaker": "Sofía",
+              "text": "¡Hola! ¿Qué tal todo por aquí?",
+              "translationId": "Halo! Apa kabar semuanya di sini?",
+              "highlightTerms": [
+                "¿Qué tal"
+              ]
+            },
+            {
+              "speaker": "Dimas",
+              "text": "Muy bien, un poco ocupado. ¡Nos vemos luego!",
+              "translationId": "Sangat baik, agak sibuk. Sampai ketemu nanti!",
+              "highlightTerms": [
+                "Un poco",
+                "Nos vemos luego"
+              ]
+            }
+          ],
+          "newVocab": [
+            {
+              "id": "es-v-que-tal",
+              "language": "es",
+              "term": "¿Qué tal",
+              "pronunciation": "ke tal",
+              "contextClue": "Sapaan cepat menanyakan kabar.",
+              "meaningId": "Apa kabar?",
+              "exampleSentence": "Hola Luis, ¿qué tal tu semana?",
+              "exampleTranslationId": "Halo Luis, bagaimana minggumu?",
+              "unitId": "es-u0",
+              "lessonId": "es-u0-l3"
+            },
+            {
+              "id": "es-v-un-poco",
+              "language": "es",
+              "term": "Un poco",
+              "pronunciation": "un po-ko",
+              "contextClue": "Memperhalus kata sifat.",
+              "meaningId": "Sedikit / agak",
+              "exampleSentence": "Hoy hace un poco de frío.",
+              "exampleTranslationId": "Hari ini agak dingin.",
+              "unitId": "es-u0",
+              "lessonId": "es-u0-l3"
+            },
+            {
+              "id": "es-v-nos-vemos",
+              "language": "es",
+              "term": "Nos vemos luego",
+              "pronunciation": "nos be-mos lwe-go",
+              "contextClue": "Ucapan perpisahan hangat.",
+              "meaningId": "Sampai ketemu nanti",
+              "exampleSentence": "Gracias por venir, ¡nos vemos luego!",
+              "exampleTranslationId": "Terima kasih sudah datang, sampai ketemu nanti!",
+              "unitId": "es-u0",
+              "lessonId": "es-u0-l3"
+            }
+          ],
+          "challenges": [
+            {
+              "id": "es-u0-l3-c1",
+              "kind": "mcq",
+              "promptId": "Apa arti ungkapan \"¿Qué tal\" dalam konteks dialog/teks?",
+              "contextSnippet": "Hola Luis, ¿qué tal tu semana?",
+              "hint": "Sapaan cepat menanyakan kabar.",
+              "targetVocabId": "es-v-que-tal",
+              "options": [
+                "Apa kabar?",
+                "Satu kopi susu",
+                "Memakan waktu",
+                "Meskipun"
+              ],
+              "acceptedAnswers": [
+                "Apa kabar?"
+              ],
+              "naturalAnswer": "Apa kabar?",
+              "conciseExplanationId": "\"¿Qué tal\" berarti \"Apa kabar?\". Contoh: Hola Luis, ¿qué tal tu semana? (Halo Luis, bagaimana minggumu?)"
+            },
+            {
+              "id": "es-u0-l3-c2",
+              "kind": "match",
+              "promptId": "Pasangkan ungkapan dengan artinya yang tepat.",
+              "targetVocabId": "es-v-un-poco",
+              "matchPairs": [
+                {
+                  "id": "p1",
+                  "left": "¿Qué tal",
+                  "right": "Apa kabar?"
+                },
+                {
+                  "id": "p2",
+                  "left": "Un poco",
+                  "right": "Sedikit / agak"
+                },
+                {
+                  "id": "p3",
+                  "left": "Nos vemos luego",
+                  "right": "Sampai ketemu nanti"
+                }
+              ],
+              "acceptedAnswers": [
+                "¿Qué tal=Apa kabar?;Un poco=Sedikit / agak;Nos vemos luego=Sampai ketemu nanti"
+              ],
+              "naturalAnswer": "Semua pasangan cocok",
+              "conciseExplanationId": "Tiga kosakata inti ini sering dipakai bersamaan dalam percakapan nyata."
+            },
+            {
+              "id": "es-u0-l3-c3",
+              "kind": "fill-blank",
+              "promptId": "Pilih frasa yang tepat untuk melengkapi kalimat: \"Hari ini agak dingin.\"",
+              "contextSnippet": "_____ (Sedikit / agak)",
+              "targetVocabId": "es-v-un-poco",
+              "options": [
+                "Un poco",
+                "¿Qué tal",
+                "Nos vemos luego"
+              ],
+              "acceptedAnswers": [
+                "Un poco"
+              ],
+              "naturalAnswer": "Un poco",
+              "conciseExplanationId": "Frasa yang pas adalah \"Un poco\" (Sedikit / agak)."
+            },
+            {
+              "id": "es-u0-l3-c4",
+              "kind": "listen",
+              "promptId": "Dengarkan audio lalu pilih arti kalimat yang paling sesuai.",
+              "audioText": "¡Hola! ¿Qué tal todo por aquí?",
+              "targetVocabId": "es-v-nos-vemos",
+              "options": [
+                "Halo! Apa kabar semuanya di sini?",
+                "Satu kopi susu",
+                "Memakan waktu"
+              ],
+              "acceptedAnswers": [
+                "Halo! Apa kabar semuanya di sini?"
+              ],
+              "naturalAnswer": "Halo! Apa kabar semuanya di sini?",
+              "conciseExplanationId": "Teks audio: \"¡Hola! ¿Qué tal todo por aquí?\" -> Halo! Apa kabar semuanya di sini?"
+            },
+            {
+              "id": "es-u0-l3-c5",
+              "kind": "type",
+              "promptId": "Ketik ungkapan untuk \"Sampai ketemu nanti\".",
+              "contextSnippet": "_____",
+              "hint": "Pelafalan: nos be-mos lwe-go",
+              "targetVocabId": "es-v-nos-vemos",
+              "acceptedAnswers": [
+                "Nos vemos luego",
+                "nos vemos luego"
+              ],
+              "naturalAnswer": "Nos vemos luego",
+              "conciseExplanationId": "Bagus! \"Nos vemos luego\" dibaca \"nos be-mos lwe-go\"."
+            }
+          ]
+        },
+        {
+          "id": "es-u0-l4",
+          "unitId": "es-u0",
+          "language": "es",
+          "order": 4,
+          "title": "Boss Review: Unit 1: ¡Hola!, Nama & Kata Sopan",
+          "topicNote": "Ujian gabungan seluruh frasa inti pada unit ini",
+          "culturalTip": "Selesaikan Boss Review untuk mengunci ingatan jangka panjang!",
+          "estimatedMinutes": 5,
+          "xpReward": 90,
+          "passageTitle": "Simulasi Nyata: Unit 1: ¡Hola!, Nama & Kata Sopan",
+          "passageType": "dialog",
+          "lines": [
+            {
+              "speaker": "Lucía",
+              "text": "¡Hola! ¿Qué tal? Me llamo Lucía. ¡Mucho gusto!",
+              "translationId": "Halo! Apa kabar? Nama saya Lucía. Senang berkenalan!",
+              "highlightTerms": [
+                "¿Qué tal",
+                "Me llamo",
+                "Mucho gusto"
+              ]
+            },
+            {
+              "speaker": "Dito",
+              "text": "Muchas gracias, Lucía. ¡Nos vemos luego!",
+              "translationId": "Terima kasih banyak, Lucía. Sampai ketemu nanti!",
+              "highlightTerms": [
+                "Muchas gracias",
+                "Nos vemos luego"
+              ]
+            }
+          ],
+          "newVocab": [],
+          "challenges": [
+            {
+              "id": "es-u0-l4-c1",
+              "kind": "boss-review",
+              "promptId": "Dalam situasi nyata, ungkapan mana yang berarti \"Nama saya\"?",
+              "targetVocabId": "es-v-me-llamo",
+              "options": [
+                "Me llamo",
+                "Mucho gracias, soy ocupado.",
+                "De nada, me llamo."
+              ],
+              "acceptedAnswers": [
+                "Me llamo"
+              ],
+              "naturalAnswer": "Me llamo",
+              "conciseExplanationId": "Tepat! \"Me llamo\" adalah pilihan paling alami.",
+              "isReviewCard": true,
+              "sourceLessonTitle": "Unit 1: ¡Hola!, Nama & Kata Sopan"
+            },
+            {
+              "id": "es-u0-l4-c2",
+              "kind": "spot-mistake",
+              "promptId": "Pilih kalimat yang paling tepat dan alami untuk: \"Permisi, boleh saya lewat?\"",
+              "targetVocabId": "es-v-perdon",
+              "options": [
+                "Perdón, ¿puedo pasar?",
+                "Mucho gracias, soy ocupado.",
+                "De nada, me llamo."
+              ],
+              "acceptedAnswers": [
+                "Perdón, ¿puedo pasar?"
+              ],
+              "naturalAnswer": "Perdón, ¿puedo pasar?",
+              "conciseExplanationId": "Perhatikan penggunaan \"Perdón\" dalam kalimat tersebut.",
+              "isReviewCard": true,
+              "sourceLessonTitle": "Unit 1: ¡Hola!, Nama & Kata Sopan"
+            },
+            {
+              "id": "es-u0-l4-c3",
+              "kind": "type",
+              "promptId": "Ketik ungkapan target untuk: \"Apa kabar?\"",
+              "contextSnippet": "_____ (Apa kabar?)",
+              "targetVocabId": "es-v-que-tal",
+              "acceptedAnswers": [
+                "¿Qué tal",
+                "¿qué tal"
+              ],
+              "naturalAnswer": "¿Qué tal",
+              "conciseExplanationId": "Mantap! Kamu berhasil menuntaskan Boss Review Unit 1: ¡Hola!, Nama & Kata Sopan.",
+              "isReviewCard": true,
+              "sourceLessonTitle": "Unit 1: ¡Hola!, Nama & Kata Sopan"
+            }
+          ],
+          "isBossReview": true
+        }
+      ]
+    },
+    {
+      "id": "es-u1",
+      "language": "es",
+      "level": "A1.2",
+      "section": {
+        "id": "explorer",
+        "order": 2,
+        "title": "Section 2: Explorer",
+        "subtitleId": "Bertahan di situasi nyata: kafe, transaksi, dan petunjuk jalan.",
+        "cefrRange": "A1+"
+      },
+      "order": 2,
+      "title": "Unit 2: Kafe Madrid & Restoran",
+      "description": "Memesan sarapan khas Spanyol, meminta tagihan sopan, dan membeli tiket kereta.",
+      "guidebook": {
+        "grammarFocus": "Di Spanyol, '¿Me pones...?' terdengar sangat alami di kafe. 'La cuenta, por favor' untuk meminta tagihan.",
+        "culturalNote": "Pelayan Spanyol tidak akan membawa tagihan sebelum kamu memintanya.",
+        "commonTraps": [
+          {
+            "wrong": "Estoy rico (salah arti untuk manusia).",
+            "right": "Esta comida está muy rica.",
+            "noteId": "'Rico' dengan 'estar' berarti enak (makanan), sedangkan dengan 'ser' berarti kaya."
+          }
+        ],
+        "keyPhrases": [
+          {
+            "phrase": "¿Me pones un café con leche?",
+            "meaningId": "Tolong satu kopi susu, ya?"
+          },
+          {
+            "phrase": "La cuenta, por favor",
+            "meaningId": "Tagihannya, tolong"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "id": "es-u1-l1",
+          "unitId": "es-u1",
+          "language": "es",
+          "order": 1,
+          "title": "Sarapan di Kafe Madrid",
+          "topicNote": "Memesan dengan 'Me pones...'",
+          "culturalTip": "Sarapan klasik: 'café con leche' dan 'tostada'.",
+          "estimatedMinutes": 4,
+          "xpReward": 50,
+          "passageTitle": "Duduk di teras kafe",
+          "passageType": "dialog",
+          "lines": [
+            {
+              "speaker": "Arif",
+              "text": "Hola, ¿me pones un café con leche, por favor?",
+              "translationId": "Halo, tolong buatkan satu kopi susu, ya?",
+              "highlightTerms": [
+                "me pones"
+              ]
+            },
+            {
+              "speaker": "Camarero",
+              "text": "Claro, enseguida te lo traigo.",
+              "translationId": "Tentu, sebentar lagi saya bawakan.",
+              "highlightTerms": [
+                "enseguida"
+              ]
+            }
+          ],
+          "newVocab": [
+            {
+              "id": "es-v-me-pones",
+              "language": "es",
+              "term": "me pones",
+              "pronunciation": "me po-nes",
+              "contextClue": "Ungkapan santai memesan di kafe.",
+              "meaningId": "tolong buatkan/berikan saya",
+              "exampleSentence": "¿Me pones un vaso de agua, por favor?",
+              "exampleTranslationId": "Tolong berikan saya segelas air, ya?",
+              "unitId": "es-u1",
+              "lessonId": "es-u1-l1"
+            },
+            {
+              "id": "es-v-que-te-pongo",
+              "language": "es",
+              "term": "¿Qué te pongo",
+              "pronunciation": "ke te pong-go",
+              "contextClue": "Pertanyaan pembuka pelayan.",
+              "meaningId": "Mau pesan apa?",
+              "exampleSentence": "Hola amigo, ¿qué te pongo?",
+              "exampleTranslationId": "Halo kawan, mau pesan apa?",
+              "unitId": "es-u1",
+              "lessonId": "es-u1-l1"
+            },
+            {
+              "id": "es-v-enseguida",
+              "language": "es",
+              "term": "enseguida",
+              "pronunciation": "en-se-gi-da",
+              "contextClue": "Menunjukkan pelayanan cepat.",
+              "meaningId": "segera / sebentar lagi",
+              "exampleSentence": "Enseguida vuelvo con la cuenta.",
+              "exampleTranslationId": "Sebentar lagi saya kembali membawa tagihan.",
+              "unitId": "es-u1",
+              "lessonId": "es-u1-l1"
+            }
+          ],
+          "challenges": [
+            {
+              "id": "es-u1-l1-c1",
+              "kind": "mcq",
+              "promptId": "Apa arti ungkapan \"me pones\" dalam konteks dialog/teks?",
+              "contextSnippet": "¿Me pones un vaso de agua, por favor?",
+              "hint": "Ungkapan santai memesan di kafe.",
+              "targetVocabId": "es-v-me-pones",
+              "options": [
+                "tolong buatkan/berikan saya",
+                "Pada awalnya",
+                "Sampai jumpa",
+                "Kita janjian"
+              ],
+              "acceptedAnswers": [
+                "tolong buatkan/berikan saya"
+              ],
+              "naturalAnswer": "tolong buatkan/berikan saya",
+              "conciseExplanationId": "\"me pones\" berarti \"tolong buatkan/berikan saya\". Contoh: ¿Me pones un vaso de agua, por favor? (Tolong berikan saya segelas air, ya?)"
+            },
+            {
+              "id": "es-u1-l1-c2",
+              "kind": "match",
+              "promptId": "Pasangkan ungkapan dengan artinya yang tepat.",
+              "targetVocabId": "es-v-que-te-pongo",
+              "matchPairs": [
+                {
+                  "id": "p1",
+                  "left": "me pones",
+                  "right": "tolong buatkan/berikan saya"
+                },
+                {
+                  "id": "p2",
+                  "left": "¿Qué te pongo",
+                  "right": "Mau pesan apa?"
+                },
+                {
+                  "id": "p3",
+                  "left": "enseguida",
+                  "right": "segera / sebentar lagi"
+                }
+              ],
+              "acceptedAnswers": [
+                "me pones=tolong buatkan/berikan saya;¿Qué te pongo=Mau pesan apa?;enseguida=segera / sebentar lagi"
+              ],
+              "naturalAnswer": "Semua pasangan cocok",
+              "conciseExplanationId": "Tiga kosakata inti ini sering dipakai bersamaan dalam percakapan nyata."
+            },
+            {
+              "id": "es-u1-l1-c3",
+              "kind": "fill-blank",
+              "promptId": "Pilih frasa yang tepat untuk melengkapi kalimat: \"Halo kawan, mau pesan apa?\"",
+              "contextSnippet": "_____ (Mau pesan apa?)",
+              "targetVocabId": "es-v-que-te-pongo",
+              "options": [
+                "¿Qué te pongo",
+                "me pones",
+                "enseguida"
+              ],
+              "acceptedAnswers": [
+                "¿Qué te pongo"
+              ],
+              "naturalAnswer": "¿Qué te pongo",
+              "conciseExplanationId": "Frasa yang pas adalah \"¿Qué te pongo\" (Mau pesan apa?)."
+            },
+            {
+              "id": "es-u1-l1-c4",
+              "kind": "listen",
+              "promptId": "Dengarkan audio lalu pilih arti kalimat yang paling sesuai.",
+              "audioText": "Hola, ¿me pones un café con leche, por favor?",
+              "targetVocabId": "es-v-enseguida",
+              "options": [
+                "Halo, tolong buatkan satu kopi susu, ya?",
+                "Pada awalnya",
+                "Sampai jumpa"
+              ],
+              "acceptedAnswers": [
+                "Halo, tolong buatkan satu kopi susu, ya?"
+              ],
+              "naturalAnswer": "Halo, tolong buatkan satu kopi susu, ya?",
+              "conciseExplanationId": "Teks audio: \"Hola, ¿me pones un café con leche, por favor?\" -> Halo, tolong buatkan satu kopi susu, ya?"
+            },
+            {
+              "id": "es-u1-l1-c5",
+              "kind": "type",
+              "promptId": "Ketik ungkapan untuk \"segera / sebentar lagi\".",
+              "contextSnippet": "_____",
+              "hint": "Pelafalan: en-se-gi-da",
+              "targetVocabId": "es-v-enseguida",
+              "acceptedAnswers": [
+                "enseguida",
+                "enseguida"
+              ],
+              "naturalAnswer": "enseguida",
+              "conciseExplanationId": "Bagus! \"enseguida\" dibaca \"en-se-gi-da\"."
+            }
+          ]
+        },
+        {
+          "id": "es-u1-l2",
+          "unitId": "es-u1",
+          "language": "es",
+          "order": 2,
+          "title": "Meminta Tagihan Makan",
+          "topicNote": "Menyelesaikan makan dengan sopan",
+          "culturalTip": "'Cuando puedas' membuat permintaan terdengar sangat ramah.",
+          "estimatedMinutes": 4,
+          "xpReward": 50,
+          "passageTitle": "Selesai makan malam",
+          "passageType": "dialog",
+          "lines": [
+            {
+              "speaker": "Tamu",
+              "text": "Disculpa, ¿nos traes la cuenta cuando puedas?",
+              "translationId": "Permisi, boleh bawakan tagihan saat kamu sempat?",
+              "highlightTerms": [
+                "la cuenta",
+                "cuando puedas"
+              ]
+            },
+            {
+              "speaker": "Pelayan",
+              "text": "Sí, claro. ¿Estaba todo rico?",
+              "translationId": "Ya, tentu. Apakah semuanya enak?",
+              "highlightTerms": [
+                "rico"
+              ]
+            }
+          ],
+          "newVocab": [
+            {
+              "id": "es-v-la-cuenta",
+              "language": "es",
+              "term": "la cuenta",
+              "pronunciation": "la kwen-ta",
+              "contextClue": "Rincian total harga makan.",
+              "meaningId": "tagihan / bon makan",
+              "exampleSentence": "La cuenta, por favor.",
+              "exampleTranslationId": "Tagihannya, tolong.",
+              "unitId": "es-u1",
+              "lessonId": "es-u1-l2"
+            },
+            {
+              "id": "es-v-cuando-puedas",
+              "language": "es",
+              "term": "cuando puedas",
+              "pronunciation": "kwan-do pwe-das",
+              "contextClue": "Tambahan sopan agar tidak memburu-buru.",
+              "meaningId": "saat kamu sempat",
+              "exampleSentence": "Llámame cuando puedas.",
+              "exampleTranslationId": "Telepon saya saat kamu sempat.",
+              "unitId": "es-u1",
+              "lessonId": "es-u1-l2"
+            },
+            {
+              "id": "es-v-rico",
+              "language": "es",
+              "term": "rico",
+              "pronunciation": "ri-ko",
+              "contextClue": "Pujian rasa makanan.",
+              "meaningId": "enak / lezat",
+              "exampleSentence": "Esta sopa está muy rica.",
+              "exampleTranslationId": "Sup ini sangat enak.",
+              "unitId": "es-u1",
+              "lessonId": "es-u1-l2"
+            }
+          ],
+          "challenges": [
+            {
+              "id": "es-u1-l2-c1",
+              "kind": "mcq",
+              "promptId": "Apa arti ungkapan \"la cuenta\" dalam konteks dialog/teks?",
+              "contextSnippet": "La cuenta, por favor.",
+              "hint": "Rincian total harga makan.",
+              "targetVocabId": "es-v-la-cuenta",
+              "options": [
+                "tagihan / bon makan",
+                "pulang-pergi",
+                "sedikit demi sedikit",
+                "selamat pagi"
+              ],
+              "acceptedAnswers": [
+                "tagihan / bon makan"
+              ],
+              "naturalAnswer": "tagihan / bon makan",
+              "conciseExplanationId": "\"la cuenta\" berarti \"tagihan / bon makan\". Contoh: La cuenta, por favor. (Tagihannya, tolong.)"
+            },
+            {
+              "id": "es-u1-l2-c2",
+              "kind": "match",
+              "promptId": "Pasangkan ungkapan dengan artinya yang tepat.",
+              "targetVocabId": "es-v-cuando-puedas",
+              "matchPairs": [
+                {
+                  "id": "p1",
+                  "left": "la cuenta",
+                  "right": "tagihan / bon makan"
+                },
+                {
+                  "id": "p2",
+                  "left": "cuando puedas",
+                  "right": "saat kamu sempat"
+                },
+                {
+                  "id": "p3",
+                  "left": "rico",
+                  "right": "enak / lezat"
+                }
+              ],
+              "acceptedAnswers": [
+                "la cuenta=tagihan / bon makan;cuando puedas=saat kamu sempat;rico=enak / lezat"
+              ],
+              "naturalAnswer": "Semua pasangan cocok",
+              "conciseExplanationId": "Tiga kosakata inti ini sering dipakai bersamaan dalam percakapan nyata."
+            },
+            {
+              "id": "es-u1-l2-c3",
+              "kind": "fill-blank",
+              "promptId": "Pilih frasa yang tepat untuk melengkapi kalimat: \"Telepon saya saat kamu sempat.\"",
+              "contextSnippet": "Llámame _____.",
+              "targetVocabId": "es-v-cuando-puedas",
+              "options": [
+                "cuando puedas",
+                "la cuenta",
+                "rico"
+              ],
+              "acceptedAnswers": [
+                "cuando puedas"
+              ],
+              "naturalAnswer": "cuando puedas",
+              "conciseExplanationId": "Frasa yang pas adalah \"cuando puedas\" (saat kamu sempat)."
+            },
+            {
+              "id": "es-u1-l2-c4",
+              "kind": "listen",
+              "promptId": "Dengarkan audio lalu pilih arti kalimat yang paling sesuai.",
+              "audioText": "Disculpa, ¿nos traes la cuenta cuando puedas?",
+              "targetVocabId": "es-v-rico",
+              "options": [
+                "Permisi, boleh bawakan tagihan saat kamu sempat?",
+                "pulang-pergi",
+                "sedikit demi sedikit"
+              ],
+              "acceptedAnswers": [
+                "Permisi, boleh bawakan tagihan saat kamu sempat?"
+              ],
+              "naturalAnswer": "Permisi, boleh bawakan tagihan saat kamu sempat?",
+              "conciseExplanationId": "Teks audio: \"Disculpa, ¿nos traes la cuenta cuando puedas?\" -> Permisi, boleh bawakan tagihan saat kamu sempat?"
+            },
+            {
+              "id": "es-u1-l2-c5",
+              "kind": "type",
+              "promptId": "Ketik ungkapan untuk \"enak / lezat\".",
+              "contextSnippet": "_____",
+              "hint": "Pelafalan: ri-ko",
+              "targetVocabId": "es-v-rico",
+              "acceptedAnswers": [
+                "rico",
+                "rico"
+              ],
+              "naturalAnswer": "rico",
+              "conciseExplanationId": "Bagus! \"rico\" dibaca \"ri-ko\"."
+            }
+          ]
+        },
+        {
+          "id": "es-u1-l3",
+          "unitId": "es-u1",
+          "language": "es",
+          "order": 3,
+          "title": "Membeli Tiket Kereta",
+          "topicNote": "Tiket pulang-pergi dan durasi",
+          "culturalTip": "Spanyol memakai 'billete', Amerika Latin sering memakai 'boleto'.",
+          "estimatedMinutes": 4,
+          "xpReward": 50,
+          "passageTitle": "Di stasiun Atocha",
+          "passageType": "dialog",
+          "lines": [
+            {
+              "speaker": "Penumpang",
+              "text": "Quiero un billete de ida y vuelta a Toledo.",
+              "translationId": "Saya ingin satu tiket pulang-pergi ke Toledo.",
+              "highlightTerms": [
+                "ida y vuelta"
+              ]
+            },
+            {
+              "speaker": "Petugas",
+              "text": "Tarda treinta minutos. Perfecto, me viene genial.",
+              "translationId": "Memakan waktu 30 menit. Pas sekali buat saya.",
+              "highlightTerms": [
+                "Tarda",
+                "me viene genial"
+              ]
+            }
+          ],
+          "newVocab": [
+            {
+              "id": "es-v-ida-vuelta",
+              "language": "es",
+              "term": "ida y vuelta",
+              "pronunciation": "i-da i bwel-ta",
+              "contextClue": "Tiket berangkat dan kembali.",
+              "meaningId": "pulang-pergi",
+              "exampleSentence": "Un billete de ida y vuelta, por favor.",
+              "exampleTranslationId": "Satu tiket pulang-pergi, tolong.",
+              "unitId": "es-u1",
+              "lessonId": "es-u1-l3"
+            },
+            {
+              "id": "es-v-tarda",
+              "language": "es",
+              "term": "tarda",
+              "pronunciation": "tar-da",
+              "contextClue": "Menyebut lama perjalanan.",
+              "meaningId": "memakan waktu",
+              "exampleSentence": "El autobús tarda quince minutos.",
+              "exampleTranslationId": "Busnya memakan waktu lima belas menit.",
+              "unitId": "es-u1",
+              "lessonId": "es-u1-l3"
+            },
+            {
+              "id": "es-v-viene-genial",
+              "language": "es",
+              "term": "me viene genial",
+              "pronunciation": "me bye-ne khe-nyal",
+              "contextClue": "Menyetujui jadwal yang pas.",
+              "meaningId": "pas sekali buat saya",
+              "exampleSentence": "Quedar el sábado me viene genial.",
+              "exampleTranslationId": "Ketemuan Sabtu pas sekali buat saya.",
+              "unitId": "es-u1",
+              "lessonId": "es-u1-l3"
+            }
+          ],
+          "challenges": [
+            {
+              "id": "es-u1-l3-c1",
+              "kind": "mcq",
+              "promptId": "Apa arti ungkapan \"ida y vuelta\" dalam konteks dialog/teks?",
+              "contextSnippet": "Un billete de ida y vuelta, por favor.",
+              "hint": "Tiket berangkat dan kembali.",
+              "targetVocabId": "es-v-ida-vuelta",
+              "options": [
+                "pulang-pergi",
+                "sama-sama",
+                "agak sibuk",
+                "namun"
+              ],
+              "acceptedAnswers": [
+                "pulang-pergi"
+              ],
+              "naturalAnswer": "pulang-pergi",
+              "conciseExplanationId": "\"ida y vuelta\" berarti \"pulang-pergi\". Contoh: Un billete de ida y vuelta, por favor. (Satu tiket pulang-pergi, tolong.)"
+            },
+            {
+              "id": "es-u1-l3-c2",
+              "kind": "match",
+              "promptId": "Pasangkan ungkapan dengan artinya yang tepat.",
+              "targetVocabId": "es-v-tarda",
+              "matchPairs": [
+                {
+                  "id": "p1",
+                  "left": "ida y vuelta",
+                  "right": "pulang-pergi"
+                },
+                {
+                  "id": "p2",
+                  "left": "tarda",
+                  "right": "memakan waktu"
+                },
+                {
+                  "id": "p3",
+                  "left": "me viene genial",
+                  "right": "pas sekali buat saya"
+                }
+              ],
+              "acceptedAnswers": [
+                "ida y vuelta=pulang-pergi;tarda=memakan waktu;me viene genial=pas sekali buat saya"
+              ],
+              "naturalAnswer": "Semua pasangan cocok",
+              "conciseExplanationId": "Tiga kosakata inti ini sering dipakai bersamaan dalam percakapan nyata."
+            },
+            {
+              "id": "es-u1-l3-c3",
+              "kind": "fill-blank",
+              "promptId": "Pilih frasa yang tepat untuk melengkapi kalimat: \"Busnya memakan waktu lima belas menit.\"",
+              "contextSnippet": "El autobús _____ quince minutos.",
+              "targetVocabId": "es-v-tarda",
+              "options": [
+                "tarda",
+                "ida y vuelta",
+                "me viene genial"
+              ],
+              "acceptedAnswers": [
+                "tarda"
+              ],
+              "naturalAnswer": "tarda",
+              "conciseExplanationId": "Frasa yang pas adalah \"tarda\" (memakan waktu)."
+            },
+            {
+              "id": "es-u1-l3-c4",
+              "kind": "listen",
+              "promptId": "Dengarkan audio lalu pilih arti kalimat yang paling sesuai.",
+              "audioText": "Quiero un billete de ida y vuelta a Toledo.",
+              "targetVocabId": "es-v-viene-genial",
+              "options": [
+                "Saya ingin satu tiket pulang-pergi ke Toledo.",
+                "sama-sama",
+                "agak sibuk"
+              ],
+              "acceptedAnswers": [
+                "Saya ingin satu tiket pulang-pergi ke Toledo."
+              ],
+              "naturalAnswer": "Saya ingin satu tiket pulang-pergi ke Toledo.",
+              "conciseExplanationId": "Teks audio: \"Quiero un billete de ida y vuelta a Toledo.\" -> Saya ingin satu tiket pulang-pergi ke Toledo."
+            },
+            {
+              "id": "es-u1-l3-c5",
+              "kind": "type",
+              "promptId": "Ketik ungkapan untuk \"pas sekali buat saya\".",
+              "contextSnippet": "Quedar el sábado _____.",
+              "hint": "Pelafalan: me bye-ne khe-nyal",
+              "targetVocabId": "es-v-viene-genial",
+              "acceptedAnswers": [
+                "me viene genial",
+                "me viene genial"
+              ],
+              "naturalAnswer": "me viene genial",
+              "conciseExplanationId": "Bagus! \"me viene genial\" dibaca \"me bye-ne khe-nyal\"."
+            }
+          ]
+        },
+        {
+          "id": "es-u1-l4",
+          "unitId": "es-u1",
+          "language": "es",
+          "order": 4,
+          "title": "Boss Review: Unit 2: Kafe Madrid & Restoran",
+          "topicNote": "Ujian gabungan seluruh frasa inti pada unit ini",
+          "culturalTip": "Selesaikan Boss Review untuk mengunci ingatan jangka panjang!",
+          "estimatedMinutes": 5,
+          "xpReward": 90,
+          "passageTitle": "Simulasi Nyata: Unit 2: Kafe Madrid & Restoran",
+          "passageType": "dialog",
+          "lines": [
+            {
+              "speaker": "Arif",
+              "text": "¿Me pones un café con leche? Y luego la cuenta cuando puedas, ¡estaba muy rico!",
+              "translationId": "Tolong satu kopi susu? Lalu tagihannya saat sempat, tadi enak sekali!",
+              "highlightTerms": [
+                "Me pones",
+                "la cuenta",
+                "rico"
+              ]
+            }
+          ],
+          "newVocab": [],
+          "challenges": [
+            {
+              "id": "es-u1-l4-c1",
+              "kind": "boss-review",
+              "promptId": "Dalam situasi nyata, ungkapan mana yang berarti \"tolong buatkan/berikan saya\"?",
+              "targetVocabId": "es-v-me-pones",
+              "options": [
+                "me pones",
+                "Estoy muy rico cuenta.",
+                "Ida y vuelta café."
+              ],
+              "acceptedAnswers": [
+                "me pones"
+              ],
+              "naturalAnswer": "me pones",
+              "conciseExplanationId": "Tepat! \"me pones\" adalah pilihan paling alami.",
+              "isReviewCard": true,
+              "sourceLessonTitle": "Unit 2: Kafe Madrid & Restoran"
+            },
+            {
+              "id": "es-u1-l4-c2",
+              "kind": "spot-mistake",
+              "promptId": "Pilih kalimat yang paling tepat dan alami untuk: \"Tagihannya, tolong.\"",
+              "targetVocabId": "es-v-la-cuenta",
+              "options": [
+                "La cuenta, por favor.",
+                "Estoy muy rico cuenta.",
+                "Ida y vuelta café."
+              ],
+              "acceptedAnswers": [
+                "La cuenta, por favor."
+              ],
+              "naturalAnswer": "La cuenta, por favor.",
+              "conciseExplanationId": "Perhatikan penggunaan \"la cuenta\" dalam kalimat tersebut.",
+              "isReviewCard": true,
+              "sourceLessonTitle": "Unit 2: Kafe Madrid & Restoran"
+            },
+            {
+              "id": "es-u1-l4-c3",
+              "kind": "type",
+              "promptId": "Ketik ungkapan target untuk: \"pulang-pergi\"",
+              "contextSnippet": "_____ (pulang-pergi)",
+              "targetVocabId": "es-v-ida-vuelta",
+              "acceptedAnswers": [
+                "ida y vuelta",
+                "ida y vuelta"
+              ],
+              "naturalAnswer": "ida y vuelta",
+              "conciseExplanationId": "Mantap! Kamu berhasil menuntaskan Boss Review Unit 2: Kafe Madrid & Restoran.",
+              "isReviewCard": true,
+              "sourceLessonTitle": "Unit 2: Kafe Madrid & Restoran"
+            }
+          ],
+          "isBossReview": true
+        }
+      ]
+    },
+    {
+      "id": "es-u2",
+      "language": "es",
+      "level": "A2",
+      "section": {
+        "id": "traveler",
+        "order": 3,
+        "title": "Section 3: Traveler",
+        "subtitleId": "Komunikasi luwes: jadwal, rutinitas, dan obrolan santai.",
+        "cefrRange": "A2"
+      },
+      "order": 3,
+      "title": "Unit 3: Akhir Pekan & Kebiasaan",
+      "description": "Mengajak teman jalan santai, janjian dengan 'quedar', dan mengungkapkan pendapat dasar.",
+      "guidebook": {
+        "grammarFocus": "'Quedar' dipakai khusus untuk janjian bertemu. 'Dar un paseo' untuk jalan santai.",
+        "culturalNote": "'Poco a poco' adalah mantra semangat favorit penutur Spanyol.",
+        "commonTraps": [
+          {
+            "wrong": "Hacer un paseo.",
+            "right": "Dar un paseo.",
+            "noteId": "Pasangan kata kerja alami untuk jalan santai adalah 'dar', bukan 'hacer'."
+          }
+        ],
+        "keyPhrases": [
+          {
+            "phrase": "¿A qué hora quedamos?",
+            "meaningId": "Jam berapa kita ketemuan?"
+          },
+          {
+            "phrase": "Estoy de acuerdo",
+            "meaningId": "Saya setuju"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "id": "es-u2-l1",
+          "unitId": "es-u2",
+          "language": "es",
+          "order": 1,
+          "title": "Mengajak Teman di Akhir Pekan",
+          "topicNote": "Memakai 'quedar' dan '¿Te apetece?'",
+          "culturalTip": "Gunakan 'Oye' di awal kalimat untuk memanggil teman.",
+          "estimatedMinutes": 5,
+          "xpReward": 60,
+          "passageTitle": "Pesan Jumat sore",
+          "passageType": "dialog",
+          "lines": [
+            {
+              "speaker": "Carlos",
+              "text": "Oye, ¿te apetece dar un paseo mañana?",
+              "translationId": "Hei, kamu mau jalan-jalan santai besok?",
+              "highlightTerms": [
+                "¿te apetece",
+                "dar un paseo"
+              ]
+            },
+            {
+              "speaker": "Lina",
+              "text": "¡Sí! ¿A qué hora quedamos?",
+              "translationId": "Ya! Jam berapa kita ketemuan?",
+              "highlightTerms": [
+                "quedamos"
+              ]
+            }
+          ],
+          "newVocab": [
+            {
+              "id": "es-v-te-apetece",
+              "language": "es",
+              "term": "¿te apetece",
+              "pronunciation": "te a-pe-te-se",
+              "contextClue": "Ajakan hangat ke teman.",
+              "meaningId": "apakah kamu mau / tertarik",
+              "exampleSentence": "¿Te apetece tomar un helado?",
+              "exampleTranslationId": "Kamu mau makan es krim?",
+              "unitId": "es-u2",
+              "lessonId": "es-u2-l1"
+            },
+            {
+              "id": "es-v-dar-paseo",
+              "language": "es",
+              "term": "dar un paseo",
+              "pronunciation": "dar un pa-se-o",
+              "contextClue": "Berjalan santai sore hari.",
+              "meaningId": "jalan-jalan santai",
+              "exampleSentence": "Salimos a dar un paseo después de cenar.",
+              "exampleTranslationId": "Kami keluar jalan santai setelah makan malam.",
+              "unitId": "es-u2",
+              "lessonId": "es-u2-l1"
+            },
+            {
+              "id": "es-v-quedar",
+              "language": "es",
+              "term": "quedamos",
+              "pronunciation": "ke-da-mos",
+              "contextClue": "Menyepakati jam bertemu.",
+              "meaningId": "kita janjian bertemu",
+              "exampleSentence": "¿Dónde quedamos esta tarde?",
+              "exampleTranslationId": "Di mana kita ketemuan sore ini?",
+              "unitId": "es-u2",
+              "lessonId": "es-u2-l1"
+            }
+          ],
+          "challenges": [
+            {
+              "id": "es-u2-l1-c1",
+              "kind": "mcq",
+              "promptId": "Apa arti ungkapan \"¿te apetece\" dalam konteks dialog/teks?",
+              "contextSnippet": "¿Te apetece tomar un helado?",
+              "hint": "Ajakan hangat ke teman.",
+              "targetVocabId": "es-v-te-apetece",
+              "options": [
+                "apakah kamu mau / tertarik",
+                "tagihan makan",
+                "terima kasih banyak",
+                "segera"
+              ],
+              "acceptedAnswers": [
+                "apakah kamu mau / tertarik"
+              ],
+              "naturalAnswer": "apakah kamu mau / tertarik",
+              "conciseExplanationId": "\"¿te apetece\" berarti \"apakah kamu mau / tertarik\". Contoh: ¿Te apetece tomar un helado? (Kamu mau makan es krim?)"
+            },
+            {
+              "id": "es-u2-l1-c2",
+              "kind": "match",
+              "promptId": "Pasangkan ungkapan dengan artinya yang tepat.",
+              "targetVocabId": "es-v-dar-paseo",
+              "matchPairs": [
+                {
+                  "id": "p1",
+                  "left": "¿te apetece",
+                  "right": "apakah kamu mau / tertarik"
+                },
+                {
+                  "id": "p2",
+                  "left": "dar un paseo",
+                  "right": "jalan-jalan santai"
+                },
+                {
+                  "id": "p3",
+                  "left": "quedamos",
+                  "right": "kita janjian bertemu"
+                }
+              ],
+              "acceptedAnswers": [
+                "¿te apetece=apakah kamu mau / tertarik;dar un paseo=jalan-jalan santai;quedamos=kita janjian bertemu"
+              ],
+              "naturalAnswer": "Semua pasangan cocok",
+              "conciseExplanationId": "Tiga kosakata inti ini sering dipakai bersamaan dalam percakapan nyata."
+            },
+            {
+              "id": "es-u2-l1-c3",
+              "kind": "fill-blank",
+              "promptId": "Pilih frasa yang tepat untuk melengkapi kalimat: \"Kami keluar jalan santai setelah makan malam.\"",
+              "contextSnippet": "Salimos a _____ después de cenar.",
+              "targetVocabId": "es-v-dar-paseo",
+              "options": [
+                "dar un paseo",
+                "¿te apetece",
+                "quedamos"
+              ],
+              "acceptedAnswers": [
+                "dar un paseo"
+              ],
+              "naturalAnswer": "dar un paseo",
+              "conciseExplanationId": "Frasa yang pas adalah \"dar un paseo\" (jalan-jalan santai)."
+            },
+            {
+              "id": "es-u2-l1-c4",
+              "kind": "listen",
+              "promptId": "Dengarkan audio lalu pilih arti kalimat yang paling sesuai.",
+              "audioText": "Oye, ¿te apetece dar un paseo mañana?",
+              "targetVocabId": "es-v-quedar",
+              "options": [
+                "Hei, kamu mau jalan-jalan santai besok?",
+                "tagihan makan",
+                "terima kasih banyak"
+              ],
+              "acceptedAnswers": [
+                "Hei, kamu mau jalan-jalan santai besok?"
+              ],
+              "naturalAnswer": "Hei, kamu mau jalan-jalan santai besok?",
+              "conciseExplanationId": "Teks audio: \"Oye, ¿te apetece dar un paseo mañana?\" -> Hei, kamu mau jalan-jalan santai besok?"
+            },
+            {
+              "id": "es-u2-l1-c5",
+              "kind": "type",
+              "promptId": "Ketik ungkapan untuk \"kita janjian bertemu\".",
+              "contextSnippet": "¿Dónde _____ esta tarde?",
+              "hint": "Pelafalan: ke-da-mos",
+              "targetVocabId": "es-v-quedar",
+              "acceptedAnswers": [
+                "quedamos",
+                "quedamos"
+              ],
+              "naturalAnswer": "quedamos",
+              "conciseExplanationId": "Bagus! \"quedamos\" dibaca \"ke-da-mos\"."
+            }
+          ]
+        },
+        {
+          "id": "es-u2-l2",
+          "unitId": "es-u2",
+          "language": "es",
+          "order": 2,
+          "title": "Menceritakan Kemajuan Belajar",
+          "topicNote": "Tantangan awal dan progres bertahap",
+          "culturalTip": "'Sin embargo' setara dengan 'namun' / 'however'.",
+          "estimatedMinutes": 5,
+          "xpReward": 60,
+          "passageTitle": "Catatan pembelajar bahasa",
+          "passageType": "paragraf",
+          "lines": [
+            {
+              "speaker": "Catatan",
+              "text": "Al principio me costaba entender, sin embargo poco a poco entiendo más.",
+              "translationId": "Pada awalnya saya kesulitan paham, namun sedikit demi sedikit saya paham lebih banyak.",
+              "highlightTerms": [
+                "Al principio",
+                "sin embargo",
+                "poco a poco"
+              ]
+            }
+          ],
+          "newVocab": [
+            {
+              "id": "es-v-al-principio",
+              "language": "es",
+              "term": "Al principio",
+              "pronunciation": "al prin-si-pyo",
+              "contextClue": "Kondisi saat baru memulai.",
+              "meaningId": "Pada awalnya",
+              "exampleSentence": "Al principio todo parece difícil.",
+              "exampleTranslationId": "Pada awalnya semua tampak sulit.",
+              "unitId": "es-u2",
+              "lessonId": "es-u2-l2"
+            },
+            {
+              "id": "es-v-sin-embargo",
+              "language": "es",
+              "term": "Sin embargo",
+              "pronunciation": "sin em-bar-go",
+              "contextClue": "Penghubung kontras.",
+              "meaningId": "Namun / meskipun demikian",
+              "exampleSentence": "Estaba cansado; sin embargo, terminé el libro.",
+              "exampleTranslationId": "Saya lelah; namun, saya selesaikan bukunya.",
+              "unitId": "es-u2",
+              "lessonId": "es-u2-l2"
+            },
+            {
+              "id": "es-v-poco-a-poco",
+              "language": "es",
+              "term": "poco a poco",
+              "pronunciation": "po-ko a po-ko",
+              "contextClue": "Perkembangan bertahap.",
+              "meaningId": "sedikit demi sedikit",
+              "exampleSentence": "Poco a poco hablo con más confianza.",
+              "exampleTranslationId": "Sedikit demi sedikit saya bicara lebih percaya diri.",
+              "unitId": "es-u2",
+              "lessonId": "es-u2-l2"
+            }
+          ],
+          "challenges": [
+            {
+              "id": "es-u2-l2-c1",
+              "kind": "mcq",
+              "promptId": "Apa arti ungkapan \"Al principio\" dalam konteks dialog/teks?",
+              "contextSnippet": "Al principio todo parece difícil.",
+              "hint": "Kondisi saat baru memulai.",
+              "targetVocabId": "es-v-al-principio",
+              "options": [
+                "Pada awalnya",
+                "pulang-pergi",
+                "saya setuju",
+                "selamat pagi"
+              ],
+              "acceptedAnswers": [
+                "Pada awalnya"
+              ],
+              "naturalAnswer": "Pada awalnya",
+              "conciseExplanationId": "\"Al principio\" berarti \"Pada awalnya\". Contoh: Al principio todo parece difícil. (Pada awalnya semua tampak sulit.)"
+            },
+            {
+              "id": "es-u2-l2-c2",
+              "kind": "match",
+              "promptId": "Pasangkan ungkapan dengan artinya yang tepat.",
+              "targetVocabId": "es-v-sin-embargo",
+              "matchPairs": [
+                {
+                  "id": "p1",
+                  "left": "Al principio",
+                  "right": "Pada awalnya"
+                },
+                {
+                  "id": "p2",
+                  "left": "Sin embargo",
+                  "right": "Namun / meskipun demikian"
+                },
+                {
+                  "id": "p3",
+                  "left": "poco a poco",
+                  "right": "sedikit demi sedikit"
+                }
+              ],
+              "acceptedAnswers": [
+                "Al principio=Pada awalnya;Sin embargo=Namun / meskipun demikian;poco a poco=sedikit demi sedikit"
+              ],
+              "naturalAnswer": "Semua pasangan cocok",
+              "conciseExplanationId": "Tiga kosakata inti ini sering dipakai bersamaan dalam percakapan nyata."
+            },
+            {
+              "id": "es-u2-l2-c3",
+              "kind": "fill-blank",
+              "promptId": "Pilih frasa yang tepat untuk melengkapi kalimat: \"Saya lelah; namun, saya selesaikan bukunya.\"",
+              "contextSnippet": "_____ (Namun / meskipun demikian)",
+              "targetVocabId": "es-v-sin-embargo",
+              "options": [
+                "Sin embargo",
+                "Al principio",
+                "poco a poco"
+              ],
+              "acceptedAnswers": [
+                "Sin embargo"
+              ],
+              "naturalAnswer": "Sin embargo",
+              "conciseExplanationId": "Frasa yang pas adalah \"Sin embargo\" (Namun / meskipun demikian)."
+            },
+            {
+              "id": "es-u2-l2-c4",
+              "kind": "listen",
+              "promptId": "Dengarkan audio lalu pilih arti kalimat yang paling sesuai.",
+              "audioText": "Al principio me costaba entender, sin embargo poco a poco entiendo más.",
+              "targetVocabId": "es-v-poco-a-poco",
+              "options": [
+                "Pada awalnya saya kesulitan paham, namun sedikit demi sedikit saya paham lebih banyak.",
+                "pulang-pergi",
+                "saya setuju"
+              ],
+              "acceptedAnswers": [
+                "Pada awalnya saya kesulitan paham, namun sedikit demi sedikit saya paham lebih banyak."
+              ],
+              "naturalAnswer": "Pada awalnya saya kesulitan paham, namun sedikit demi sedikit saya paham lebih banyak.",
+              "conciseExplanationId": "Teks audio: \"Al principio me costaba entender, sin embargo poco a poco entiendo más.\" -> Pada awalnya saya kesulitan paham, namun sedikit demi sedikit saya paham lebih banyak."
+            },
+            {
+              "id": "es-u2-l2-c5",
+              "kind": "type",
+              "promptId": "Ketik ungkapan untuk \"sedikit demi sedikit\".",
+              "contextSnippet": "_____",
+              "hint": "Pelafalan: po-ko a po-ko",
+              "targetVocabId": "es-v-poco-a-poco",
+              "acceptedAnswers": [
+                "poco a poco",
+                "poco a poco"
+              ],
+              "naturalAnswer": "poco a poco",
+              "conciseExplanationId": "Bagus! \"poco a poco\" dibaca \"po-ko a po-ko\"."
+            }
+          ]
+        },
+        {
+          "id": "es-u2-l3",
+          "unitId": "es-u2",
+          "language": "es",
+          "order": 3,
+          "title": "Mengungkapkan Pendapat Santai",
+          "topicNote": "Opini dengan 'Creo que...'",
+          "culturalTip": "'Estar de acuerdo' adalah bentuk baku untuk 'setuju'.",
+          "estimatedMinutes": 5,
+          "xpReward": 60,
+          "passageTitle": "Berdiskusi soal film",
+          "passageType": "dialog",
+          "lines": [
+            {
+              "speaker": "Mateo",
+              "text": "Creo que la historia es interesante, aunque un poco larga.",
+              "translationId": "Menurut saya ceritanya menarik, meskipun agak panjang.",
+              "highlightTerms": [
+                "Creo que",
+                "aunque"
+              ]
+            },
+            {
+              "speaker": "Elena",
+              "text": "Estoy de acuerdo contigo.",
+              "translationId": "Saya setuju denganmu.",
+              "highlightTerms": [
+                "Estoy de acuerdo"
+              ]
+            }
+          ],
+          "newVocab": [
+            {
+              "id": "es-v-creo-que",
+              "language": "es",
+              "term": "Creo que",
+              "pronunciation": "kre-o ke",
+              "contextClue": "Pembuka pendapat santai.",
+              "meaningId": "Menurut saya / saya rasa",
+              "exampleSentence": "Creo que es una buena idea.",
+              "exampleTranslationId": "Menurut saya itu ide yang bagus.",
+              "unitId": "es-u2",
+              "lessonId": "es-u2-l3"
+            },
+            {
+              "id": "es-v-aunque",
+              "language": "es",
+              "term": "aunque",
+              "pronunciation": "aung-ke",
+              "contextClue": "Menghubungkan pujian dan catatan.",
+              "meaningId": "meskipun",
+              "exampleSentence": "Salimos a caminar aunque hace frío.",
+              "exampleTranslationId": "Kami berjalan meskipun dingin.",
+              "unitId": "es-u2",
+              "lessonId": "es-u2-l3"
+            },
+            {
+              "id": "es-v-de-acuerdo",
+              "language": "es",
+              "term": "Estoy de acuerdo",
+              "pronunciation": "es-toi de a-kwer-do",
+              "contextClue": "Menyatakan persetujuan.",
+              "meaningId": "Saya setuju",
+              "exampleSentence": "Estoy de acuerdo con tu plan.",
+              "exampleTranslationId": "Saya setuju dengan rencanamu.",
+              "unitId": "es-u2",
+              "lessonId": "es-u2-l3"
+            }
+          ],
+          "challenges": [
+            {
+              "id": "es-u2-l3-c1",
+              "kind": "mcq",
+              "promptId": "Apa arti ungkapan \"Creo que\" dalam konteks dialog/teks?",
+              "contextSnippet": "Creo que es una buena idea.",
+              "hint": "Pembuka pendapat santai.",
+              "targetVocabId": "es-v-creo-que",
+              "options": [
+                "Menurut saya / saya rasa",
+                "tolong buatkan",
+                "sampai ketemu",
+                "memakan waktu"
+              ],
+              "acceptedAnswers": [
+                "Menurut saya / saya rasa"
+              ],
+              "naturalAnswer": "Menurut saya / saya rasa",
+              "conciseExplanationId": "\"Creo que\" berarti \"Menurut saya / saya rasa\". Contoh: Creo que es una buena idea. (Menurut saya itu ide yang bagus.)"
+            },
+            {
+              "id": "es-u2-l3-c2",
+              "kind": "match",
+              "promptId": "Pasangkan ungkapan dengan artinya yang tepat.",
+              "targetVocabId": "es-v-aunque",
+              "matchPairs": [
+                {
+                  "id": "p1",
+                  "left": "Creo que",
+                  "right": "Menurut saya / saya rasa"
+                },
+                {
+                  "id": "p2",
+                  "left": "aunque",
+                  "right": "meskipun"
+                },
+                {
+                  "id": "p3",
+                  "left": "Estoy de acuerdo",
+                  "right": "Saya setuju"
+                }
+              ],
+              "acceptedAnswers": [
+                "Creo que=Menurut saya / saya rasa;aunque=meskipun;Estoy de acuerdo=Saya setuju"
+              ],
+              "naturalAnswer": "Semua pasangan cocok",
+              "conciseExplanationId": "Tiga kosakata inti ini sering dipakai bersamaan dalam percakapan nyata."
+            },
+            {
+              "id": "es-u2-l3-c3",
+              "kind": "fill-blank",
+              "promptId": "Pilih frasa yang tepat untuk melengkapi kalimat: \"Kami berjalan meskipun dingin.\"",
+              "contextSnippet": "Salimos a caminar _____ hace frío.",
+              "targetVocabId": "es-v-aunque",
+              "options": [
+                "aunque",
+                "Creo que",
+                "Estoy de acuerdo"
+              ],
+              "acceptedAnswers": [
+                "aunque"
+              ],
+              "naturalAnswer": "aunque",
+              "conciseExplanationId": "Frasa yang pas adalah \"aunque\" (meskipun)."
+            },
+            {
+              "id": "es-u2-l3-c4",
+              "kind": "listen",
+              "promptId": "Dengarkan audio lalu pilih arti kalimat yang paling sesuai.",
+              "audioText": "Creo que la historia es interesante, aunque un poco larga.",
+              "targetVocabId": "es-v-de-acuerdo",
+              "options": [
+                "Menurut saya ceritanya menarik, meskipun agak panjang.",
+                "tolong buatkan",
+                "sampai ketemu"
+              ],
+              "acceptedAnswers": [
+                "Menurut saya ceritanya menarik, meskipun agak panjang."
+              ],
+              "naturalAnswer": "Menurut saya ceritanya menarik, meskipun agak panjang.",
+              "conciseExplanationId": "Teks audio: \"Creo que la historia es interesante, aunque un poco larga.\" -> Menurut saya ceritanya menarik, meskipun agak panjang."
+            },
+            {
+              "id": "es-u2-l3-c5",
+              "kind": "type",
+              "promptId": "Ketik ungkapan untuk \"Saya setuju\".",
+              "contextSnippet": "_____ con tu plan.",
+              "hint": "Pelafalan: es-toi de a-kwer-do",
+              "targetVocabId": "es-v-de-acuerdo",
+              "acceptedAnswers": [
+                "Estoy de acuerdo",
+                "estoy de acuerdo"
+              ],
+              "naturalAnswer": "Estoy de acuerdo",
+              "conciseExplanationId": "Bagus! \"Estoy de acuerdo\" dibaca \"es-toi de a-kwer-do\"."
+            }
+          ]
+        },
+        {
+          "id": "es-u2-l4",
+          "unitId": "es-u2",
+          "language": "es",
+          "order": 4,
+          "title": "Boss Review: Unit 3: Akhir Pekan & Kebiasaan",
+          "topicNote": "Ujian gabungan seluruh frasa inti pada unit ini",
+          "culturalTip": "Selesaikan Boss Review untuk mengunci ingatan jangka panjang!",
+          "estimatedMinutes": 5,
+          "xpReward": 90,
+          "passageTitle": "Simulasi Nyata: Unit 3: Akhir Pekan & Kebiasaan",
+          "passageType": "dialog",
+          "lines": [
+            {
+              "speaker": "Carlos",
+              "text": "Creo que dar un paseo mañana es genial. ¿A qué hora quedamos?",
+              "translationId": "Menurut saya jalan santai besok keren. Jam berapa kita ketemuan?",
+              "highlightTerms": [
+                "Creo que",
+                "dar un paseo",
+                "quedamos"
+              ]
+            }
+          ],
+          "newVocab": [],
+          "challenges": [
+            {
+              "id": "es-u2-l4-c1",
+              "kind": "boss-review",
+              "promptId": "Dalam situasi nyata, ungkapan mana yang berarti \"apakah kamu mau / tertarik\"?",
+              "targetVocabId": "es-v-te-apetece",
+              "options": [
+                "¿te apetece",
+                "Yo acuerdo hacer paseo.",
+                "Sin embargo me llamo."
+              ],
+              "acceptedAnswers": [
+                "¿te apetece"
+              ],
+              "naturalAnswer": "¿te apetece",
+              "conciseExplanationId": "Tepat! \"¿te apetece\" adalah pilihan paling alami.",
+              "isReviewCard": true,
+              "sourceLessonTitle": "Unit 3: Akhir Pekan & Kebiasaan"
+            },
+            {
+              "id": "es-u2-l4-c2",
+              "kind": "spot-mistake",
+              "promptId": "Pilih kalimat yang paling tepat dan alami untuk: \"Pada awalnya semua tampak sulit.\"",
+              "targetVocabId": "es-v-al-principio",
+              "options": [
+                "Al principio todo parece difícil.",
+                "Yo acuerdo hacer paseo.",
+                "Sin embargo me llamo."
+              ],
+              "acceptedAnswers": [
+                "Al principio todo parece difícil."
+              ],
+              "naturalAnswer": "Al principio todo parece difícil.",
+              "conciseExplanationId": "Perhatikan penggunaan \"Al principio\" dalam kalimat tersebut.",
+              "isReviewCard": true,
+              "sourceLessonTitle": "Unit 3: Akhir Pekan & Kebiasaan"
+            },
+            {
+              "id": "es-u2-l4-c3",
+              "kind": "type",
+              "promptId": "Ketik ungkapan target untuk: \"Menurut saya / saya rasa\"",
+              "contextSnippet": "_____ (Menurut saya / saya rasa)",
+              "targetVocabId": "es-v-creo-que",
+              "acceptedAnswers": [
+                "Creo que",
+                "creo que"
+              ],
+              "naturalAnswer": "Creo que",
+              "conciseExplanationId": "Mantap! Kamu berhasil menuntaskan Boss Review Unit 3: Akhir Pekan & Kebiasaan.",
+              "isReviewCard": true,
+              "sourceLessonTitle": "Unit 3: Akhir Pekan & Kebiasaan"
+            }
+          ],
+          "isBossReview": true
+        }
+      ]
+    },
+    {
+      "id": "es-u3",
+      "language": "es",
+      "level": "B1",
+      "section": {
+        "id": "trailblazer",
+        "order": 4,
+        "title": "Section 4: Trailblazer",
+        "subtitleId": "Level menengah: opini bernuansa, komunikasi kerja, dan cerita nyata.",
+        "cefrRange": "B1"
+      },
+      "order": 4,
+      "title": "Unit 4: Opini, Kerja Tim & Cerita Nyata",
+      "description": "Menyampaikan argumen diplomatis, koordinasi kerja, dan menceritakan pengalaman tak terduga.",
+      "guidebook": {
+        "grammarFocus": "Gunakan 'Desde mi punto de vista' (dari sudut pandang saya) dan 'encargarse de' (mengurus tugas).",
+        "culturalNote": "Menyapa hangat sebelum masuk ke topik kerja membuat kolaborasi jauh lebih lancar di dunia berbahasa Spanyol.",
+        "commonTraps": [
+          {
+            "wrong": "Yo acuerdo contigo.",
+            "right": "Estoy de acuerdo contigo / Entiendo tu punto de vista.",
+            "noteId": "Jangan gunakan 'acuerdo' langsung sebagai kata kerja setuju."
+          }
+        ],
+        "keyPhrases": [
+          {
+            "phrase": "Desde mi punto de vista...",
+            "meaningId": "Dari sudut pandang saya..."
+          },
+          {
+            "phrase": "Yo me encargo",
+            "meaningId": "Saya yang mengurusnya"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "id": "es-u3-l1",
+          "unitId": "es-u3",
+          "language": "es",
+          "order": 1,
+          "title": "Sudut Pandang & Diplomasi",
+          "topicNote": "Berbeda pendapat secara halus",
+          "culturalTip": "'Entiendo tu punto de vista' membuka diskusi tanpa konflik.",
+          "estimatedMinutes": 5,
+          "xpReward": 70,
+          "passageTitle": "Diskusi produk di Madrid",
+          "passageType": "dialog",
+          "lines": [
+            {
+              "speaker": "Sofía",
+              "text": "Para ser sincero, desde mi punto de vista necesitamos más pruebas.",
+              "translationId": "Jujur saja, dari sudut pandang saya kita butuh lebih banyak pengujian.",
+              "highlightTerms": [
+                "Para ser sincero",
+                "desde mi punto de vista"
+              ]
+            },
+            {
+              "speaker": "Diego",
+              "text": "Entiendo tu punto de vista, busquemos una solución.",
+              "translationId": "Saya paham sudut pandangmu, mari cari solusinya.",
+              "highlightTerms": [
+                "Entiendo tu punto de vista"
+              ]
+            }
+          ],
+          "newVocab": [
+            {
+              "id": "es-v-sincero",
+              "language": "es",
+              "term": "Para ser sincero",
+              "pronunciation": "pa-ra ser sin-se-ro",
+              "contextClue": "Pembuka pendapat jujur.",
+              "meaningId": "Jujur saja",
+              "exampleSentence": "Para ser sincero, prefiero la primera opción.",
+              "exampleTranslationId": "Jujur saja, saya lebih suka opsi pertama.",
+              "unitId": "es-u3",
+              "lessonId": "es-u3-l1"
+            },
+            {
+              "id": "es-v-punto-vista",
+              "language": "es",
+              "term": "desde mi punto de vista",
+              "pronunciation": "des-de mi pun-to de bis-ta",
+              "contextClue": "Alternatif profesional dari 'Creo que'.",
+              "meaningId": "dari sudut pandang saya",
+              "exampleSentence": "Desde mi punto de vista, es la mejor decisión.",
+              "exampleTranslationId": "Dari sudut pandang saya, itu keputusan terbaik.",
+              "unitId": "es-u3",
+              "lessonId": "es-u3-l1"
+            },
+            {
+              "id": "es-v-entiendo",
+              "language": "es",
+              "term": "Entiendo tu punto de vista",
+              "pronunciation": "en-tyen-do tu pun-to de bis-ta",
+              "contextClue": "Mengakui argumen lawan bicara.",
+              "meaningId": "Saya paham sudut pandangmu",
+              "exampleSentence": "Entiendo tu punto de vista, pero el plazo es corto.",
+              "exampleTranslationId": "Saya paham sudut pandangmu, tapi tenggatnya singkat.",
+              "unitId": "es-u3",
+              "lessonId": "es-u3-l1"
+            }
+          ],
+          "challenges": [
+            {
+              "id": "es-u3-l1-c1",
+              "kind": "mcq",
+              "promptId": "Apa arti ungkapan \"Para ser sincero\" dalam konteks dialog/teks?",
+              "contextSnippet": "Para ser sincero, prefiero la primera opción.",
+              "hint": "Pembuka pendapat jujur.",
+              "targetVocabId": "es-v-sincero",
+              "options": [
+                "Jujur saja",
+                "tagihannya tolong",
+                "selamat pagi",
+                "jalan-jalan"
+              ],
+              "acceptedAnswers": [
+                "Jujur saja"
+              ],
+              "naturalAnswer": "Jujur saja",
+              "conciseExplanationId": "\"Para ser sincero\" berarti \"Jujur saja\". Contoh: Para ser sincero, prefiero la primera opción. (Jujur saja, saya lebih suka opsi pertama.)"
+            },
+            {
+              "id": "es-u3-l1-c2",
+              "kind": "match",
+              "promptId": "Pasangkan ungkapan dengan artinya yang tepat.",
+              "targetVocabId": "es-v-punto-vista",
+              "matchPairs": [
+                {
+                  "id": "p1",
+                  "left": "Para ser sincero",
+                  "right": "Jujur saja"
+                },
+                {
+                  "id": "p2",
+                  "left": "desde mi punto de vista",
+                  "right": "dari sudut pandang saya"
+                },
+                {
+                  "id": "p3",
+                  "left": "Entiendo tu punto de vista",
+                  "right": "Saya paham sudut pandangmu"
+                }
+              ],
+              "acceptedAnswers": [
+                "Para ser sincero=Jujur saja;desde mi punto de vista=dari sudut pandang saya;Entiendo tu punto de vista=Saya paham sudut pandangmu"
+              ],
+              "naturalAnswer": "Semua pasangan cocok",
+              "conciseExplanationId": "Tiga kosakata inti ini sering dipakai bersamaan dalam percakapan nyata."
+            },
+            {
+              "id": "es-u3-l1-c3",
+              "kind": "fill-blank",
+              "promptId": "Pilih frasa yang tepat untuk melengkapi kalimat: \"Dari sudut pandang saya, itu keputusan terbaik.\"",
+              "contextSnippet": "_____ (dari sudut pandang saya)",
+              "targetVocabId": "es-v-punto-vista",
+              "options": [
+                "desde mi punto de vista",
+                "Para ser sincero",
+                "Entiendo tu punto de vista"
+              ],
+              "acceptedAnswers": [
+                "desde mi punto de vista"
+              ],
+              "naturalAnswer": "desde mi punto de vista",
+              "conciseExplanationId": "Frasa yang pas adalah \"desde mi punto de vista\" (dari sudut pandang saya)."
+            },
+            {
+              "id": "es-u3-l1-c4",
+              "kind": "listen",
+              "promptId": "Dengarkan audio lalu pilih arti kalimat yang paling sesuai.",
+              "audioText": "Para ser sincero, desde mi punto de vista necesitamos más pruebas.",
+              "targetVocabId": "es-v-entiendo",
+              "options": [
+                "Jujur saja, dari sudut pandang saya kita butuh lebih banyak pengujian.",
+                "tagihannya tolong",
+                "selamat pagi"
+              ],
+              "acceptedAnswers": [
+                "Jujur saja, dari sudut pandang saya kita butuh lebih banyak pengujian."
+              ],
+              "naturalAnswer": "Jujur saja, dari sudut pandang saya kita butuh lebih banyak pengujian.",
+              "conciseExplanationId": "Teks audio: \"Para ser sincero, desde mi punto de vista necesitamos más pruebas.\" -> Jujur saja, dari sudut pandang saya kita butuh lebih banyak pengujian."
+            },
+            {
+              "id": "es-u3-l1-c5",
+              "kind": "type",
+              "promptId": "Ketik ungkapan untuk \"Saya paham sudut pandangmu\".",
+              "contextSnippet": "_____, pero el plazo es corto.",
+              "hint": "Pelafalan: en-tyen-do tu pun-to de bis-ta",
+              "targetVocabId": "es-v-entiendo",
+              "acceptedAnswers": [
+                "Entiendo tu punto de vista",
+                "entiendo tu punto de vista"
+              ],
+              "naturalAnswer": "Entiendo tu punto de vista",
+              "conciseExplanationId": "Bagus! \"Entiendo tu punto de vista\" dibaca \"en-tyen-do tu pun-to de bis-ta\"."
+            }
+          ]
+        },
+        {
+          "id": "es-u3-l2",
+          "unitId": "es-u3",
+          "language": "es",
+          "order": 2,
+          "title": "Koordinasi di Dunia Kerja",
+          "topicNote": "Pembagian tugas dan kabar terbaru",
+          "culturalTip": "'Yo me encargo' sangat meyakinkan saat mengambil tanggung jawab.",
+          "estimatedMinutes": 5,
+          "xpReward": 70,
+          "passageTitle": "Koordinasi tim jarak jauh",
+          "passageType": "dialog",
+          "lines": [
+            {
+              "speaker": "Ana",
+              "text": "No te preocupes, yo me encargo del informe y te mantengo al tanto.",
+              "translationId": "Jangan khawatir, saya yang urus laporannya dan akan terus mengabarimu.",
+              "highlightTerms": [
+                "yo me encargo",
+                "te mantengo al tanto"
+              ]
+            },
+            {
+              "speaker": "Luis",
+              "text": "¡Genial! Así podemos sacarlo adelante a tiempo.",
+              "translationId": "Keren! Dengan begitu kita bisa menyelesaikannya tepat waktu.",
+              "highlightTerms": [
+                "sacarlo adelante"
+              ]
+            }
+          ],
+          "newVocab": [
+            {
+              "id": "es-v-me-encargo",
+              "language": "es",
+              "term": "yo me encargo",
+              "pronunciation": "yo me eng-kar-go",
+              "contextClue": "Mengambil tanggung jawab tugas.",
+              "meaningId": "saya yang mengurusnya",
+              "exampleSentence": "Yo me encargo de enviar el correo.",
+              "exampleTranslationId": "Saya yang mengurus pengiriman emailnya.",
+              "unitId": "es-u3",
+              "lessonId": "es-u3-l2"
+            },
+            {
+              "id": "es-v-al-tanto",
+              "language": "es",
+              "term": "mantener al tanto",
+              "pronunciation": "man-te-ner al tan-to",
+              "contextClue": "Memberi update berkala.",
+              "meaningId": "terus memberi kabar",
+              "exampleSentence": "Te mantengo al tanto de cualquier cambio.",
+              "exampleTranslationId": "Saya terus kabari kamu kalau ada perubahan.",
+              "unitId": "es-u3",
+              "lessonId": "es-u3-l2"
+            },
+            {
+              "id": "es-v-sacar-adelante",
+              "language": "es",
+              "term": "sacar adelante",
+              "pronunciation": "sa-kar a-de-lan-te",
+              "contextClue": "Menyelesaikan proyek menantang.",
+              "meaningId": "menuntaskan / menyukseskan",
+              "exampleSentence": "Juntos vamos a sacar adelante este proyecto.",
+              "exampleTranslationId": "Bersama kita akan menyukseskan proyek ini.",
+              "unitId": "es-u3",
+              "lessonId": "es-u3-l2"
+            }
+          ],
+          "challenges": [
+            {
+              "id": "es-u3-l2-c1",
+              "kind": "mcq",
+              "promptId": "Apa arti ungkapan \"yo me encargo\" dalam konteks dialog/teks?",
+              "contextSnippet": "Yo me encargo de enviar el correo.",
+              "hint": "Mengambil tanggung jawab tugas.",
+              "targetVocabId": "es-v-me-encargo",
+              "options": [
+                "saya yang mengurusnya",
+                "pulang-pergi",
+                "sama-sama",
+                "agak dingin"
+              ],
+              "acceptedAnswers": [
+                "saya yang mengurusnya"
+              ],
+              "naturalAnswer": "saya yang mengurusnya",
+              "conciseExplanationId": "\"yo me encargo\" berarti \"saya yang mengurusnya\". Contoh: Yo me encargo de enviar el correo. (Saya yang mengurus pengiriman emailnya.)"
+            },
+            {
+              "id": "es-u3-l2-c2",
+              "kind": "match",
+              "promptId": "Pasangkan ungkapan dengan artinya yang tepat.",
+              "targetVocabId": "es-v-al-tanto",
+              "matchPairs": [
+                {
+                  "id": "p1",
+                  "left": "yo me encargo",
+                  "right": "saya yang mengurusnya"
+                },
+                {
+                  "id": "p2",
+                  "left": "mantener al tanto",
+                  "right": "terus memberi kabar"
+                },
+                {
+                  "id": "p3",
+                  "left": "sacar adelante",
+                  "right": "menuntaskan / menyukseskan"
+                }
+              ],
+              "acceptedAnswers": [
+                "yo me encargo=saya yang mengurusnya;mantener al tanto=terus memberi kabar;sacar adelante=menuntaskan / menyukseskan"
+              ],
+              "naturalAnswer": "Semua pasangan cocok",
+              "conciseExplanationId": "Tiga kosakata inti ini sering dipakai bersamaan dalam percakapan nyata."
+            },
+            {
+              "id": "es-u3-l2-c3",
+              "kind": "fill-blank",
+              "promptId": "Pilih frasa yang tepat untuk melengkapi kalimat: \"Saya terus kabari kamu kalau ada perubahan.\"",
+              "contextSnippet": "_____ (terus memberi kabar)",
+              "targetVocabId": "es-v-al-tanto",
+              "options": [
+                "mantener al tanto",
+                "yo me encargo",
+                "sacar adelante"
+              ],
+              "acceptedAnswers": [
+                "mantener al tanto"
+              ],
+              "naturalAnswer": "mantener al tanto",
+              "conciseExplanationId": "Frasa yang pas adalah \"mantener al tanto\" (terus memberi kabar)."
+            },
+            {
+              "id": "es-u3-l2-c4",
+              "kind": "listen",
+              "promptId": "Dengarkan audio lalu pilih arti kalimat yang paling sesuai.",
+              "audioText": "No te preocupes, yo me encargo del informe y te mantengo al tanto.",
+              "targetVocabId": "es-v-sacar-adelante",
+              "options": [
+                "Jangan khawatir, saya yang urus laporannya dan akan terus mengabarimu.",
+                "pulang-pergi",
+                "sama-sama"
+              ],
+              "acceptedAnswers": [
+                "Jangan khawatir, saya yang urus laporannya dan akan terus mengabarimu."
+              ],
+              "naturalAnswer": "Jangan khawatir, saya yang urus laporannya dan akan terus mengabarimu.",
+              "conciseExplanationId": "Teks audio: \"No te preocupes, yo me encargo del informe y te mantengo al tanto.\" -> Jangan khawatir, saya yang urus laporannya dan akan terus mengabarimu."
+            },
+            {
+              "id": "es-u3-l2-c5",
+              "kind": "type",
+              "promptId": "Ketik ungkapan untuk \"menuntaskan / menyukseskan\".",
+              "contextSnippet": "Juntos vamos a _____ este proyecto.",
+              "hint": "Pelafalan: sa-kar a-de-lan-te",
+              "targetVocabId": "es-v-sacar-adelante",
+              "acceptedAnswers": [
+                "sacar adelante",
+                "sacar adelante"
+              ],
+              "naturalAnswer": "sacar adelante",
+              "conciseExplanationId": "Bagus! \"sacar adelante\" dibaca \"sa-kar a-de-lan-te\"."
+            }
+          ]
+        },
+        {
+          "id": "es-u3-l3",
+          "unitId": "es-u3",
+          "language": "es",
+          "order": 3,
+          "title": "Cerita Tak Terduga",
+          "topicNote": "Menceritakan kejadian di luar rencana",
+          "culturalTip": "'Resultó que' sangat sering dipakai saat bercerita.",
+          "estimatedMinutes": 5,
+          "xpReward": 70,
+          "passageTitle": "Malam seru di Barcelona",
+          "passageType": "paragraf",
+          "lines": [
+            {
+              "speaker": "Cerita",
+              "text": "Perdí el último tren, pero por suerte encontré un restaurante increíble.",
+              "translationId": "Saya ketinggalan kereta terakhir, tapi untungnya saya menemukan restoran luar biasa.",
+              "highlightTerms": [
+                "por suerte"
+              ]
+            },
+            {
+              "speaker": "Cerita",
+              "text": "Al final, resultó que fue la mejor noche del viaje.",
+              "translationId": "Pada akhirnya, ternyata itu malam terbaik sepanjang perjalanan.",
+              "highlightTerms": [
+                "Al final",
+                "resultó que"
+              ]
+            }
+          ],
+          "newVocab": [
+            {
+              "id": "es-v-por-suerte",
+              "language": "es",
+              "term": "por suerte",
+              "pronunciation": "por swer-te",
+              "contextClue": "Menyatakan keberuntungan.",
+              "meaningId": "untungnya",
+              "exampleSentence": "Por suerte, llegamos antes de la lluvia.",
+              "exampleTranslationId": "Untungnya, kami tiba sebelum hujan.",
+              "unitId": "es-u3",
+              "lessonId": "es-u3-l3"
+            },
+            {
+              "id": "es-v-resulto-que",
+              "language": "es",
+              "term": "resultó que",
+              "pronunciation": "re-sul-to ke",
+              "contextClue": "Mengungkap hasil mengejutkan.",
+              "meaningId": "ternyata",
+              "exampleSentence": "Resultó que el examen era más fácil.",
+              "exampleTranslationId": "Ternyata ujiannya lebih mudah.",
+              "unitId": "es-u3",
+              "lessonId": "es-u3-l3"
+            },
+            {
+              "id": "es-v-al-final",
+              "language": "es",
+              "term": "Al final",
+              "pronunciation": "al fi-nal",
+              "contextClue": "Menyimpulkan akhir cerita.",
+              "meaningId": "Pada akhirnya",
+              "exampleSentence": "Al final decidimos quedarnos un día más.",
+              "exampleTranslationId": "Pada akhirnya kami memutuskan tinggal sehari lagi.",
+              "unitId": "es-u3",
+              "lessonId": "es-u3-l3"
+            }
+          ],
+          "challenges": [
+            {
+              "id": "es-u3-l3-c1",
+              "kind": "mcq",
+              "promptId": "Apa arti ungkapan \"por suerte\" dalam konteks dialog/teks?",
+              "contextSnippet": "Por suerte, llegamos antes de la lluvia.",
+              "hint": "Menyatakan keberuntungan.",
+              "targetVocabId": "es-v-por-suerte",
+              "options": [
+                "untungnya",
+                "berapa harga",
+                "mau pesan apa",
+                "kita ketemuan"
+              ],
+              "acceptedAnswers": [
+                "untungnya"
+              ],
+              "naturalAnswer": "untungnya",
+              "conciseExplanationId": "\"por suerte\" berarti \"untungnya\". Contoh: Por suerte, llegamos antes de la lluvia. (Untungnya, kami tiba sebelum hujan.)"
+            },
+            {
+              "id": "es-u3-l3-c2",
+              "kind": "match",
+              "promptId": "Pasangkan ungkapan dengan artinya yang tepat.",
+              "targetVocabId": "es-v-resulto-que",
+              "matchPairs": [
+                {
+                  "id": "p1",
+                  "left": "por suerte",
+                  "right": "untungnya"
+                },
+                {
+                  "id": "p2",
+                  "left": "resultó que",
+                  "right": "ternyata"
+                },
+                {
+                  "id": "p3",
+                  "left": "Al final",
+                  "right": "Pada akhirnya"
+                }
+              ],
+              "acceptedAnswers": [
+                "por suerte=untungnya;resultó que=ternyata;Al final=Pada akhirnya"
+              ],
+              "naturalAnswer": "Semua pasangan cocok",
+              "conciseExplanationId": "Tiga kosakata inti ini sering dipakai bersamaan dalam percakapan nyata."
+            },
+            {
+              "id": "es-u3-l3-c3",
+              "kind": "fill-blank",
+              "promptId": "Pilih frasa yang tepat untuk melengkapi kalimat: \"Ternyata ujiannya lebih mudah.\"",
+              "contextSnippet": "_____ (ternyata)",
+              "targetVocabId": "es-v-resulto-que",
+              "options": [
+                "resultó que",
+                "por suerte",
+                "Al final"
+              ],
+              "acceptedAnswers": [
+                "resultó que"
+              ],
+              "naturalAnswer": "resultó que",
+              "conciseExplanationId": "Frasa yang pas adalah \"resultó que\" (ternyata)."
+            },
+            {
+              "id": "es-u3-l3-c4",
+              "kind": "listen",
+              "promptId": "Dengarkan audio lalu pilih arti kalimat yang paling sesuai.",
+              "audioText": "Perdí el último tren, pero por suerte encontré un restaurante increíble.",
+              "targetVocabId": "es-v-al-final",
+              "options": [
+                "Saya ketinggalan kereta terakhir, tapi untungnya saya menemukan restoran luar biasa.",
+                "berapa harga",
+                "mau pesan apa"
+              ],
+              "acceptedAnswers": [
+                "Saya ketinggalan kereta terakhir, tapi untungnya saya menemukan restoran luar biasa."
+              ],
+              "naturalAnswer": "Saya ketinggalan kereta terakhir, tapi untungnya saya menemukan restoran luar biasa.",
+              "conciseExplanationId": "Teks audio: \"Perdí el último tren, pero por suerte encontré un restaurante increíble.\" -> Saya ketinggalan kereta terakhir, tapi untungnya saya menemukan restoran luar biasa."
+            },
+            {
+              "id": "es-u3-l3-c5",
+              "kind": "type",
+              "promptId": "Ketik ungkapan untuk \"Pada akhirnya\".",
+              "contextSnippet": "_____ decidimos quedarnos un día más.",
+              "hint": "Pelafalan: al fi-nal",
+              "targetVocabId": "es-v-al-final",
+              "acceptedAnswers": [
+                "Al final",
+                "al final"
+              ],
+              "naturalAnswer": "Al final",
+              "conciseExplanationId": "Bagus! \"Al final\" dibaca \"al fi-nal\"."
+            }
+          ]
+        },
+        {
+          "id": "es-u3-l4",
+          "unitId": "es-u3",
+          "language": "es",
+          "order": 4,
+          "title": "Boss Review: Unit 4: Opini, Kerja Tim & Cerita Nyata",
+          "topicNote": "Ujian gabungan seluruh frasa inti pada unit ini",
+          "culturalTip": "Selesaikan Boss Review untuk mengunci ingatan jangka panjang!",
+          "estimatedMinutes": 5,
+          "xpReward": 90,
+          "passageTitle": "Simulasi Nyata: Unit 4: Opini, Kerja Tim & Cerita Nyata",
+          "passageType": "dialog",
+          "lines": [
+            {
+              "speaker": "Sofía",
+              "text": "Desde mi punto de vista podemos sacarlo adelante. Yo me encargo y te mantengo al tanto.",
+              "translationId": "Dari sudut pandang saya kita bisa menyukseskannya. Saya yang urus dan saya terus kabari kamu.",
+              "highlightTerms": [
+                "Desde mi punto de vista",
+                "sacarlo adelante",
+                "yo me encargo"
+              ]
+            }
+          ],
+          "newVocab": [],
+          "challenges": [
+            {
+              "id": "es-u3-l4-c1",
+              "kind": "boss-review",
+              "promptId": "Dalam situasi nyata, ungkapan mana yang berarti \"Jujur saja\"?",
+              "targetVocabId": "es-v-sincero",
+              "options": [
+                "Para ser sincero",
+                "Yo acuerdo punto de vista.",
+                "Por suerte la cuenta."
+              ],
+              "acceptedAnswers": [
+                "Para ser sincero"
+              ],
+              "naturalAnswer": "Para ser sincero",
+              "conciseExplanationId": "Tepat! \"Para ser sincero\" adalah pilihan paling alami.",
+              "isReviewCard": true,
+              "sourceLessonTitle": "Unit 4: Opini, Kerja Tim & Cerita Nyata"
+            },
+            {
+              "id": "es-u3-l4-c2",
+              "kind": "spot-mistake",
+              "promptId": "Pilih kalimat yang paling tepat dan alami untuk: \"Saya yang mengurus pengiriman emailnya.\"",
+              "targetVocabId": "es-v-me-encargo",
+              "options": [
+                "Yo me encargo de enviar el correo.",
+                "Yo acuerdo punto de vista.",
+                "Por suerte la cuenta."
+              ],
+              "acceptedAnswers": [
+                "Yo me encargo de enviar el correo."
+              ],
+              "naturalAnswer": "Yo me encargo de enviar el correo.",
+              "conciseExplanationId": "Perhatikan penggunaan \"yo me encargo\" dalam kalimat tersebut.",
+              "isReviewCard": true,
+              "sourceLessonTitle": "Unit 4: Opini, Kerja Tim & Cerita Nyata"
+            },
+            {
+              "id": "es-u3-l4-c3",
+              "kind": "type",
+              "promptId": "Ketik ungkapan target untuk: \"untungnya\"",
+              "contextSnippet": "_____ (untungnya)",
+              "targetVocabId": "es-v-por-suerte",
+              "acceptedAnswers": [
+                "por suerte",
+                "por suerte"
+              ],
+              "naturalAnswer": "por suerte",
+              "conciseExplanationId": "Mantap! Kamu berhasil menuntaskan Boss Review Unit 4: Opini, Kerja Tim & Cerita Nyata.",
+              "isReviewCard": true,
+              "sourceLessonTitle": "Unit 4: Opini, Kerja Tim & Cerita Nyata"
+            }
+          ],
+          "isBossReview": true
+        }
+      ]
+    },
+    {
+      "id": "es-u4",
+      "language": "es",
+      "level": "B2",
+      "section": {
+        "id": "vanguard",
+        "order": 5,
+        "title": "Section 5: Vanguard",
+        "subtitleId": "Level mahir: negosiasi, argumen kritis, dan idiom tingkat lanjut.",
+        "cefrRange": "B2"
+      },
+      "order": 5,
+      "title": "Unit 5: Negosiasi, Argumen & Idiom Mahir",
+      "description": "Menyusun argumen kritis, bernegosiasi profesional, dan menggunakan idiom Spanyol B2.",
+      "guidebook": {
+        "grammarFocus": "Gunakan 'Por un lado... por otro lado...' (di satu sisi... di sisi lain...) dan 'a largo plazo' untuk argumen B2.",
+        "culturalNote": "Dalam negosiasi, frasa 'llegar a un acuerdo' (mencapai kesepakatan) menunjukkan sikap kolaboratif.",
+        "commonTraps": [
+          {
+            "wrong": "En la otra mano...",
+            "right": "Por otro lado...",
+            "noteId": "Jangan menerjemahkan 'on the other hand' secara harfiah; pakai 'Por otro lado'."
+          }
+        ],
+        "keyPhrases": [
+          {
+            "phrase": "Por un lado..., por otro lado...",
+            "meaningId": "Di satu sisi..., di sisi lain..."
+          },
+          {
+            "phrase": "Llegar a un acuerdo",
+            "meaningId": "Mencapai kesepakatan"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "id": "es-u4-l1",
+          "unitId": "es-u4",
+          "language": "es",
+          "order": 1,
+          "title": "Argumen Kritis & Pro-Kontra",
+          "topicNote": "Struktur 'Por un lado... por otro lado...'",
+          "culturalTip": "Sangat berguna untuk esai dan debat DELE B2.",
+          "estimatedMinutes": 5,
+          "xpReward": 80,
+          "passageTitle": "Analisis kerja jarak jauh",
+          "passageType": "paragraf",
+          "lines": [
+            {
+              "speaker": "Esai",
+              "text": "Por un lado, el teletrabajo ahorra tiempo; por otro lado, reduce la conexión diaria.",
+              "translationId": "Di satu sisi kerja jarak jauh hemat waktu; di sisi lain mengurangi koneksi harian.",
+              "highlightTerms": [
+                "Por un lado",
+                "por otro lado"
+              ]
+            },
+            {
+              "speaker": "Esai",
+              "text": "A largo plazo, un modelo híbrido suele funcionar mejor.",
+              "translationId": "Dalam jangka panjang, model hibrida biasanya berjalan lebih baik.",
+              "highlightTerms": [
+                "A largo plazo"
+              ]
+            }
+          ],
+          "newVocab": [
+            {
+              "id": "es-v-por-un-lado",
+              "language": "es",
+              "term": "Por un lado ... por otro lado",
+              "pronunciation": "por un la-do por o-tro la-do",
+              "contextClue": "Membandingkan dua sisi argumen.",
+              "meaningId": "Di satu sisi ... di sisi lain",
+              "exampleSentence": "Por un lado es económico, por otro lado tarda más.",
+              "exampleTranslationId": "Di satu sisi ekonomis, di sisi lain lebih lama.",
+              "unitId": "es-u4",
+              "lessonId": "es-u4-l1"
+            },
+            {
+              "id": "es-v-a-largo-plazo",
+              "language": "es",
+              "term": "a largo plazo",
+              "pronunciation": "a lar-go pla-so",
+              "contextClue": "Dampak jangka panjang.",
+              "meaningId": "dalam jangka panjang",
+              "exampleSentence": "Invertir en educación vale la pena a largo plazo.",
+              "exampleTranslationId": "Investasi pendidikan sepadan dalam jangka panjang.",
+              "unitId": "es-u4",
+              "lessonId": "es-u4-l1"
+            },
+            {
+              "id": "es-v-sopesar",
+              "language": "es",
+              "term": "sopesar los pros y los contras",
+              "pronunciation": "so-pe-sar los pros i los kon-tras",
+              "contextClue": "Menimbang sisi baik dan buruk.",
+              "meaningId": "menimbang pro dan kontra",
+              "exampleSentence": "Debemos sopesar los pros y los contras antes de firmar.",
+              "exampleTranslationId": "Kita harus menimbang pro dan kontra sebelum tanda tangan.",
+              "unitId": "es-u4",
+              "lessonId": "es-u4-l1"
+            }
+          ],
+          "challenges": [
+            {
+              "id": "es-u4-l1-c1",
+              "kind": "mcq",
+              "promptId": "Apa arti ungkapan \"Por un lado ... por otro lado\" dalam konteks dialog/teks?",
+              "contextSnippet": "Por un lado es económico, por otro lado tarda más.",
+              "hint": "Membandingkan dua sisi argumen.",
+              "targetVocabId": "es-v-por-un-lado",
+              "options": [
+                "Di satu sisi ... di sisi lain",
+                "selamat malam",
+                "satu kopi",
+                "sampai nanti"
+              ],
+              "acceptedAnswers": [
+                "Di satu sisi ... di sisi lain"
+              ],
+              "naturalAnswer": "Di satu sisi ... di sisi lain",
+              "conciseExplanationId": "\"Por un lado ... por otro lado\" berarti \"Di satu sisi ... di sisi lain\". Contoh: Por un lado es económico, por otro lado tarda más. (Di satu sisi ekonomis, di sisi lain lebih lama.)"
+            },
+            {
+              "id": "es-u4-l1-c2",
+              "kind": "match",
+              "promptId": "Pasangkan ungkapan dengan artinya yang tepat.",
+              "targetVocabId": "es-v-a-largo-plazo",
+              "matchPairs": [
+                {
+                  "id": "p1",
+                  "left": "Por un lado ... por otro lado",
+                  "right": "Di satu sisi ... di sisi lain"
+                },
+                {
+                  "id": "p2",
+                  "left": "a largo plazo",
+                  "right": "dalam jangka panjang"
+                },
+                {
+                  "id": "p3",
+                  "left": "sopesar los pros y los contras",
+                  "right": "menimbang pro dan kontra"
+                }
+              ],
+              "acceptedAnswers": [
+                "Por un lado ... por otro lado=Di satu sisi ... di sisi lain;a largo plazo=dalam jangka panjang;sopesar los pros y los contras=menimbang pro dan kontra"
+              ],
+              "naturalAnswer": "Semua pasangan cocok",
+              "conciseExplanationId": "Tiga kosakata inti ini sering dipakai bersamaan dalam percakapan nyata."
+            },
+            {
+              "id": "es-u4-l1-c3",
+              "kind": "fill-blank",
+              "promptId": "Pilih frasa yang tepat untuk melengkapi kalimat: \"Investasi pendidikan sepadan dalam jangka panjang.\"",
+              "contextSnippet": "Invertir en educación vale la pena _____.",
+              "targetVocabId": "es-v-a-largo-plazo",
+              "options": [
+                "a largo plazo",
+                "Por un lado ... por otro lado",
+                "sopesar los pros y los contras"
+              ],
+              "acceptedAnswers": [
+                "a largo plazo"
+              ],
+              "naturalAnswer": "a largo plazo",
+              "conciseExplanationId": "Frasa yang pas adalah \"a largo plazo\" (dalam jangka panjang)."
+            },
+            {
+              "id": "es-u4-l1-c4",
+              "kind": "listen",
+              "promptId": "Dengarkan audio lalu pilih arti kalimat yang paling sesuai.",
+              "audioText": "Por un lado, el teletrabajo ahorra tiempo; por otro lado, reduce la conexión diaria.",
+              "targetVocabId": "es-v-sopesar",
+              "options": [
+                "Di satu sisi kerja jarak jauh hemat waktu; di sisi lain mengurangi koneksi harian.",
+                "selamat malam",
+                "satu kopi"
+              ],
+              "acceptedAnswers": [
+                "Di satu sisi kerja jarak jauh hemat waktu; di sisi lain mengurangi koneksi harian."
+              ],
+              "naturalAnswer": "Di satu sisi kerja jarak jauh hemat waktu; di sisi lain mengurangi koneksi harian.",
+              "conciseExplanationId": "Teks audio: \"Por un lado, el teletrabajo ahorra tiempo; por otro lado, reduce la conexión diaria.\" -> Di satu sisi kerja jarak jauh hemat waktu; di sisi lain mengurangi koneksi harian."
+            },
+            {
+              "id": "es-u4-l1-c5",
+              "kind": "type",
+              "promptId": "Ketik ungkapan untuk \"menimbang pro dan kontra\".",
+              "contextSnippet": "Debemos _____ antes de firmar.",
+              "hint": "Pelafalan: so-pe-sar los pros i los kon-tras",
+              "targetVocabId": "es-v-sopesar",
+              "acceptedAnswers": [
+                "sopesar los pros y los contras",
+                "sopesar los pros y los contras"
+              ],
+              "naturalAnswer": "sopesar los pros y los contras",
+              "conciseExplanationId": "Bagus! \"sopesar los pros y los contras\" dibaca \"so-pe-sar los pros i los kon-tras\"."
+            }
+          ]
+        },
+        {
+          "id": "es-u4-l2",
+          "unitId": "es-u4",
+          "language": "es",
+          "order": 2,
+          "title": "Negosiasi & Titik Temu",
+          "topicNote": "Mencapai kesepakatan win-win",
+          "culturalTip": "'Ir al grano' berarti langsung ke pokok pembicaraan.",
+          "estimatedMinutes": 5,
+          "xpReward": 80,
+          "passageTitle": "Negosiasi kontrak",
+          "passageType": "dialog",
+          "lines": [
+            {
+              "speaker": "Cliente",
+              "text": "Vamos al grano: necesitamos ajustar el presupuesto.",
+              "translationId": "Mari langsung ke intinya: kita perlu menyesuaikan anggaran.",
+              "highlightTerms": [
+                "Vamos al grano"
+              ]
+            },
+            {
+              "speaker": "Reno",
+              "text": "Podemos llegar a un acuerdo dividiendo la entrega en dos fases.",
+              "translationId": "Kita bisa mencapai kesepakatan dengan membagi pengiriman jadi dua tahap.",
+              "highlightTerms": [
+                "llegar a un acuerdo"
+              ]
+            }
+          ],
+          "newVocab": [
+            {
+              "id": "es-v-ir-al-grano",
+              "language": "es",
+              "term": "ir al grano",
+              "pronunciation": "ir al gra-no",
+              "contextClue": "Langsung ke pokok masalah.",
+              "meaningId": "langsung ke intinya",
+              "exampleSentence": "Prefiero ir al grano en las reuniones.",
+              "exampleTranslationId": "Saya lebih suka langsung ke intinya saat rapat.",
+              "unitId": "es-u4",
+              "lessonId": "es-u4-l2"
+            },
+            {
+              "id": "es-v-llegar-acuerdo",
+              "language": "es",
+              "term": "llegar a un acuerdo",
+              "pronunciation": "ye-gar a un a-kwer-do",
+              "contextClue": "Menyepakati jalan tengah.",
+              "meaningId": "mencapai kesepakatan",
+              "exampleSentence": "Al final logramos llegar a un acuerdo justo.",
+              "exampleTranslationId": "Akhirnya kami berhasil mencapai kesepakatan adil.",
+              "unitId": "es-u4",
+              "lessonId": "es-u4-l2"
+            },
+            {
+              "id": "es-v-en-definitiva",
+              "language": "es",
+              "term": "en definitiva",
+              "pronunciation": "en de-fi-ni-ti-ba",
+              "contextClue": "Merangkum poin akhir.",
+              "meaningId": "intinya / pada dasarnya",
+              "exampleSentence": "En definitiva, la calidad es nuestra prioridad.",
+              "exampleTranslationId": "Intinya, kualitas adalah prioritas kami.",
+              "unitId": "es-u4",
+              "lessonId": "es-u4-l2"
+            }
+          ],
+          "challenges": [
+            {
+              "id": "es-u4-l2-c1",
+              "kind": "mcq",
+              "promptId": "Apa arti ungkapan \"ir al grano\" dalam konteks dialog/teks?",
+              "contextSnippet": "Prefiero ir al grano en las reuniones.",
+              "hint": "Langsung ke pokok masalah.",
+              "targetVocabId": "es-v-ir-al-grano",
+              "options": [
+                "langsung ke intinya",
+                "terima kasih banyak",
+                "jalan santai",
+                "sangat enak"
+              ],
+              "acceptedAnswers": [
+                "langsung ke intinya"
+              ],
+              "naturalAnswer": "langsung ke intinya",
+              "conciseExplanationId": "\"ir al grano\" berarti \"langsung ke intinya\". Contoh: Prefiero ir al grano en las reuniones. (Saya lebih suka langsung ke intinya saat rapat.)"
+            },
+            {
+              "id": "es-u4-l2-c2",
+              "kind": "match",
+              "promptId": "Pasangkan ungkapan dengan artinya yang tepat.",
+              "targetVocabId": "es-v-llegar-acuerdo",
+              "matchPairs": [
+                {
+                  "id": "p1",
+                  "left": "ir al grano",
+                  "right": "langsung ke intinya"
+                },
+                {
+                  "id": "p2",
+                  "left": "llegar a un acuerdo",
+                  "right": "mencapai kesepakatan"
+                },
+                {
+                  "id": "p3",
+                  "left": "en definitiva",
+                  "right": "intinya / pada dasarnya"
+                }
+              ],
+              "acceptedAnswers": [
+                "ir al grano=langsung ke intinya;llegar a un acuerdo=mencapai kesepakatan;en definitiva=intinya / pada dasarnya"
+              ],
+              "naturalAnswer": "Semua pasangan cocok",
+              "conciseExplanationId": "Tiga kosakata inti ini sering dipakai bersamaan dalam percakapan nyata."
+            },
+            {
+              "id": "es-u4-l2-c3",
+              "kind": "fill-blank",
+              "promptId": "Pilih frasa yang tepat untuk melengkapi kalimat: \"Akhirnya kami berhasil mencapai kesepakatan adil.\"",
+              "contextSnippet": "Al final logramos _____ justo.",
+              "targetVocabId": "es-v-llegar-acuerdo",
+              "options": [
+                "llegar a un acuerdo",
+                "ir al grano",
+                "en definitiva"
+              ],
+              "acceptedAnswers": [
+                "llegar a un acuerdo"
+              ],
+              "naturalAnswer": "llegar a un acuerdo",
+              "conciseExplanationId": "Frasa yang pas adalah \"llegar a un acuerdo\" (mencapai kesepakatan)."
+            },
+            {
+              "id": "es-u4-l2-c4",
+              "kind": "listen",
+              "promptId": "Dengarkan audio lalu pilih arti kalimat yang paling sesuai.",
+              "audioText": "Vamos al grano: necesitamos ajustar el presupuesto.",
+              "targetVocabId": "es-v-en-definitiva",
+              "options": [
+                "Mari langsung ke intinya: kita perlu menyesuaikan anggaran.",
+                "terima kasih banyak",
+                "jalan santai"
+              ],
+              "acceptedAnswers": [
+                "Mari langsung ke intinya: kita perlu menyesuaikan anggaran."
+              ],
+              "naturalAnswer": "Mari langsung ke intinya: kita perlu menyesuaikan anggaran.",
+              "conciseExplanationId": "Teks audio: \"Vamos al grano: necesitamos ajustar el presupuesto.\" -> Mari langsung ke intinya: kita perlu menyesuaikan anggaran."
+            },
+            {
+              "id": "es-u4-l2-c5",
+              "kind": "type",
+              "promptId": "Ketik ungkapan untuk \"intinya / pada dasarnya\".",
+              "contextSnippet": "_____",
+              "hint": "Pelafalan: en de-fi-ni-ti-ba",
+              "targetVocabId": "es-v-en-definitiva",
+              "acceptedAnswers": [
+                "en definitiva",
+                "en definitiva"
+              ],
+              "naturalAnswer": "en definitiva",
+              "conciseExplanationId": "Bagus! \"en definitiva\" dibaca \"en de-fi-ni-ti-ba\"."
+            }
+          ]
+        },
+        {
+          "id": "es-u4-l3",
+          "unitId": "es-u4",
+          "language": "es",
+          "order": 3,
+          "title": "Idiom Spanyol Mahir",
+          "topicNote": "Ekspresi idiomatik B2",
+          "culturalTip": "Idiom ini bikin bahasa Spanyolmu terasa sangat natural.",
+          "estimatedMinutes": 5,
+          "xpReward": 80,
+          "passageTitle": "Evaluasi prototipe",
+          "passageType": "dialog",
+          "lines": [
+            {
+              "speaker": "Lead",
+              "text": "El primer diseño falló, así que toca empezar de cero.",
+              "translationId": "Desain pertama gagal, jadi saatnya mulai dari nol.",
+              "highlightTerms": [
+                "empezar de cero"
+              ]
+            },
+            {
+              "speaker": "Dev",
+              "text": "No hay mal que por bien no venga; aprendimos muchísimo y merece la pena.",
+              "translationId": "Selalu ada hikmah di balik musibah; kita belajar banyak dan itu sepadan.",
+              "highlightTerms": [
+                "no hay mal que por bien no venga",
+                "merece la pena"
+              ]
+            }
+          ],
+          "newVocab": [
+            {
+              "id": "es-v-empezar-cero",
+              "language": "es",
+              "term": "empezar de cero",
+              "pronunciation": "em-pe-sar de se-ro",
+              "contextClue": "Mengulang dari awal.",
+              "meaningId": "mulai dari nol",
+              "exampleSentence": "No tengas miedo de empezar de cero.",
+              "exampleTranslationId": "Jangan takut mulai dari nol.",
+              "unitId": "es-u4",
+              "lessonId": "es-u4-l3"
+            },
+            {
+              "id": "es-v-no-hay-mal",
+              "language": "es",
+              "term": "no hay mal que por bien no venga",
+              "pronunciation": "no ai mal ke por byen no beng-ga",
+              "contextClue": "Pepatah tentang hikmah.",
+              "meaningId": "ada hikmah di balik setiap musibah",
+              "exampleSentence": "Perdí el vuelo, pero conocí a un gran amigo; no hay mal que por bien no venga.",
+              "exampleTranslationId": "Saya ketinggalan pesawat, tapi bertemu teman hebat; selalu ada hikmah.",
+              "unitId": "es-u4",
+              "lessonId": "es-u4-l3"
+            },
+            {
+              "id": "es-v-merece-la-pena",
+              "language": "es",
+              "term": "merece la pena",
+              "pronunciation": "me-re-se la pe-na",
+              "contextClue": "Menyatakan usaha yang sepadan.",
+              "meaningId": "sepadan / layak diperjuangkan",
+              "exampleSentence": "Aprender idiomas siempre merece la pena.",
+              "exampleTranslationId": "Belajar bahasa selalu sepadan.",
+              "unitId": "es-u4",
+              "lessonId": "es-u4-l3"
+            }
+          ],
+          "challenges": [
+            {
+              "id": "es-u4-l3-c1",
+              "kind": "mcq",
+              "promptId": "Apa arti ungkapan \"empezar de cero\" dalam konteks dialog/teks?",
+              "contextSnippet": "No tengas miedo de empezar de cero.",
+              "hint": "Mengulang dari awal.",
+              "targetVocabId": "es-v-empezar-cero",
+              "options": [
+                "mulai dari nol",
+                "tagihan makan",
+                "pulang-pergi",
+                "agak sibuk"
+              ],
+              "acceptedAnswers": [
+                "mulai dari nol"
+              ],
+              "naturalAnswer": "mulai dari nol",
+              "conciseExplanationId": "\"empezar de cero\" berarti \"mulai dari nol\". Contoh: No tengas miedo de empezar de cero. (Jangan takut mulai dari nol.)"
+            },
+            {
+              "id": "es-u4-l3-c2",
+              "kind": "match",
+              "promptId": "Pasangkan ungkapan dengan artinya yang tepat.",
+              "targetVocabId": "es-v-no-hay-mal",
+              "matchPairs": [
+                {
+                  "id": "p1",
+                  "left": "empezar de cero",
+                  "right": "mulai dari nol"
+                },
+                {
+                  "id": "p2",
+                  "left": "no hay mal que por bien no venga",
+                  "right": "ada hikmah di balik setiap musibah"
+                },
+                {
+                  "id": "p3",
+                  "left": "merece la pena",
+                  "right": "sepadan / layak diperjuangkan"
+                }
+              ],
+              "acceptedAnswers": [
+                "empezar de cero=mulai dari nol;no hay mal que por bien no venga=ada hikmah di balik setiap musibah;merece la pena=sepadan / layak diperjuangkan"
+              ],
+              "naturalAnswer": "Semua pasangan cocok",
+              "conciseExplanationId": "Tiga kosakata inti ini sering dipakai bersamaan dalam percakapan nyata."
+            },
+            {
+              "id": "es-u4-l3-c3",
+              "kind": "fill-blank",
+              "promptId": "Pilih frasa yang tepat untuk melengkapi kalimat: \"Saya ketinggalan pesawat, tapi bertemu teman hebat; selalu ada hikmah.\"",
+              "contextSnippet": "Perdí el vuelo, pero conocí a un gran amigo; _____.",
+              "targetVocabId": "es-v-no-hay-mal",
+              "options": [
+                "no hay mal que por bien no venga",
+                "empezar de cero",
+                "merece la pena"
+              ],
+              "acceptedAnswers": [
+                "no hay mal que por bien no venga"
+              ],
+              "naturalAnswer": "no hay mal que por bien no venga",
+              "conciseExplanationId": "Frasa yang pas adalah \"no hay mal que por bien no venga\" (ada hikmah di balik setiap musibah)."
+            },
+            {
+              "id": "es-u4-l3-c4",
+              "kind": "listen",
+              "promptId": "Dengarkan audio lalu pilih arti kalimat yang paling sesuai.",
+              "audioText": "El primer diseño falló, así que toca empezar de cero.",
+              "targetVocabId": "es-v-merece-la-pena",
+              "options": [
+                "Desain pertama gagal, jadi saatnya mulai dari nol.",
+                "tagihan makan",
+                "pulang-pergi"
+              ],
+              "acceptedAnswers": [
+                "Desain pertama gagal, jadi saatnya mulai dari nol."
+              ],
+              "naturalAnswer": "Desain pertama gagal, jadi saatnya mulai dari nol.",
+              "conciseExplanationId": "Teks audio: \"El primer diseño falló, así que toca empezar de cero.\" -> Desain pertama gagal, jadi saatnya mulai dari nol."
+            },
+            {
+              "id": "es-u4-l3-c5",
+              "kind": "type",
+              "promptId": "Ketik ungkapan untuk \"sepadan / layak diperjuangkan\".",
+              "contextSnippet": "Aprender idiomas siempre _____.",
+              "hint": "Pelafalan: me-re-se la pe-na",
+              "targetVocabId": "es-v-merece-la-pena",
+              "acceptedAnswers": [
+                "merece la pena",
+                "merece la pena"
+              ],
+              "naturalAnswer": "merece la pena",
+              "conciseExplanationId": "Bagus! \"merece la pena\" dibaca \"me-re-se la pe-na\"."
+            }
+          ]
+        },
+        {
+          "id": "es-u4-l4",
+          "unitId": "es-u4",
+          "language": "es",
+          "order": 4,
+          "title": "Boss Review: Unit 5: Negosiasi, Argumen & Idiom Mahir",
+          "topicNote": "Ujian gabungan seluruh frasa inti pada unit ini",
+          "culturalTip": "Selesaikan Boss Review untuk mengunci ingatan jangka panjang!",
+          "estimatedMinutes": 5,
+          "xpReward": 90,
+          "passageTitle": "Simulasi Nyata: Unit 5: Negosiasi, Argumen & Idiom Mahir",
+          "passageType": "dialog",
+          "lines": [
+            {
+              "speaker": "Reno",
+              "text": "Vamos al grano: a largo plazo merece la pena llegar a un acuerdo sólido.",
+              "translationId": "Langsung ke intinya: dalam jangka panjang sepadan untuk mencapai kesepakatan yang kuat.",
+              "highlightTerms": [
+                "Vamos al grano",
+                "a largo plazo",
+                "llegar a un acuerdo"
+              ]
+            }
+          ],
+          "newVocab": [],
+          "challenges": [
+            {
+              "id": "es-u4-l4-c1",
+              "kind": "boss-review",
+              "promptId": "Dalam situasi nyata, ungkapan mana yang berarti \"Di satu sisi ... di sisi lain\"?",
+              "targetVocabId": "es-v-por-un-lado",
+              "options": [
+                "Por un lado ... por otro lado",
+                "En la otra mano, merece.",
+                "Ir al grano la cuenta."
+              ],
+              "acceptedAnswers": [
+                "Por un lado ... por otro lado"
+              ],
+              "naturalAnswer": "Por un lado ... por otro lado",
+              "conciseExplanationId": "Tepat! \"Por un lado ... por otro lado\" adalah pilihan paling alami.",
+              "isReviewCard": true,
+              "sourceLessonTitle": "Unit 5: Negosiasi, Argumen & Idiom Mahir"
+            },
+            {
+              "id": "es-u4-l4-c2",
+              "kind": "spot-mistake",
+              "promptId": "Pilih kalimat yang paling tepat dan alami untuk: \"Saya lebih suka langsung ke intinya saat rapat.\"",
+              "targetVocabId": "es-v-ir-al-grano",
+              "options": [
+                "Prefiero ir al grano en las reuniones.",
+                "En la otra mano, merece.",
+                "Ir al grano la cuenta."
+              ],
+              "acceptedAnswers": [
+                "Prefiero ir al grano en las reuniones."
+              ],
+              "naturalAnswer": "Prefiero ir al grano en las reuniones.",
+              "conciseExplanationId": "Perhatikan penggunaan \"ir al grano\" dalam kalimat tersebut.",
+              "isReviewCard": true,
+              "sourceLessonTitle": "Unit 5: Negosiasi, Argumen & Idiom Mahir"
+            },
+            {
+              "id": "es-u4-l4-c3",
+              "kind": "type",
+              "promptId": "Ketik ungkapan target untuk: \"mulai dari nol\"",
+              "contextSnippet": "_____ (mulai dari nol)",
+              "targetVocabId": "es-v-empezar-cero",
+              "acceptedAnswers": [
+                "empezar de cero",
+                "empezar de cero"
+              ],
+              "naturalAnswer": "empezar de cero",
+              "conciseExplanationId": "Mantap! Kamu berhasil menuntaskan Boss Review Unit 5: Negosiasi, Argumen & Idiom Mahir.",
+              "isReviewCard": true,
+              "sourceLessonTitle": "Unit 5: Negosiasi, Argumen & Idiom Mahir"
+            }
+          ],
+          "isBossReview": true
+        }
+      ]
+    }
+  ]
+}

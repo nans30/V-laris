@@ -1,6 +1,16 @@
 export type LanguageCode = 'en' | 'de' | 'fr' | 'es';
 
-export type CefrLevel = 'A1.1' | 'A1.2' | 'A2';
+export type CefrLevel = 'A1.1' | 'A1.2' | 'A2' | 'B1' | 'B2';
+
+export type SectionId = 'rookie' | 'explorer' | 'traveler' | 'trailblazer' | 'vanguard';
+
+export interface SectionMeta {
+  id: SectionId;
+  order: number;
+  title: string;
+  subtitleId: string;
+  cefrRange: string;
+}
 
 export interface VocabItem {
   id: string;
@@ -22,7 +32,16 @@ export interface DialogueLine {
   highlightTerms: string[];
 }
 
-export type ChallengeKind = 'mcq' | 'build' | 'type' | 'listen' | 'match';
+export type ChallengeKind =
+  | 'mcq'
+  | 'build'
+  | 'type'
+  | 'listen'
+  | 'match'
+  | 'fill-blank'
+  | 'spot-mistake'
+  | 'micro-story'
+  | 'boss-review';
 
 export interface LessonChallenge {
   id: string;
@@ -30,6 +49,7 @@ export interface LessonChallenge {
   promptId: string;
   contextSnippet?: string;
   audioText?: string;
+  hint?: string;
   targetVocabId: string;
   options?: string[];
   wordBank?: string[];
@@ -51,6 +71,7 @@ export interface Lesson {
   culturalTip?: string;
   estimatedMinutes: number;
   xpReward: number;
+  isBossReview?: boolean;
   passageTitle: string;
   passageType: 'dialog' | 'paragraf';
   lines: DialogueLine[];
@@ -58,9 +79,16 @@ export interface Lesson {
   challenges: LessonChallenge[];
 }
 
+export interface CommonTrap {
+  wrong: string;
+  right: string;
+  noteId: string;
+}
+
 export interface UnitGuidebook {
   grammarFocus: string;
   culturalNote: string;
+  commonTraps?: CommonTrap[];
   keyPhrases: Array<{ phrase: string; meaningId: string }>;
 }
 
@@ -68,6 +96,7 @@ export interface Unit {
   id: string;
   language: LanguageCode;
   level: CefrLevel;
+  section?: SectionMeta;
   order: number;
   title: string;
   description: string;
