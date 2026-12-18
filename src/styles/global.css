@@ -3100,3 +3100,213 @@
   accent-color: var(--brand);
   flex-shrink: 0;
 }
+
+/* === Interactive 3D Flip Flashcards === */
+.flashcard-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.flashcard-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.flashcard-chip {
+  min-height: 36px;
+  padding: 5px 12px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-hairline);
+  background-color: var(--bg-subtle);
+  color: var(--ink-primary);
+  font-family: inherit;
+  font-size: 0.8rem;
+  font-weight: 500;
+  transition: background-color 140ms ease, color 140ms ease;
+}
+
+.flashcard-chip.is-active {
+  border-color: var(--brand);
+  background-color: var(--brand);
+  color: var(--brand-on);
+  font-weight: 600;
+}
+
+.flashcard-stage {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.flashcard-perspective {
+  perspective: 1100px;
+  width: 100%;
+}
+
+.flashcard-card {
+  position: relative;
+  width: 100%;
+  min-height: 330px;
+  transform-style: preserve-3d;
+  transition: transform 420ms cubic-bezier(0.22, 1, 0.36, 1);
+  cursor: pointer;
+}
+
+.flashcard-card.is-flipped {
+  transform: rotateY(180deg);
+}
+
+.flashcard-face {
+  position: absolute;
+  inset: 0;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-hairline);
+  background-color: var(--bg-card);
+  box-shadow: var(--shadow-subtle);
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.flashcard-face.is-back {
+  transform: rotateY(180deg);
+  background-color: var(--brand-tint);
+  border-color: var(--brand);
+}
+
+.flashcard-face-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.flashcard-face-center {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 10px;
+  flex: 1;
+}
+
+.flashcard-kicker {
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--brand-tint-ink);
+}
+
+.flashcard-term {
+  margin: 0;
+  font-size: clamp(1.5rem, 4.2vw, 2.05rem);
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--ink-primary);
+}
+
+.flashcard-clue {
+  margin: 4px 0 0;
+  font-size: 0.88rem;
+  color: var(--ink-muted);
+  max-width: 44ch;
+}
+
+.flashcard-example-box {
+  width: 100%;
+  margin-top: 6px;
+  padding: 12px 14px;
+  border-radius: var(--radius-sm);
+  background-color: var(--bg-card);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  text-align: left;
+}
+
+.flashcard-example-box strong {
+  font-size: 0.96rem;
+  font-weight: 600;
+  color: var(--ink-primary);
+}
+
+.flashcard-example-box span {
+  font-size: 0.84rem;
+  color: var(--ink-muted);
+}
+
+.flashcard-tap-hint {
+  font-size: 0.78rem;
+  color: var(--ink-muted);
+  text-align: center;
+}
+
+.flashcard-actions {
+  display: flex;
+  justify-content: center;
+}
+
+.flashcard-rating-row {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.flashcard-rate-btn {
+  min-height: 60px;
+  padding: 12px 14px;
+  border-radius: var(--radius-sm);
+  border: 2px solid transparent;
+  font-family: inherit;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  text-align: center;
+  transition: transform 100ms ease, opacity 140ms ease;
+}
+
+.flashcard-rate-btn:active {
+  transform: scale(0.98);
+}
+
+.flashcard-rate-btn strong {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.96rem;
+  font-weight: 600;
+}
+
+.flashcard-rate-btn span {
+  font-size: 0.76rem;
+  opacity: 0.9;
+}
+
+.flashcard-rate-btn.is-miss {
+  background-color: var(--danger-tint);
+  color: var(--danger);
+  border-color: var(--danger);
+}
+
+.flashcard-rate-btn.is-know {
+  background-color: var(--success);
+  color: var(--success-on);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .flashcard-card {
+    transition: none;
+  }
+}

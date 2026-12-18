@@ -7,6 +7,7 @@ interface ReviewQueueProps {
   language: LanguageCode;
   dueRecords: SrsRecord[];
   onStartSrsSession: () => void;
+  onOpenFlashcards: () => void;
   onGoToLearn: () => void;
   onSpeechError: (msg: string) => void;
 }
@@ -15,6 +16,7 @@ export function ReviewQueue({
   language,
   dueRecords,
   onStartSrsSession,
+  onOpenFlashcards,
   onGoToLearn,
   onSpeechError
 }: ReviewQueueProps) {
@@ -39,9 +41,14 @@ export function ReviewQueue({
             Belum ada kata atau frasa {pack.nameId} yang jatuh tempo untuk diulang. Selesaikan satu
             sesi belajar dulu; kata yang pernah salah akan otomatis masuk ke antrean ini.
           </p>
-          <button type="button" className="btn-primary" onClick={onGoToLearn}>
-            Kembali ke Peta Belajar
-          </button>
+          <div style={{ display: 'flex', flexWrap: 'wrap', gap: '10px' }}>
+            <button type="button" className="btn-primary" onClick={onGoToLearn}>
+              Kembali ke Peta Belajar
+            </button>
+            <button type="button" className="btn-secondary" onClick={onOpenFlashcards}>
+              Latihan Flashcard ({pack.nativeName})
+            </button>
+          </div>
         </section>
       ) : (
         <div style={{ display: 'flex', flexDirection: 'column', gap: '20px' }}>
@@ -55,9 +62,12 @@ export function ReviewQueue({
               Sistem akan menguji ulang ungkapan di bawah ini lewat soal konteks dan isian singkat
               sebelum memperpanjang jeda pengulangannya.
             </p>
-            <div>
+            <div style={{ display: 'flex', flexWrap: 'wrap', gap: '10px' }}>
               <button type="button" className="btn-primary" onClick={onStartSrsSession}>
                 Mulai Ulangan ({Math.min(dueRecords.length, 5)} Soal)
+              </button>
+              <button type="button" className="btn-secondary" onClick={onOpenFlashcards}>
+                Mode Flashcard
               </button>
             </div>
           </section>

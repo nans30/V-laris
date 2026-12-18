@@ -21,6 +21,7 @@ interface GlossaryViewProps {
   srsMap: Record<string, SrsRecord>;
   onGoToLearn: () => void;
   onStartReview: () => void;
+  onOpenFlashcards: () => void;
   onSpeechError: (msg: string) => void;
 }
 
@@ -33,6 +34,7 @@ export function GlossaryView({
   srsMap,
   onGoToLearn,
   onStartReview,
+  onOpenFlashcards,
   onSpeechError
 }: GlossaryViewProps) {
   const [query, setQuery] = useState('');
@@ -93,18 +95,31 @@ export function GlossaryView({
       {/* Exact Figma Vocabulary Screen Header: Title left + Square Search Icon Button right */}
       <header className="figma-vocab-header">
         <h1 className="page-title">Kamus</h1>
-        <button
-          type="button"
-          className="figma-square-icon-btn"
-          aria-expanded={searchOpen}
-          aria-label="Cari kosakata"
-          onClick={() => {
-            playTapPop();
-            setSearchOpen((v) => !v);
-          }}
-        >
-          <SearchIcon size={20} />
-        </button>
+        <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
+          <button
+            type="button"
+            className="btn-secondary"
+            style={{ minHeight: '42px', padding: '6px 14px', fontSize: '0.86rem' }}
+            onClick={() => {
+              playTapPop();
+              onOpenFlashcards();
+            }}
+          >
+            Flashcard
+          </button>
+          <button
+            type="button"
+            className="figma-square-icon-btn"
+            aria-expanded={searchOpen}
+            aria-label="Cari kosakata"
+            onClick={() => {
+              playTapPop();
+              setSearchOpen((v) => !v);
+            }}
+          >
+            <SearchIcon size={20} />
+          </button>
+        </div>
       </header>
 
       {searchOpen && (
@@ -186,9 +201,21 @@ export function GlossaryView({
             Selesaikan pelajaran pertama di tab Belajar supaya pola i+1 dan contoh kalimat aslinya
             otomatis tercatat di sini.
           </p>
-          <button type="button" className="btn-primary" onClick={onGoToLearn}>
-            Mulai Pelajaran Pertama
-          </button>
+          <div style={{ display: 'flex', flexWrap: 'wrap', gap: '10px' }}>
+            <button type="button" className="btn-primary" onClick={onGoToLearn}>
+              Mulai Pelajaran Pertama
+            </button>
+            <button
+              type="button"
+              className="btn-secondary"
+              onClick={() => {
+                playTapPop();
+                onOpenFlashcards();
+              }}
+            >
+              Coba Flashcard ({pack.nativeName})
+            </button>
+          </div>
         </section>
       ) : (
         <>

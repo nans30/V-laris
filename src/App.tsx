@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
 import { AppShell, type NavTab } from './components/AppShell';
+import { FlashcardDeck, type FlashcardFilterMode } from './components/FlashcardDeck';
 import { GlossaryView } from './components/GlossaryView';
 import { GoalModal } from './components/GoalModal';
 import { LearningPath } from './components/LearningPath';
@@ -35,6 +36,7 @@ export function App() {
     lesson: Lesson | null;
   } | null>(null);
   const [placementOpen, setPlacementOpen] = useState(false);
+  const [flashcardMode, setFlashcardMode] = useState<FlashcardFilterMode | null>(null);
   const [settingsOpen, setSettingsOpen] = useState(false);
 
   const [installEvent, setInstallEvent] = useState<BeforeInstallPromptEvent | null>(null);
@@ -156,6 +158,26 @@ export function App() {
     );
   }
 
+  if (flashcardMode) {
+    return (
+      <FlashcardDeck
+        language={userState.activeLanguage}
+        initialMode={flashcardMode}
+        completedLessonIds={userState.languages[userState.activeLanguage].completedLessonIds}
+        dueVocabIds={dueVocabIds}
+        initialSrsMap={userState.srs}
+        onComplete={(result) =>
+          handleSessionComplete({
+            lessonId: null,
+            earnedXp: result.earnedXp,
+            updatedSrs: result.updatedSrs
+          })
+        }
+        onExit={() => setFlashcardMode(null)}
+      />
+    );
+  }
+
   if (activeSession) {
     return (
       <SessionRunner
@@ -226,6 +248,7 @@ export function App() {
           language={userState.activeLanguage}
           dueRecords={dueRecords}
           onStartSrsSession={() => setActiveSession({ mode: 'srs', lesson: null })}
+          onOpenFlashcards={() => setFlashcardMode(dueRecords.length > 0 ? 'due' : 'all')}
           onGoToLearn={() => setActiveTab('learn')}
           onSpeechError={setSpeechToast}
         />
@@ -239,6 +262,7 @@ export function App() {
           srsMap={userState.srs}
           onGoToLearn={() => setActiveTab('learn')}
           onStartReview={() => setActiveSession({ mode: 'srs', lesson: null })}
+          onOpenFlashcards={() => setFlashcardMode('learned')}
           onSpeechError={setSpeechToast}
         />
       )}
